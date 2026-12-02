@@ -2,6 +2,30 @@
   "format": 1,
   "decks": [
     {
+      "file": "anglais_faux_amis.txt",
+      "sha256": "ada6f23a2182b1442c096cf3dbf1e0b7b2a4a67c7c411c39efc20ae890b2a4f3",
+      "deck": "Anglais – Faux amis",
+      "language": "en",
+      "summary": "30 faux amis pour ne plus se tromper : le mot anglais qui veut vraiment dire ça",
+      "cards": 30
+    },
+    {
+      "file": "anglais_idiomes.txt",
+      "sha256": "9f8c3f376f90ef497d58f3d141af66bcb1d32c06af07464e0d2fb173b1a96eb7",
+      "deck": "Anglais – Expressions idiomatiques",
+      "language": "en",
+      "summary": "30 idiomes courants et leur équivalent français",
+      "cards": 30
+    },
+    {
+      "file": "anglais_maison.txt",
+      "sha256": "4346e8974c7b10d8eef4f9a088a53a01a74b635f29c02d4408db14981c1e7fd7",
+      "deck": "Anglais – Maison et quotidien",
+      "language": "en",
+      "summary": "30 phrases pour la routine, les tâches ménagères et la vie à la maison",
+      "cards": 30
+    },
+    {
       "file": "anglais_nombres.txt",
       "sha256": "a73fc2dc7642aa027ab0080f5237e072e464662793da1b42fedbff4d572ca08f",
       "deck": "Anglais – Nombres",
@@ -31,6 +55,22 @@
       "deck": "Anglais – Au restaurant",
       "language": "en",
       "summary": "30 phrases pour réserver, commander, parler allergies et payer",
+      "cards": 30
+    },
+    {
+      "file": "anglais_sante.txt",
+      "sha256": "880bb060212616fce2826d62462c5aad61a9e4581957dd03c85fdab5b18e807c",
+      "deck": "Anglais – Santé et médecin",
+      "language": "en",
+      "summary": "30 phrases pour décrire ses symptômes, voir un médecin et aller à la pharmacie",
+      "cards": 30
+    },
+    {
+      "file": "anglais_shopping.txt",
+      "sha256": "afe37505e943885eccc45fed0abde4c2407ec81c6e0a63433aa09b958f4eafee",
+      "deck": "Anglais – Shopping",
+      "language": "en",
+      "summary": "30 phrases pour essayer, choisir, payer, rendre et faire les courses",
       "cards": 30
     },
     {
@@ -74,12 +114,28 @@
       "cards": 70
     },
     {
+      "file": "coreen_famille.txt",
+      "sha256": "71d9601af6f4eacfc05ef86bcc029c49e6b82ea1eb98bad81791521499179f39",
+      "deck": "Coréen – Famille et relations",
+      "language": "ko",
+      "summary": "28 mots et phrases pour parler de sa famille, de ses amis et de sa vie amoureuse",
+      "cards": 28
+    },
+    {
       "file": "coreen_kdramas.txt",
       "sha256": "57f0dc84a057705a90375a8f0a7b2f9130642aef91dd36a23d8f9695618f14d4",
       "deck": "Coréen – K-dramas",
       "language": "ko",
       "summary": "30 répliques cultes des séries coréennes (langage familier)",
       "cards": 30
+    },
+    {
+      "file": "coreen_meteo.txt",
+      "sha256": "18a92a2a0fc196efa225d75ee3ad6a5e79aaf336e2ac99ea680a1309863889f9",
+      "deck": "Coréen – Météo et saisons",
+      "language": "ko",
+      "summary": "26 phrases pour parler du temps, des saisons et des températures",
+      "cards": 26
     },
     {
       "file": "coreen_nombres.txt",
@@ -90,6 +146,14 @@
       "cards": 51
     },
     {
+      "file": "coreen_quotidien.txt",
+      "sha256": "b5baba0759d997f7d0b97119845b987c12b6a78f668b15f8d92544ab1b033522",
+      "deck": "Coréen – Vie quotidienne",
+      "language": "ko",
+      "summary": "28 phrases pour la routine, la maison, les formules de politesse et les loisirs",
+      "cards": 28
+    },
+    {
       "file": "coreen_restaurant.txt",
       "sha256": "944ba2e6ec33376db5f84a370c9020fffe6f6ffe4eee3aee69325411da15396a",
       "deck": "Coréen – Restaurant et café",
@@ -98,12 +162,28 @@
       "cards": 30
     },
     {
+      "file": "coreen_sante.txt",
+      "sha256": "b1e90fc5d69cf0b8d016441049c6ecee420070f49761639045c8391d7e565e8e",
+      "deck": "Coréen – Santé et pharmacie",
+      "language": "ko",
+      "summary": "28 phrases pour dire où on a mal, voir un médecin et acheter des médicaments",
+      "cards": 28
+    },
+    {
       "file": "coreen_shopping.txt",
       "sha256": "35e1ac7a386f655eb5daf293102a79c92c50505816b7e92868c034bd7157a61d",
       "deck": "Coréen – Shopping",
       "language": "ko",
       "summary": "26 phrases pour essayer, choisir, payer, échanger et faire détaxer",
       "cards": 26
+    },
+    {
+      "file": "coreen_verbes.txt",
+      "sha256": "1eaf9c999313183f0d7ea0e1d80f2496375cd48abb3ecc711eb7e20e98c141e5",
+      "deck": "Coréen – Verbes essentiels",
+      "language": "ko",
+      "summary": "29 verbes du quotidien à la forme polie, avec une phrase d'exemple",
+      "cards": 29
     },
     {
       "file": "coreen_voyage.txt",

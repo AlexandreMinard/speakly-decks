@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Shopping
+#summary:30 phrases pour essayer, choisir, payer, rendre et faire les courses
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Je regarde juste, merci|I'm just looking, thanks.|No, I'm fine, I'm just looking, thanks.|Non, ça va, je regarde juste, merci.|Choisir
+Vous l'avez en bleu ?|Do you have it in blue?|I like this jumper. Do you have it in blue?|J'aime ce pull. Vous l'avez en bleu ?|Choisir
+Vous l'avez en taille M ?|Do you have it in a medium?|Do you have this shirt in a medium?|Vous avez cette chemise en taille M ?|Choisir
+Je cherche un cadeau|I'm looking for a gift.|I'm looking for a gift for my mother.|Je cherche un cadeau pour ma mère.|Choisir
+C'est en solde ?|Is this on sale?|Is this jacket on sale?|Cette veste est en solde ?|Choisir
+Combien ça coûte ?|How much is it?|How much is this lamp?|Combien coûte cette lampe ?|Choisir
+C'est trop cher pour moi|It's too expensive for me.|It's nice, but it's too expensive for me.|C'est joli, mais c'est trop cher pour moi.|Choisir
+Vous n'avez rien de moins cher ?|Do you have anything cheaper?|Do you have anything cheaper in the same style?|Vous n'avez rien de moins cher dans le même style ?|Choisir
+Je peux l'essayer ?|Can I try it on?|Can I try these trousers on?|Je peux essayer ce pantalon ?|Essayer
+Où sont les cabines d'essayage ?|Where are the fitting rooms?|Excuse me, where are the fitting rooms?|Excusez-moi, où sont les cabines d'essayage ?|Essayer
+C'est trop serré|It's too tight.|These jeans are too tight.|Ce jean est trop serré.|Essayer
+C'est trop large|It's too loose.|The jacket is a bit too loose on the shoulders.|La veste est un peu trop large aux épaules.|Essayer
+Ça te va très bien|It suits you.|That colour really suits you.|Cette couleur te va vraiment bien.|Essayer
+Ça ne me va pas|It doesn't fit.|I love it, but it doesn't fit.|Je l'adore, mais ça ne me va pas.|Essayer
+Je le prends|I'll take it.|Great, I'll take it.|Parfait, je le prends.|Payer
+Je vais réfléchir|I'll think about it.|Thanks, I'll think about it.|Merci, je vais réfléchir.|Payer
+Où est la caisse ?|Where is the checkout?|Where is the checkout, please?|Où est la caisse, s'il vous plaît ?|Payer
+Je peux payer par carte ?|Can I pay by card?|Can I pay by card or is it cash only?|Je peux payer par carte ou c'est seulement en espèces ?|Payer
+Sans contact|Contactless|You can pay contactless up to one hundred pounds.|Vous pouvez payer sans contact jusqu'à cent livres.|Payer
+Vous voulez un sac ?|Would you like a bag?|Would you like a bag? It's ten pence.|Vous voulez un sac ? C'est dix pence.|Payer
+Je peux avoir le ticket ?|Can I have the receipt?|Can I have the receipt, please?|Je peux avoir le ticket, s'il vous plaît ?|Payer
+Vous pouvez faire un paquet cadeau ?|Could you gift-wrap it?|It's a present, could you gift-wrap it?|C'est pour offrir, vous pouvez faire un paquet cadeau ?|Payer
+Je voudrais le rendre|I'd like to return this.|I'd like to return this, it's broken.|Je voudrais rendre ceci, c'est cassé.|Après_l'achat
+Je voudrais l'échanger|I'd like to exchange it.|I'd like to exchange it for a bigger size.|Je voudrais l'échanger contre une taille au-dessus.|Après_l'achat
+Je peux être remboursé ?|Can I get a refund?|I have the receipt. Can I get a refund?|J'ai le ticket. Je peux être remboursé ?|Après_l'achat
+Où est le rayon des fruits ?|Where is the fruit section?|Excuse me, where is the fruit section?|Excusez-moi, où est le rayon des fruits ?|Courses
+Une bouteille de lait|A bottle of milk.|Can you get a bottle of milk on your way home?|Tu peux prendre une bouteille de lait en rentrant ?|Courses
+Un kilo de pommes|A kilo of apples.|I'd like a kilo of apples, please.|Je voudrais un kilo de pommes, s'il vous plaît.|Courses
+Il n'y en a plus|We've run out.|Sorry, we've run out of bread.|Désolé, il n'y a plus de pain.|Courses
+C'est ouvert le dimanche ?|Are you open on Sundays?|Are you open on Sundays?|Vous êtes ouverts le dimanche ?|Courses

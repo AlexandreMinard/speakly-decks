@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Vie quotidienne
+#summary:28 phrases pour la routine, la maison, les formules de politesse et les loisirs
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Je me lève|일어나요|ireonayo|매일 일곱 시에 일어나요.|maeil ilgop sie ireonayo. — Je me lève à sept heures tous les jours.|Routine
+Je me lave|씻어요|ssiseoyo|일어나서 바로 씻어요.|ireonaseo baro ssiseoyo. — Je me lave dès que je me lève.|Routine
+Je prends mon petit-déjeuner|아침을 먹어요|achimeul meogeoyo|보통 집에서 아침을 먹어요.|botong jibeseo achimeul meogeoyo. — D'habitude, je prends mon petit-déjeuner à la maison.|Routine
+Je vais au travail|출근해요|chulgeunhaeyo|지하철로 출근해요.|jihacheollo chulgeunhaeyo. — Je vais au travail en métro.|Routine
+Je quitte le travail|퇴근해요|toegeunhaeyo|오늘은 일찍 퇴근해요.|oneureun iljjik toegeunhaeyo. — Aujourd'hui, je quitte le travail tôt.|Routine
+Je fais la cuisine|요리해요|yorihaeyo|저녁에는 제가 요리해요.|jeonyeogeneun jega yorihaeyo. — Le soir, c'est moi qui cuisine.|Routine
+Je fais le ménage|청소해요|cheongsohaeyo|주말에 집을 청소해요.|jumare jibeul cheongsohaeyo. — Le week-end, je fais le ménage.|Routine
+Je fais la lessive|빨래해요|ppallaehaeyo|오늘 빨래해야 돼요.|oneul ppallaehaeya dwaeyo. — Je dois faire la lessive aujourd'hui.|Routine
+Je fais la vaisselle|설거지해요|seolgeojihaeyo|밥 먹고 설거지해요.|bap meokko seolgeojihaeyo. — Après le repas, je fais la vaisselle.|Routine
+Je fais les courses|장을 봐요|jangeul bwayo|마트에서 장을 봐요.|mateueseo jangeul bwayo. — Je fais les courses au supermarché.|Routine
+Je me promène|산책해요|sanchaekaeyo|저녁에 강아지랑 산책해요.|jeonyeoge gangajirang sanchaekaeyo. — Le soir, je me promène avec mon chien.|Routine
+Je vais me coucher|자러 가요|jareo gayo|피곤해서 일찍 자러 가요.|pigonhaeseo iljjik jareo gayo. — Je suis fatigué, je vais me coucher tôt.|Routine
+Bonne nuit|잘 자요|jal jayo|오늘 고마웠어요. 잘 자요!|oneul gomawosseoyo. jal jayo! — Merci pour aujourd'hui. Bonne nuit !|Formules
+J'y vais ! (en partant)|다녀오겠습니다|danyeoogetseumnida|엄마, 학교 다녀오겠습니다!|eomma, hakkyo danyeoogetseumnida! — Maman, j'y vais (à l'école) !|Formules
+Je suis rentré !|다녀왔습니다|danyeowatseumnida|다녀왔습니다! 배고파요.|danyeowatseumnida! baegopayo. — Je suis rentré ! J'ai faim.|Formules
+Bon appétit (avant de manger)|잘 먹겠습니다|jal meokgetseumnida|와, 맛있겠다! 잘 먹겠습니다!|wa, masitgetda! jal meokgetseumnida! — Oh, ça a l'air bon ! Bon appétit !|Formules
+Merci pour le repas|잘 먹었습니다|jal meogeotseumnida|정말 맛있었어요. 잘 먹었습니다!|jeongmal masisseosseoyo. jal meogeotseumnida! — C'était vraiment délicieux. Merci pour le repas !|Formules
+Tu as mangé ?|밥 먹었어요?|bap meogeosseoyo?|점심 밥 먹었어요?|jeomsim bap meogeosseoyo? — Tu as déjeuné ?|Formules
+J'ai faim|배고파요|baegopayo|아침을 안 먹어서 배고파요.|achimeul an meogeoseo baegopayo. — Je n'ai pas pris de petit-déjeuner, j'ai faim.|À_la_maison
+J'ai sommeil|졸려요|jollyeoyo|어제 늦게 자서 졸려요.|eoje neutkke jaseo jollyeoyo. — Je me suis couché tard hier, j'ai sommeil.|À_la_maison
+Allume la lumière, s'il te plaît|불 좀 켜 주세요|bul jom kyeo juseyo|어두워요. 불 좀 켜 주세요.|eoduwoyo. bul jom kyeo juseyo. — Il fait sombre. Allume la lumière, s'il te plaît.|À_la_maison
+Éteins la télé, s'il te plaît|티비 좀 꺼 주세요|tibi jom kkeo juseyo|공부해야 돼요. 티비 좀 꺼 주세요.|gongbuhaeya dwaeyo. tibi jom kkeo juseyo. — Je dois étudier. Éteins la télé, s'il te plaît.|À_la_maison
+Il fait trop chaud dans la maison|집이 너무 더워요|jibi neomu deowoyo|에어컨 켤까요? 집이 너무 더워요.|eeokeon kyeolkkayo? jibi neomu deowoyo. — On allume la clim ? Il fait trop chaud ici.|À_la_maison
+Où est la télécommande ?|리모컨 어디 있어요?|rimokeon eodi isseoyo?|리모컨 어디 있어요? 안 보여요.|rimokeon eodi isseoyo? an boyeoyo. — Où est la télécommande ? Je ne la vois pas.|À_la_maison
+Qu'est-ce que tu fais ce week-end ?|주말에 뭐 해요?|jumare mwo haeyo?|이번 주말에 뭐 해요?|ibeon jumare mwo haeyo? — Qu'est-ce que tu fais ce week-end ?|Temps_libre
+Je regarde Netflix|넷플릭스 봐요|netpeullikseu bwayo|집에서 넷플릭스 봐요.|jibeseo netpeullikseu bwayo. — Je regarde Netflix à la maison.|Temps_libre
+Je joue aux jeux vidéo|게임해요|geimhaeyo|동생이랑 게임해요.|dongsaengirang geimhaeyo. — Je joue aux jeux vidéo avec mon petit frère.|Temps_libre
+Je vais à la salle de sport|헬스장에 가요|helseujange gayo|아침마다 헬스장에 가요.|achimmada helseujange gayo. — Je vais à la salle de sport tous les matins.|Temps_libre

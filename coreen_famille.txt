@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Famille et relations
+#summary:28 mots et phrases pour parler de sa famille, de ses amis et de sa vie amoureuse
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Ma famille|우리 가족|uri gajok|우리 가족은 네 명이에요.|uri gajogeun ne myeongieyo. — Nous sommes quatre dans ma famille.|Famille
+Père|아버지|abeoji|아버지는 회사원이에요.|abeojineun hoesawonieyo. — Mon père est employé de bureau.|Famille
+Mère|어머니|eomeoni|어머니는 요리를 잘하세요.|eomeonineun yorireul jalhaseyo. — Ma mère cuisine très bien.|Famille
+Papa / maman|아빠 / 엄마|appa / eomma|엄마, 배고파요!|eomma, baegopayo! — Maman, j'ai faim !|Famille
+Grand frère (dit par un homme)|형|hyeong|형은 서울에 살아요.|hyeongeun seoure sarayo. — Mon grand frère vit à Séoul.|Famille
+Grand frère (dit par une femme)|오빠|oppa|오빠, 같이 가요!|oppa, gachi gayo! — Oppa, allons-y ensemble !|Famille
+Grande sœur (dite par un homme)|누나|nuna|누나는 의사예요.|nunaneun uisayeyo. — Ma grande sœur est médecin.|Famille
+Grande sœur (dite par une femme)|언니|eonni|언니랑 쇼핑했어요.|eonnirang syopinghaesseoyo. — J'ai fait du shopping avec ma grande sœur.|Famille
+Petit frère, petite sœur|동생|dongsaeng|동생은 고등학생이에요.|dongsaengeun godeunghaksaengieyo. — Mon petit frère est lycéen.|Famille
+Grand-mère|할머니|halmeoni|주말에 할머니 댁에 가요.|jumare halmeoni dage gayo. — Le week-end, je vais chez ma grand-mère.|Famille
+Grand-père|할아버지|harabeoji|할아버지는 여든 살이세요.|harabeojineun yeodeun sariseyo. — Mon grand-père a quatre-vingts ans.|Famille
+Mari|남편|nampyeon|남편은 요리사예요.|nampyeoneun yorisayeyo. — Mon mari est cuisinier.|Famille
+Épouse|아내|anae|아내와 같이 여행했어요.|anaewa gachi yeohaenghaesseoyo. — J'ai voyagé avec ma femme.|Famille
+Enfant|아이|ai|아이가 두 명 있어요.|aiga du myeong isseoyo. — J'ai deux enfants.|Famille
+Tu as des frères et sœurs ?|형제가 있어요?|hyeongjega isseoyo?|형제가 있어요? 저는 외동이에요.|hyeongjega isseoyo? jeoneun oedongieyo. — Tu as des frères et sœurs ? Moi, je suis enfant unique.|Famille
+Ami|친구|chingu|제 가장 친한 친구예요.|je gajang chinhan chinguyeyo. — C'est mon meilleur ami.|Relations
+Collègue|동료|dongnyo|회사 동료들이랑 저녁을 먹었어요.|hoesa dongnyodeurirang jeonyeogeul meogeosseoyo. — J'ai dîné avec des collègues.|Relations
+Voisin|이웃|iut|이웃이 정말 친절해요.|iusi jeongmal chinjeolhaeyo. — Mes voisins sont vraiment gentils.|Relations
+Quel âge avez-vous ?|나이가 어떻게 되세요?|naiga eotteoke doeseyo?|실례지만, 나이가 어떻게 되세요?|sillyejiman, naiga eotteoke doeseyo? — Excusez-moi, quel âge avez-vous ?|Relations
+On se tutoie ?|말 놓을까요?|mal noeulkkayo?|우리 동갑이에요. 말 놓을까요?|uri donggabieyo. mal noeulkkayo? — On a le même âge. On se tutoie ?|Relations
+Petit ami|남자친구|namjachingu|남자친구가 있어요?|namjachinguga isseoyo? — Tu as un petit ami ?|Amour
+Petite amie|여자친구|yeojachingu|여자친구랑 영화 봤어요.|yeojachingurang yeonghwa bwasseoyo. — J'ai vu un film avec ma copine.|Amour
+On sort ensemble|우리 사귀어요|uri sagwieoyo|사실 우리 사귀어요.|sasil uri sagwieoyo. — En fait, on sort ensemble.|Amour
+On a rompu|헤어졌어요|heeojyeosseoyo|어제 여자친구랑 헤어졌어요.|eoje yeojachingurang heeojyeosseoyo. — J'ai rompu avec ma copine hier.|Amour
+Je suis marié|결혼했어요|gyeolhonhaesseoyo|저는 작년에 결혼했어요.|jeoneun jangnyeone gyeolhonhaesseoyo. — Je me suis marié l'année dernière.|Amour
+Je suis célibataire|미혼이에요|mihonieyo|저는 아직 미혼이에요.|jeoneun ajik mihonieyo. — Je suis encore célibataire.|Amour
+Tu me manques|보고 싶어요|bogo sipeoyo|가족이 너무 보고 싶어요.|gajogi neomu bogo sipeoyo. — Ma famille me manque beaucoup.|Amour
+Je t'aime|사랑해요|saranghaeyo|엄마, 사랑해요.|eomma, saranghaeyo. — Maman, je t'aime.|Amour

@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Santé et médecin
+#summary:30 phrases pour décrire ses symptômes, voir un médecin et aller à la pharmacie
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Je ne me sens pas bien|I don't feel well.|I don't feel well, I think I'll stay home today.|Je ne me sens pas bien, je crois que je vais rester à la maison aujourd'hui.|Symptômes
+J'ai mal à la tête|I have a headache.|I have a terrible headache since this morning.|J'ai un terrible mal de tête depuis ce matin.|Symptômes
+J'ai mal à la gorge|I have a sore throat.|I have a sore throat and a slight fever.|J'ai mal à la gorge et un peu de fièvre.|Symptômes
+J'ai de la fièvre|I have a fever.|My son has a fever of thirty-nine degrees.|Mon fils a trente-neuf de fièvre.|Symptômes
+J'ai le nez qui coule|I have a runny nose.|I have a runny nose and I keep sneezing.|J'ai le nez qui coule et j'éternue sans arrêt.|Symptômes
+Je tousse beaucoup|I'm coughing a lot.|I'm coughing a lot, especially at night.|Je tousse beaucoup, surtout la nuit.|Symptômes
+J'ai mal au ventre|I have a stomachache.|I have a stomachache after lunch.|J'ai mal au ventre après le déjeuner.|Symptômes
+J'ai la nausée|I feel sick.|I feel sick, I need some fresh air.|J'ai la nausée, j'ai besoin d'air frais.|Symptômes
+J'ai la tête qui tourne|I feel dizzy.|I feel dizzy when I stand up.|J'ai la tête qui tourne quand je me lève.|Symptômes
+Je me suis tordu la cheville|I twisted my ankle.|I twisted my ankle playing football.|Je me suis tordu la cheville en jouant au foot.|Blessures
+Je me suis coupé|I cut myself.|I cut myself while cooking.|Je me suis coupé en cuisinant.|Blessures
+Ça fait mal ici|It hurts here.|It hurts here when I press.|Ça fait mal ici quand j'appuie.|Blessures
+Je suis allergique à la pénicilline|I'm allergic to penicillin.|Please note that I'm allergic to penicillin.|Notez bien que je suis allergique à la pénicilline.|Blessures
+Je voudrais prendre rendez-vous|I'd like to make an appointment.|I'd like to make an appointment with Doctor Smith.|Je voudrais prendre rendez-vous avec le docteur Smith.|Chez_le_médecin
+C'est urgent|It's urgent.|Can I see a doctor today? It's urgent.|Puis-je voir un médecin aujourd'hui ? C'est urgent.|Chez_le_médecin
+Depuis combien de temps ?|How long have you had it?|How long have you had these symptoms?|Depuis combien de temps avez-vous ces symptômes ?|Chez_le_médecin
+Depuis trois jours|For three days.|I've had this cough for three days.|J'ai cette toux depuis trois jours.|Chez_le_médecin
+Je prends déjà un traitement|I'm already on medication.|I'm already on medication for my blood pressure.|Je prends déjà un traitement pour ma tension.|Chez_le_médecin
+Respirez profondément|Take a deep breath.|Take a deep breath and hold it.|Respirez profondément et retenez votre souffle.|Chez_le_médecin
+Ce n'est rien de grave|It's nothing serious.|Don't worry, it's nothing serious.|Ne vous inquiétez pas, ce n'est rien de grave.|Chez_le_médecin
+Une ordonnance|A prescription.|The doctor gave me a prescription for antibiotics.|Le médecin m'a donné une ordonnance pour des antibiotiques.|Pharmacie
+Vous avez quelque chose contre la toux ?|Do you have anything for a cough?|Do you have anything for a dry cough?|Vous avez quelque chose contre la toux sèche ?|Pharmacie
+Un antidouleur|A painkiller.|Can I take a painkiller with this medicine?|Est-ce que je peux prendre un antidouleur avec ce médicament ?|Pharmacie
+Deux fois par jour|Twice a day.|Take one tablet twice a day after meals.|Prenez un comprimé deux fois par jour après les repas.|Pharmacie
+Est-ce qu'il y a des effets secondaires ?|Are there any side effects?|Are there any side effects with this medicine?|Ce médicament a-t-il des effets secondaires ?|Pharmacie
+Appelez une ambulance !|Call an ambulance!|Someone has fainted, call an ambulance!|Quelqu'un s'est évanoui, appelez une ambulance !|Urgences
+Où sont les urgences ?|Where is the emergency room?|Excuse me, where is the emergency room?|Excusez-moi, où sont les urgences ?|Urgences
+J'ai besoin d'aide|I need help.|Please, I need help, my friend is hurt.|S'il vous plaît, j'ai besoin d'aide, mon ami est blessé.|Urgences
+Je me sens mieux|I feel better.|Thanks, I feel much better today.|Merci, je me sens beaucoup mieux aujourd'hui.|Guérir
+Prends soin de toi|Take care.|Get some rest and take care.|Repose-toi bien et prends soin de toi.|Guérir

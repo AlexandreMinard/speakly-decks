@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Expressions idiomatiques
+#summary:30 idiomes courants et leur équivalent français
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Il pleut des cordes|It's raining cats and dogs.|Take an umbrella, it's raining cats and dogs.|Prends un parapluie, il pleut des cordes.|Vie_courante
+Ça coûte les yeux de la tête|It costs an arm and a leg.|That new phone costs an arm and a leg.|Ce nouveau téléphone coûte les yeux de la tête.|Vie_courante
+C'est du gâteau|It's a piece of cake.|Don't worry about the test, it's a piece of cake.|Ne t'inquiète pas pour le test, c'est du gâteau.|Vie_courante
+Faire d'une pierre deux coups|To kill two birds with one stone.|I walked to work and got exercise: I killed two birds with one stone.|Je suis allé au travail à pied et j'ai fait du sport : d'une pierre deux coups.|Vie_courante
+Ce n'est pas mon truc|It's not my cup of tea.|Horror films are not my cup of tea.|Les films d'horreur, ce n'est pas mon truc.|Vie_courante
+Une fois de temps en temps|Once in a blue moon.|I only eat fast food once in a blue moon.|Je ne mange de la restauration rapide qu'une fois de temps en temps.|Vie_courante
+Être patraque|To feel under the weather.|I'm feeling a bit under the weather today.|Je suis un peu patraque aujourd'hui.|Vie_courante
+Mettre les pieds dans le plat|To put your foot in your mouth.|I really put my foot in my mouth when I asked about her ex.|J'ai vraiment mis les pieds dans le plat en parlant de son ex.|Vie_courante
+Garder la tête froide|To keep a cool head.|In an emergency, you need to keep a cool head.|En cas d'urgence, il faut garder la tête froide.|Vie_courante
+Briser la glace|To break the ice.|He told a joke to break the ice.|Il a raconté une blague pour briser la glace.|Relations
+Être sur la même longueur d'onde|To be on the same page.|Let's meet to make sure we're on the same page.|Voyons-nous pour être sûrs d'être sur la même longueur d'onde.|Relations
+Vendre la mèche|To let the cat out of the bag.|It was a surprise party, but Tom let the cat out of the bag.|C'était une fête surprise, mais Tom a vendu la mèche.|Relations
+Couper les cheveux en quatre|To split hairs.|Stop splitting hairs, it's basically the same thing.|Arrête de couper les cheveux en quatre, c'est pratiquement pareil.|Relations
+Faire marcher quelqu'un|To pull someone's leg.|Relax, I'm just pulling your leg.|Détends-toi, je te fais marcher.|Relations
+Donner le bénéfice du doute|To give someone the benefit of the doubt.|He's never late, so let's give him the benefit of the doubt.|Il n'est jamais en retard, alors laissons-lui le bénéfice du doute.|Relations
+Dans le même bateau|In the same boat.|We're all in the same boat, so let's help each other.|On est tous dans le même bateau, alors entraidons-nous.|Relations
+Mettre les bouchées doubles|To pull out all the stops.|We pulled out all the stops to finish on time.|On a mis les bouchées doubles pour finir à temps.|Travail
+Aller droit au but|To cut to the chase.|We don't have much time, so let's cut to the chase.|On n'a pas beaucoup de temps, alors allons droit au but.|Travail
+Prendre le taureau par les cornes|To take the bull by the horns.|It's time to take the bull by the horns and talk to the boss.|Il est temps de prendre le taureau par les cornes et de parler au patron.|Travail
+Toucher du bois|Knock on wood.|I've never had a car accident, knock on wood.|Je n'ai jamais eu d'accident de voiture, je touche du bois.|Travail
+Tomber à pic|Just in time.|You arrived just in time, we're about to eat.|Tu tombes à pic, on va passer à table.|Travail
+Avoir du pain sur la planche|To have a lot on your plate.|I can't help this week, I have a lot on my plate.|Je ne peux pas aider cette semaine, j'ai du pain sur la planche.|Travail
+Brûler la chandelle par les deux bouts|To burn the candle at both ends.|You're working day and night, you're burning the candle at both ends.|Tu travailles jour et nuit, tu brûles la chandelle par les deux bouts.|Travail
+C'est la goutte d'eau qui fait déborder le vase|That's the last straw.|He was late again: that's the last straw!|Il est encore en retard : c'est la goutte d'eau qui fait déborder le vase !|Émotions
+Être aux anges|To be on cloud nine.|She's been on cloud nine since she got the job.|Elle est aux anges depuis qu'elle a eu le poste.|Émotions
+Avoir le trac|To have butterflies in your stomach.|I always have butterflies in my stomach before a concert.|J'ai toujours le trac avant un concert.|Émotions
+Voir le bon côté des choses|To look on the bright side.|Things are hard, but try to look on the bright side.|C'est dur, mais essaie de voir le bon côté des choses.|Émotions
+Péter les plombs|To lose it.|When he saw the bill, he totally lost it.|Quand il a vu l'addition, il a complètement pété les plombs.|Émotions
+Mieux vaut tard que jamais|Better late than never.|You finally called me! Better late than never.|Tu m'appelles enfin ! Mieux vaut tard que jamais.|Proverbes
+Qui vivra verra|Time will tell.|Will it work? Time will tell.|Est-ce que ça marchera ? Qui vivra verra.|Proverbes

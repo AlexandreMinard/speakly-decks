@@ -1,0 +1,33 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Météo et saisons
+#summary:26 phrases pour parler du temps, des saisons et des températures
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Quel temps fait-il ?|날씨가 어때요?|nalssiga eottaeyo?|오늘 날씨가 어때요?|oneul nalssiga eottaeyo? — Quel temps fait-il aujourd'hui ?|Météo
+Il fait beau|날씨가 좋아요|nalssiga joayo|날씨가 좋아서 산책했어요.|nalssiga joaseo sanchaekaesseoyo. — Il faisait beau, je suis allé me promener.|Météo
+Il fait chaud|더워요|deowoyo|오늘 정말 더워요.|oneul jeongmal deowoyo. — Il fait vraiment chaud aujourd'hui.|Météo
+Il fait froid|추워요|chuwoyo|밖에 너무 추워요.|bakke neomu chuwoyo. — Il fait très froid dehors.|Météo
+Il fait frais|시원해요|siwonhaeyo|바람이 불어서 시원해요.|barami bureoseo siwonhaeyo. — Il y a du vent, il fait frais.|Météo
+Il fait doux|따뜻해요|ttatteutaeyo|봄이라서 따뜻해요.|bomiraseo ttatteutaeyo. — C'est le printemps, il fait doux.|Météo
+Il pleut|비가 와요|biga wayo|비가 와요. 우산 가져가세요.|biga wayo. usan gajyeogaseyo. — Il pleut. Prenez un parapluie.|Météo
+Il neige|눈이 와요|nuni wayo|와, 눈이 와요!|wa, nuni wayo! — Oh, il neige !|Météo
+Il y a du vent|바람이 불어요|barami bureoyo|오늘은 바람이 많이 불어요.|oneureun barami mani bureoyo. — Aujourd'hui, il y a beaucoup de vent.|Météo
+C'est couvert|흐려요|heuryeoyo|오늘은 하늘이 흐려요.|oneureun haneuri heuryeoyo. — Aujourd'hui, le ciel est couvert.|Météo
+C'est humide|습해요|seupaeyo|여름에는 너무 습해요.|yeoreumeneun neomu seupaeyo. — En été, c'est très humide.|Météo
+Les particules fines (pollution)|미세먼지|misemeonji|오늘 미세먼지가 심해요.|oneul misemeonjiga simhaeyo. — Aujourd'hui, la pollution aux particules fines est forte.|Alertes
+Mettez un masque|마스크 쓰세요|maseukeu sseuseyo|미세먼지가 많아요. 마스크 쓰세요.|misemeonjiga manayo. maseukeu sseuseyo. — Il y a beaucoup de particules fines. Mettez un masque.|Alertes
+Un parapluie|우산|usan|우산 있어요? 같이 써요.|usan isseoyo? gachi sseoyo. — Tu as un parapluie ? Partageons-le.|Alertes
+La météo (prévisions)|일기예보|ilgiyebo|일기예보에서 내일 비가 온대요.|ilgiyeboeseo naeil biga ondaeyo. — La météo dit qu'il va pleuvoir demain.|Alertes
+Un typhon|태풍|taepung|태풍 때문에 비행기가 취소됐어요.|taepung ttaemune bihaenggiga chwisodwaesseoyo. — À cause du typhon, l'avion a été annulé.|Alertes
+La saison des pluies|장마|jangma|칠월은 장마철이에요.|chirworeun jangmacheorieyo. — Juillet, c'est la saison des pluies.|Alertes
+Printemps|봄|bom|봄에는 벚꽃이 피어요.|bomeneun beotkkochi pieoyo. — Au printemps, les cerisiers fleurissent.|Saisons
+Été|여름|yeoreum|여름에 바다에 가요.|yeoreume badae gayo. — En été, je vais à la mer.|Saisons
+Automne|가을|gaeul|가을에는 단풍이 예뻐요.|gaeureneun danpungi yeppeoyo. — En automne, les feuilles rouges sont belles.|Saisons
+Hiver|겨울|gyeoul|겨울에 스키 타러 가요.|gyeoure seuki tareo gayo. — En hiver, je vais skier.|Saisons
+Quelle saison préfères-tu ?|어떤 계절을 좋아해요?|eotteon gyejeoreul joahaeyo?|어떤 계절을 제일 좋아해요?|eotteon gyejeoreul jeil joahaeyo? — Quelle saison préfères-tu ?|Saisons
+Les cerisiers en fleurs|벚꽃|beotkkot|벚꽃 보러 갈래요?|beotkkot boreo gallaeyo? — Tu veux aller voir les cerisiers en fleurs ?|Saisons
+Il fait combien de degrés ?|몇 도예요?|myeot doyeyo?|지금 밖에 몇 도예요?|jigeum bakke myeot doyeyo? — Il fait combien de degrés dehors ?|Températures
+Moins dix degrés|영하 십 도|yeongha sip do|오늘 아침은 영하 십 도예요.|oneul achimeun yeongha sip doyeyo. — Ce matin, il fait moins dix.|Températures
+Couvrez-vous bien|옷 따뜻하게 입으세요|ot ttatteutage ibeuseyo|추우니까 옷 따뜻하게 입으세요.|chuunikka ot ttatteutage ibeuseyo. — Il fait froid, couvrez-vous bien.|Températures

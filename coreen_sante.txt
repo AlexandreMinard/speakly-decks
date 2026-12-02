@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Santé et pharmacie
+#summary:28 phrases pour dire où on a mal, voir un médecin et acheter des médicaments
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+J'ai mal à la tête|머리가 아파요|meoriga apayo|어제부터 머리가 아파요.|eojebuteo meoriga apayo. — J'ai mal à la tête depuis hier.|Symptômes
+J'ai mal au ventre|배가 아파요|baega apayo|뭘 잘못 먹었는지 배가 아파요.|mwol jalmot meogeonneunji baega apayo. — J'ai dû manger quelque chose de mauvais, j'ai mal au ventre.|Symptômes
+J'ai mal à la gorge|목이 아파요|mogi apayo|목이 아파서 말하기 힘들어요.|mogi apaseo malhagi himdeureoyo. — J'ai mal à la gorge, j'ai du mal à parler.|Symptômes
+J'ai de la fièvre|열이 나요|yeori nayo|아이가 열이 나요.|aiga yeori nayo. — Mon enfant a de la fièvre.|Symptômes
+Je tousse|기침을 해요|gichimeul haeyo|밤에 기침을 많이 해요.|bame gichimeul mani haeyo. — Je tousse beaucoup la nuit.|Symptômes
+J'ai le nez qui coule|콧물이 나요|konmuri nayo|감기 때문에 콧물이 나요.|gamgi ttaemune konmuri nayo. — J'ai le nez qui coule à cause du rhume.|Symptômes
+J'ai attrapé un rhume|감기에 걸렸어요|gamgie geollyeosseoyo|날씨가 추워서 감기에 걸렸어요.|nalssiga chuwoseo gamgie geollyeosseoyo. — Il fait froid, j'ai attrapé un rhume.|Symptômes
+J'ai la tête qui tourne|어지러워요|eojireowoyo|일어나면 어지러워요.|ireonamyeon eojireowoyo. — J'ai la tête qui tourne quand je me lève.|Symptômes
+J'ai la nausée|속이 안 좋아요|sogi an joayo|배를 타서 속이 안 좋아요.|baereul taseo sogi an joayo. — J'ai pris le bateau, j'ai la nausée.|Symptômes
+Je suis fatigué|피곤해요|pigonhaeyo|요즘 너무 피곤해요.|yojeum neomu pigonhaeyo. — Je suis très fatigué ces temps-ci.|Symptômes
+Je me suis blessé à la jambe|다리를 다쳤어요|darireul dachyeosseoyo|계단에서 넘어져서 다리를 다쳤어요.|gyedaneseo neomeojyeoseo darireul dachyeosseoyo. — Je suis tombé dans l'escalier et je me suis blessé à la jambe.|Blessures
+J'ai mal ici|여기가 아파요|yeogiga apayo|선생님, 여기가 아파요.|seonsaengnim, yeogiga apayo. — Docteur, j'ai mal ici.|Blessures
+Je suis allergique|알레르기가 있어요|allereugiga isseoyo|저는 꽃가루 알레르기가 있어요.|jeoneun kkotkkaru allereugiga isseoyo. — Je suis allergique au pollen.|Blessures
+Hôpital|병원|byeongwon|근처에 병원이 있어요?|geuncheoe byeongwoni isseoyo? — Il y a un hôpital près d'ici ?|Chez_le_médecin
+Je voudrais voir un médecin|진료 받고 싶어요|jillyo batkko sipeoyo|오늘 진료 받고 싶어요.|oneul jillyo batkko sipeoyo. — Je voudrais voir un médecin aujourd'hui.|Chez_le_médecin
+Depuis quand ?|언제부터요?|eonjebuteoyo?|"언제부터 아팠어요?" "사흘 전부터요."|"eonjebuteo apasseoyo?" "saheul jeonbuteoyo." — « Depuis quand avez-vous mal ? » « Depuis trois jours. »|Chez_le_médecin
+Une piqûre|주사|jusa|주사 맞기 싫어요.|jusa matkki sireoyo. — Je n'aime pas les piqûres.|Chez_le_médecin
+Une ordonnance|처방전|cheobangjeon|처방전 가지고 약국에 가세요.|cheobangjeon gajigo yakkuge gaseyo. — Allez à la pharmacie avec l'ordonnance.|Chez_le_médecin
+Pharmacie|약국|yakkuk|약국이 몇 시에 문 닫아요?|yakkugi myeot sie mun dadayo? — La pharmacie ferme à quelle heure ?|Pharmacie
+Un médicament contre le rhume|감기약|gamgiyak|감기약 좀 주세요.|gamgiyak jom juseyo. — Un médicament contre le rhume, s'il vous plaît.|Pharmacie
+Un antidouleur|진통제|jintongje|진통제 있어요?|jintongje isseoyo? — Vous avez un antidouleur ?|Pharmacie
+Un pansement|밴드|baendeu|손가락을 베었어요. 밴드 있어요?|sonkkarageul beeosseoyo. baendeu isseoyo? — Je me suis coupé le doigt. Vous avez un pansement ?|Pharmacie
+Comment faut-il le prendre ?|어떻게 먹어요?|eotteoke meogeoyo?|이 약은 어떻게 먹어요?|i yageun eotteoke meogeoyo? — Comment faut-il prendre ce médicament ?|Pharmacie
+Trois fois par jour|하루에 세 번|harue se beon|하루에 세 번 드세요.|harue se beon deuseyo. — Prenez-le trois fois par jour.|Pharmacie
+Après le repas|식후|siku|식후 삼십 분에 드세요.|siku samsip bune deuseyo. — Prenez-le trente minutes après le repas.|Pharmacie
+Prompt rétablissement !|빨리 나으세요|ppalli naeuseyo|푹 쉬고 빨리 나으세요.|puk swigo ppalli naeuseyo. — Reposez-vous bien et guérissez vite !|Se_soigner
+Ça va mieux|좀 나아졌어요|jom naajyeosseoyo|약을 먹고 좀 나아졌어요.|yageul meokko jom naajyeosseoyo. — J'ai pris le médicament, ça va mieux.|Se_soigner
+Reposez-vous bien|푹 쉬세요|puk swiseyo|오늘은 푹 쉬세요.|oneureun puk swiseyo. — Aujourd'hui, reposez-vous bien.|Se_soigner

@@ -1,0 +1,36 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Verbes essentiels
+#summary:29 verbes du quotidien à la forme polie, avec une phrase d'exemple
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Aller|가요|gayo|학교에 가요.|hakkyoe gayo. — Je vais à l'école.|Bouger
+Venir|와요|wayo|친구가 집에 와요.|chinguga jibe wayo. — Mon ami vient à la maison.|Bouger
+Rencontrer, voir quelqu'un|만나요|mannayo|내일 친구를 만나요.|naeil chingureul mannayo. — Demain, je vois un ami.|Bouger
+Attendre|기다려요|gidaryeoyo|버스를 기다려요.|beoseureul gidaryeoyo. — J'attends le bus.|Bouger
+Rentrer à la maison|집에 가요|jibe gayo|이제 집에 가요.|ije jibe gayo. — Maintenant, je rentre à la maison.|Bouger
+Manger|먹어요|meogeoyo|아침에 빵을 먹어요.|achime ppangeul meogeoyo. — Le matin, je mange du pain.|Quotidien
+Boire|마셔요|masyeoyo|매일 커피를 마셔요.|maeil keopireul masyeoyo. — Je bois du café tous les jours.|Quotidien
+Dormir|자요|jayo|보통 열한 시에 자요.|botong yeolhan sie jayo. — D'habitude, je me couche à onze heures.|Quotidien
+Faire|해요|haeyo|주말에 운동해요.|jumare undonghaeyo. — Le week-end, je fais du sport.|Quotidien
+Regarder|봐요|bwayo|저녁에 드라마를 봐요.|jeonyeoge deuramareul bwayo. — Le soir, je regarde un drama.|Quotidien
+Écouter|들어요|deureoyo|운전할 때 음악을 들어요.|unjeonhal ttae eumageul deureoyo. — J'écoute de la musique en conduisant.|Quotidien
+Acheter|사요|sayo|시장에서 과일을 사요.|sijangeseo gwaireul sayo. — J'achète des fruits au marché.|Quotidien
+Travailler|일해요|ilhaeyo|저는 회사에서 일해요.|jeoneun hoesaeseo ilhaeyo. — Je travaille dans une entreprise.|Quotidien
+Se reposer|쉬어요|swieoyo|오늘은 집에서 쉬어요.|oneureun jibeseo swieoyo. — Aujourd'hui, je me repose à la maison.|Quotidien
+Ouvrir|열어요|yeoreoyo|더워요. 창문을 열어요.|deowoyo. changmuneul yeoreoyo. — Il fait chaud. J'ouvre la fenêtre.|Quotidien
+Fermer|닫아요|dadayo|추워서 문을 닫아요.|chuwoseo muneul dadayo. — Il fait froid, je ferme la porte.|Quotidien
+Parler|말해요|malhaeyo|천천히 말해 주세요.|cheoncheonhi malhae juseyo. — Parlez lentement, s'il vous plaît.|Communiquer
+Lire|읽어요|ilgeoyo|지하철에서 책을 읽어요.|jihacheoreseo chaegeul ilgeoyo. — Je lis un livre dans le métro.|Communiquer
+Écrire|써요|sseoyo|친구에게 편지를 써요.|chinguege pyeonjireul sseoyo. — J'écris une lettre à un ami.|Communiquer
+Téléphoner|전화해요|jeonhwahaeyo|나중에 전화할게요.|najunge jeonhwahalgeyo. — Je t'appelle plus tard.|Communiquer
+Apprendre|배워요|baewoyo|요즘 한국어를 배워요.|yojeum hangugeoreul baewoyo. — En ce moment, j'apprends le coréen.|Communiquer
+Comprendre|이해해요|ihaehaeyo|네, 이해해요.|ne, ihaehaeyo. — Oui, je comprends.|Communiquer
+Savoir, connaître|알아요|arayo|그 사람 알아요?|geu saram arayo? — Tu connais cette personne ?|Communiquer
+Ne pas savoir|몰라요|mollayo|미안해요, 잘 몰라요.|mianhaeyo, jal mollayo. — Désolé, je ne sais pas trop.|Communiquer
+Aimer (bien)|좋아해요|joahaeyo|저는 김치를 좋아해요.|jeoneun gimchireul joahaeyo. — J'aime le kimchi.|Envies
+Je veux (faire)|하고 싶어요|hago sipeoyo|한국에 여행 가고 싶어요.|hanguge yeohaeng gago sipeoyo. — Je veux voyager en Corée.|Envies
+Je peux (faire)|할 수 있어요|hal su isseoyo|한국어를 조금 할 수 있어요.|hangugeoreul jogeum hal su isseoyo. — Je parle un peu coréen.|Envies
+Donner|줘요|jwoyo|동생에게 선물을 줘요.|dongsaengege seonmureul jwoyo. — Je donne un cadeau à mon petit frère.|Envies
+Aider|도와줘요|dowajwoyo|친구가 이사를 도와줘요.|chinguga isareul dowajwoyo. — Mon ami m'aide à déménager.|Envies

@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Faux amis
+#summary:30 faux amis pour ne plus se tromper : le mot anglais qui veut vraiment dire ça
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Actuellement|Currently|I'm currently working from home.|Actuellement, je travaille depuis chez moi.|Faux_amis_courants
+En fait (et non « actuellement »)|Actually|Actually, I've changed my mind.|En fait, j'ai changé d'avis.|Faux_amis_courants
+Éventuellement (peut-être)|Possibly|We could possibly meet next week.|On pourrait éventuellement se voir la semaine prochaine.|Faux_amis_courants
+Finalement (au bout du compte)|Eventually|It took hours, but eventually we found the hotel.|Ça a pris des heures, mais finalement on a trouvé l'hôtel.|Faux_amis_courants
+Une librairie|A bookshop|There's a nice bookshop near the station.|Il y a une jolie librairie près de la gare.|Faux_amis_courants
+Une bibliothèque (et non « library » = librairie)|A library|I borrowed this novel from the library.|J'ai emprunté ce roman à la bibliothèque.|Faux_amis_courants
+Sensible (émotif)|Sensitive|Be careful what you say, he's very sensitive.|Fais attention à ce que tu dis, il est très sensible.|Faux_amis_courants
+Raisonnable (et non « sensible »)|Sensible|That's a sensible decision.|C'est une décision raisonnable.|Faux_amis_courants
+Assister à une réunion|To attend a meeting|I have to attend a meeting at three.|Je dois assister à une réunion à quinze heures.|Faux_amis_courants
+Attendre (« attend » = assister à)|To wait|Wait for me, I'm coming!|Attends-moi, j'arrive !|Faux_amis_courants
+Un raisin sec|A raisin|I don't like raisins in my cake.|Je n'aime pas les raisins secs dans mon gâteau.|Nourriture
+Du raisin|Grapes|Would you like some grapes?|Tu veux du raisin ?|Nourriture
+Une chips|A crisp|A packet of salt and vinegar crisps, please.|Un paquet de chips sel et vinaigre, s'il vous plaît.|Nourriture
+Une déception (et non « deception » = tromperie)|A disappointment|The film was a big disappointment.|Le film a été une grosse déception.|Faux_amis_courants
+Un conservateur (et non « préservatif »)|A preservative|This bread contains no preservatives.|Ce pain ne contient aucun conservateur.|Nourriture
+Une monnaie (pièces)|Change|Do you have change for ten euros?|Vous avez la monnaie sur dix euros ?|Argent_et_travail
+Une facture, une addition|A bill|Can we have the bill, please?|L'addition, s'il vous plaît.|Argent_et_travail
+Un loyer|Rent|The rent is due on the first of the month.|Le loyer est à payer le premier du mois.|Argent_et_travail
+Un stage|An internship|She's doing an internship at a bank.|Elle fait un stage dans une banque.|Argent_et_travail
+Un CV|A résumé / a CV|Please send your CV by email.|Veuillez envoyer votre CV par e-mail.|Argent_et_travail
+Gentil (et non « gentle » = doux)|Kind|It's very kind of you to help me.|C'est très gentil de ta part de m'aider.|Personnes
+Doux, délicat|Gentle|Be gentle with the baby.|Sois doux avec le bébé.|Personnes
+Embarrassé, gêné|Embarrassed|I was so embarrassed when I fell.|J'étais tellement gêné quand je suis tombé.|Personnes
+Enceinte (et non « embarrassed »)|Pregnant|My sister is pregnant with twins.|Ma sœur est enceinte de jumeaux.|Personnes
+Un parent (de la famille)|A relative|All our relatives came to the wedding.|Toute notre famille est venue au mariage.|Personnes
+Les parents (père et mère)|Parents|My parents live in Lyon.|Mes parents habitent à Lyon.|Personnes
+Excité (enthousiaste)|Excited|I'm so excited about the trip!|J'ai trop hâte de partir en voyage !|Personnes
+Rester (et non « rest » = se reposer)|To stay|We stayed at a small hotel.|On est restés dans un petit hôtel.|Verbes
+Se reposer|To rest|You should rest this afternoon.|Tu devrais te reposer cet après-midi.|Verbes
+Réaliser (se rendre compte)|To realise|I suddenly realised I had forgotten my keys.|Je me suis soudain rendu compte que j'avais oublié mes clés.|Verbes

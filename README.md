@@ -5,19 +5,29 @@ Ce dépôt ne contient que les fiches ; l'app lit `catalog.json` et télécharge
 
 | Paquet | Langue | Cartes | Description | Fichier |
 |---|---|---|---|---|
+| Anglais – Faux amis | en | 30 | 30 faux amis pour ne plus se tromper : le mot anglais qui veut vraiment dire ça | `anglais_faux_amis.txt` |
+| Anglais – Expressions idiomatiques | en | 30 | 30 idiomes courants et leur équivalent français | `anglais_idiomes.txt` |
+| Anglais – Maison et quotidien | en | 30 | 30 phrases pour la routine, les tâches ménagères et la vie à la maison | `anglais_maison.txt` |
 | Anglais – Nombres | en | 48 | 48 cartes : compter, grands nombres, heure, dates, prix et calculs | `anglais_nombres.txt` |
 | Anglais oral | en | 110 | 110 expressions de conversation en 11 catégories | `anglais_oral_expressions.txt` |
 | Anglais – Phrasal verbs | en | 32 | 32 verbes à particule indispensables à l'oral, avec exemples | `anglais_phrasal_verbs.txt` |
 | Anglais – Au restaurant | en | 30 | 30 phrases pour réserver, commander, parler allergies et payer | `anglais_restaurant.txt` |
+| Anglais – Santé et médecin | en | 30 | 30 phrases pour décrire ses symptômes, voir un médecin et aller à la pharmacie | `anglais_sante.txt` |
+| Anglais – Shopping | en | 30 | 30 phrases pour essayer, choisir, payer, rendre et faire les courses | `anglais_shopping.txt` |
 | Anglais – Small talk | en | 30 | 30 phrases pour engager et entretenir une conversation légère | `anglais_small_talk.txt` |
 | Anglais – Travail et réunions | en | 30 | 30 phrases pour les réunions, les appels, les e-mails et le quotidien au bureau | `anglais_travail.txt` |
 | Anglais – Voyage | en | 32 | 32 phrases pour l'aéroport, l'hôtel, les transports et les directions | `anglais_voyage.txt` |
 | Coréen – Émotions et réactions | ko | 25 | 25 façons de dire ce qu'on ressent et de réagir dans la conversation | `coreen_emotions.txt` |
 | Coréen – premiers pas | ko | 70 | 70 expressions essentielles, avec prononciation et exemples | `coreen_expressions.txt` |
+| Coréen – Famille et relations | ko | 28 | 28 mots et phrases pour parler de sa famille, de ses amis et de sa vie amoureuse | `coreen_famille.txt` |
 | Coréen – K-dramas | ko | 30 | 30 répliques cultes des séries coréennes (langage familier) | `coreen_kdramas.txt` |
+| Coréen – Météo et saisons | ko | 26 | 26 phrases pour parler du temps, des saisons et des températures | `coreen_meteo.txt` |
 | Coréen – Nombres | ko | 51 | 51 cartes : nombres sino-coréens et natifs, compteurs, âge, heure, dates et prix | `coreen_nombres.txt` |
+| Coréen – Vie quotidienne | ko | 28 | 28 phrases pour la routine, la maison, les formules de politesse et les loisirs | `coreen_quotidien.txt` |
 | Coréen – Restaurant et café | ko | 30 | 30 phrases pour commander, manger épicé (ou pas), trinquer et payer | `coreen_restaurant.txt` |
+| Coréen – Santé et pharmacie | ko | 28 | 28 phrases pour dire où on a mal, voir un médecin et acheter des médicaments | `coreen_sante.txt` |
 | Coréen – Shopping | ko | 26 | 26 phrases pour essayer, choisir, payer, échanger et faire détaxer | `coreen_shopping.txt` |
+| Coréen – Verbes essentiels | ko | 29 | 29 verbes du quotidien à la forme polie, avec une phrase d'exemple | `coreen_verbes.txt` |
 | Coréen – Voyage et transports | ko | 30 | 30 phrases pour le métro, le bus, le train, le taxi, l'hôtel et les visites | `coreen_voyage.txt` |
 
 ## Format

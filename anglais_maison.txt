@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Maison et quotidien
+#summary:30 phrases pour la routine, les tâches ménagères et la vie à la maison
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Je me lève à sept heures|I get up at seven.|On weekdays, I get up at seven.|En semaine, je me lève à sept heures.|Routine
+Je prends une douche|I take a shower.|I take a shower every morning.|Je prends une douche tous les matins.|Routine
+Je me brosse les dents|I brush my teeth.|I brush my teeth after breakfast.|Je me brosse les dents après le petit-déjeuner.|Routine
+Je m'habille|I get dressed.|Give me five minutes, I'm getting dressed.|Donne-moi cinq minutes, je m'habille.|Routine
+Je vais au lit|I go to bed.|I usually go to bed around eleven.|D'habitude, je vais au lit vers onze heures.|Routine
+Je n'arrive pas à dormir|I can't sleep.|I can't sleep, it's too hot.|Je n'arrive pas à dormir, il fait trop chaud.|Routine
+Le réveil n'a pas sonné|My alarm didn't go off.|Sorry I'm late, my alarm didn't go off.|Désolé pour le retard, mon réveil n'a pas sonné.|Routine
+Faire la vaisselle|To do the dishes.|I cooked, so you do the dishes!|J'ai cuisiné, alors toi tu fais la vaisselle !|Tâches_ménagères
+Faire la lessive|To do the laundry.|I do the laundry on Saturdays.|Je fais la lessive le samedi.|Tâches_ménagères
+Passer l'aspirateur|To vacuum.|Can you vacuum the living room?|Tu peux passer l'aspirateur dans le salon ?|Tâches_ménagères
+Sortir les poubelles|To take out the rubbish.|Don't forget to take out the rubbish tonight.|N'oublie pas de sortir les poubelles ce soir.|Tâches_ménagères
+Faire son lit|To make your bed.|Make your bed before you go to school.|Fais ton lit avant d'aller à l'école.|Tâches_ménagères
+Ranger sa chambre|To tidy your room.|You can play after you tidy your room.|Tu pourras jouer après avoir rangé ta chambre.|Tâches_ménagères
+Étendre le linge|To hang out the washing.|It's sunny, let's hang out the washing.|Il fait beau, étendons le linge.|Tâches_ménagères
+Qu'est-ce qu'on mange ce soir ?|What's for dinner?|Mum, what's for dinner tonight?|Maman, qu'est-ce qu'on mange ce soir ?|Cuisine
+Mettre la table|To set the table.|Can you set the table? Dinner is ready.|Tu peux mettre la table ? Le dîner est prêt.|Cuisine
+Le frigo est vide|The fridge is empty.|The fridge is empty, let's order a pizza.|Le frigo est vide, commandons une pizza.|Cuisine
+Allume le four|Turn on the oven.|Turn on the oven to two hundred degrees.|Allume le four à deux cents degrés.|Cuisine
+Ça sent bon !|It smells good!|Mmm, it smells good! What are you making?|Mmm, ça sent bon ! Qu'est-ce que tu prépares ?|Cuisine
+Éteins la lumière|Turn off the light.|Turn off the light when you leave the room.|Éteins la lumière quand tu sors de la pièce.|Maison
+Monte le chauffage|Turn up the heating.|It's freezing, can you turn up the heating?|Il gèle, tu peux monter le chauffage ?|Maison
+Le robinet fuit|The tap is leaking.|The kitchen tap is leaking again.|Le robinet de la cuisine fuit encore.|Maison
+Il y a une panne de courant|There's a power cut.|There's a power cut in the whole street.|Il y a une panne de courant dans toute la rue.|Maison
+Ferme la porte à clé|Lock the door.|Don't forget to lock the door when you go out.|N'oublie pas de fermer la porte à clé en sortant.|Maison
+J'ai oublié mes clés|I forgot my keys.|I forgot my keys, can you let me in?|J'ai oublié mes clés, tu peux m'ouvrir ?|Maison
+Le wifi ne marche pas|The wifi isn't working.|The wifi isn't working, can you restart the router?|Le wifi ne marche pas, tu peux redémarrer la box ?|Maison
+Les voisins font du bruit|The neighbours are noisy.|The neighbours are really noisy tonight.|Les voisins font vraiment du bruit ce soir.|Maison
+Fais comme chez toi|Make yourself at home.|Come in and make yourself at home.|Entre et fais comme chez toi.|Recevoir
+Je te fais visiter ?|Shall I show you around?|Shall I show you around the flat?|Je te fais visiter l'appartement ?|Recevoir
+Tu veux boire quelque chose ?|Would you like something to drink?|Would you like something to drink? Tea, coffee?|Tu veux boire quelque chose ? Thé, café ?|Recevoir

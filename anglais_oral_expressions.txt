@@ -1,0 +1,118 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais oral
+#legacy:Anglais oral – 50 expressions
+#summary:110 expressions de conversation en 11 catégories
+#columns:Français|Anglais|Catégorie
+#tags column:3
+Je ne suis pas sûr|<b>I'm not sure.</b><br><i>I'm not sure what you mean.</i>|Comprendre_et_se_faire_comprendre
+Pourriez-vous répéter, s'il vous plaît ?|<b>Could you say that again, please?</b><br><i>Sorry, could you say that again, please?</i>|Comprendre_et_se_faire_comprendre
+Pourriez-vous parler plus lentement ?|<b>Could you speak more slowly, please?</b><br><i>My English isn't perfect, could you speak more slowly, please?</i>|Comprendre_et_se_faire_comprendre
+Comment dit-on ... en anglais ?|<b>How do you say ... in English?</b><br><i>How do you say "tournevis" in English?</i>|Comprendre_et_se_faire_comprendre
+Qu'est-ce que vous voulez dire ?|<b>What do you mean?</b><br><i>What do you mean by "soon"?</i>|Comprendre_et_se_faire_comprendre
+Je vois ce que vous voulez dire|<b>I see what you mean.</b><br><i>Ah, I see what you mean now.</i>|Comprendre_et_se_faire_comprendre
+Ça dépend|<b>It depends.</b><br><i>It depends on the weather.</i>|Donner_son_avis
+Je suis d'accord avec vous|<b>I agree with you.</b><br><i>I totally agree with you.</i>|Donner_son_avis
+Je ne suis pas d'accord|<b>I don't agree. / I disagree.</b><br><i>Sorry, but I don't agree with that.</i>|Donner_son_avis
+Ça n'a pas de sens|<b>It doesn't make sense.</b><br><i>This error message doesn't make sense.</i>|Donner_son_avis
+Se rendre compte|<b>to realize</b><br><i>I realized I'd forgotten my keys.</i>|Verbes_utiles
+Trouver la solution, comprendre (après réflexion)|<b>to figure out</b><br><i>I finally figured out the problem.</i>|Verbes_utiles
+J'ai hâte de...|<b>I'm looking forward to... (+ -ing)</b><br><i>I'm looking forward to seeing you.</i>|Parler_de_soi
+Avoir envie de...|<b>to feel like... (+ -ing)</b><br><i>I don't feel like going out tonight.</i>|Verbes_utiles
+Ça ne me dérange pas|<b>I don't mind.</b><br><i>I don't mind waiting.</i>|Donner_son_avis
+Ce n'est pas grave|<b>No worries. / It's no big deal.</b><br><i>You're late? No worries.</i>|Échanges_du_quotidien
+Ça vaut le coup|<b>It's worth it.</b><br><i>The trip was long, but it was worth it.</i>|Donner_son_avis
+Au fait...|<b>By the way...</b><br><i>By the way, did you see the game last night?</i>|Mots_de_liaison
+En fait...|<b>Actually...</b><br><i>Actually, I've never been to London.</i>|Mots_de_liaison
+De toute façon / bref|<b>Anyway...</b><br><i>Anyway, let's move on.</i>|Mots_de_liaison
+Pour être honnête...|<b>To be honest...</b><br><i>To be honest, I didn't like the film.</i>|Mots_de_liaison
+Par exemple|<b>For example / For instance</b><br><i>I like old consoles, for example the Vectrex.</i>|Mots_de_liaison
+Laissez-moi réfléchir|<b>Let me think.</b><br><i>Hmm, let me think about it.</i>|Comprendre_et_se_faire_comprendre
+Comment ça va ? Quoi de neuf ?|<b>How's it going? / What's new?</b><br><i>Hi Tom! How's it going?</i>|Échanges_du_quotidien
+Ça fait longtemps !|<b>Long time no see!</b><br><i>Hey, long time no see! How are you?</i>|Échanges_du_quotidien
+Je travaille sur...|<b>I'm working on...</b><br><i>I'm working on a new video game.</i>|Parler_de_soi
+Je m'intéresse à...|<b>I'm interested in...</b><br><i>I'm interested in old computers.</i>|Parler_de_soi
+Je suis passionné de... / j'adore...|<b>I'm (really) into...</b><br><i>I'm really into retro gaming.</i>|Parler_de_soi
+Avoir l'habitude de (faire)|<b>to be used to (+ -ing)</b><br><i>I'm used to working at night.</i>|Parler_de_soi
+Avant, je (faisais)... (mais plus maintenant)|<b>I used to...</b><br><i>I used to play the guitar.</i>|Parler_de_soi
+Ça fait ... que je (fais)|<b>I've been (+ -ing) for...</b><br><i>I've been learning English for two months.</i>|Parler_de_soi
+Avoir du mal à...|<b>to have trouble (+ -ing)</b><br><i>I have trouble understanding fast speakers.</i>|Parler_de_soi
+Ça m'est égal|<b>I don't mind either way.</b><br><i>Coffee or tea? I don't mind either way.</i>|Donner_son_avis
+Ça me rappelle...|<b>It reminds me of...</b><br><i>This song reminds me of my youth.</i>|Parler_de_soi
+Faire attention à|<b>to pay attention to</b><br><i>Pay attention to the details.</i>|Verbes_utiles
+Se débrouiller|<b>to get by / to manage</b><br><i>I can get by in English.</i>|Verbes_utiles
+Abandonner, laisser tomber|<b>to give up</b><br><i>Don't give up, you're almost there!</i>|Verbes_utiles
+Continuer à (faire)|<b>to keep (+ -ing)</b><br><i>Keep practicing, it gets easier.</i>|Verbes_utiles
+Chercher|<b>to look for</b><br><i>I'm looking for a good book.</i>|Verbes_utiles
+S'occuper de|<b>to take care of</b><br><i>Don't worry, I'll take care of it.</i>|Verbes_utiles
+Découvrir, apprendre (une information)|<b>to find out</b><br><i>I found out the shop was closed.</i>|Verbes_utiles
+Rattraper son retard|<b>to catch up (on)</b><br><i>I need to catch up on my emails.</i>|Verbes_utiles
+Tomber en panne|<b>to break down</b><br><i>My car broke down yesterday.</i>|Verbes_utiles
+Se mettre à (une activité)|<b>to take up</b><br><i>I took up running last year.</i>|Verbes_utiles
+Ça me convient|<b>That works for me.</b><br><i>Tuesday at 3? That works for me.</i>|Échanges_du_quotidien
+C'est à vous de voir|<b>It's up to you.</b><br><i>We can stay or leave, it's up to you.</i>|Donner_son_avis
+Pas de souci / de rien|<b>No problem. / You're welcome.</b><br><i>"Thanks for your help!" "You're welcome."</i>|Échanges_du_quotidien
+Je reviens tout de suite|<b>I'll be right back.</b><br><i>Wait a minute, I'll be right back.</i>|Échanges_du_quotidien
+Bonne idée ! Ça marche !|<b>Sounds good!</b><br><i>Dinner at eight? Sounds good!</i>|Échanges_du_quotidien
+Je vous tiens au courant|<b>I'll keep you posted. / I'll let you know.</b><br><i>I'll let you know if anything changes.</i>|Échanges_du_quotidien
+Où se trouve... ?|<b>Where is...?</b><br><i>Excuse me, where is the train station?</i>|Voyage
+Je voudrais réserver une chambre|<b>I'd like to book a room.</b><br><i>I'd like to book a room for two nights.</i>|Voyage
+Combien ça coûte ?|<b>How much is it?</b><br><i>How much is a ticket to Oxford?</i>|Voyage
+Un aller-retour|<b>a return ticket (UK) / a round-trip ticket (US)</b><br><i>A return ticket to Brighton, please.</i>|Voyage
+Rater (son train, son avion)|<b>to miss (the train, the flight)</b><br><i>Hurry up, or we'll miss the train!</i>|Voyage
+Je suis perdu|<b>I'm lost.</b><br><i>Sorry, I'm lost. Could you help me?</i>|Voyage
+Est-ce que c'est loin d'ici ?|<b>Is it far from here?</b><br><i>Is the museum far from here?</i>|Voyage
+S'enregistrer (hôtel, aéroport)|<b>to check in</b><br><i>We need to check in two hours before the flight.</i>|Voyage
+Libérer la chambre|<b>to check out</b><br><i>What time do we have to check out?</i>|Voyage
+Le vol a du retard|<b>The flight is delayed.</b><br><i>Our flight is delayed by an hour.</i>|Voyage
+Pourriez-vous nous prendre en photo ?|<b>Could you take a picture of us?</b><br><i>Excuse me, could you take a picture of us, please?</i>|Voyage
+Je suis ici en vacances|<b>I'm here on holiday (UK) / on vacation (US).</b><br><i>I'm here on holiday for a week.</i>|Voyage
+Une table pour deux, s'il vous plaît|<b>A table for two, please.</b><br><i>Good evening! A table for two, please.</i>|Restaurant_et_courses
+Je vais prendre...|<b>I'll have...</b><br><i>I'll have the fish, please.</i>|Restaurant_et_courses
+Qu'est-ce que vous me conseillez ?|<b>What do you recommend?</b><br><i>What do you recommend on the menu?</i>|Restaurant_et_courses
+L'addition, s'il vous plaît|<b>Could we have the bill (UK) / the check (US), please?</b><br><i>Excuse me, could we have the bill, please?</i>|Restaurant_et_courses
+Je suis allergique à...|<b>I'm allergic to...</b><br><i>I'm allergic to nuts.</i>|Restaurant_et_courses
+C'était délicieux|<b>It was delicious.</b><br><i>Thank you, it was delicious!</i>|Restaurant_et_courses
+Je regarde seulement, merci|<b>I'm just looking, thanks.</b><br><i>"Can I help you?" "I'm just looking, thanks."</i>|Restaurant_et_courses
+Vous l'avez dans une taille au-dessus ?|<b>Do you have it in a bigger size?</b><br><i>I like this jacket. Do you have it in a bigger size?</i>|Restaurant_et_courses
+Je peux payer par carte ?|<b>Can I pay by card?</b><br><i>Can I pay by card, or is it cash only?</i>|Restaurant_et_courses
+Sur place ou à emporter ?|<b>For here or to go? (US) / Eat in or take away? (UK)</b><br><i>"For here or to go?" "To go, please."</i>|Restaurant_et_courses
+C'est en promotion|<b>It's on sale.</b><br><i>These shoes are on sale this week.</i>|Restaurant_et_courses
+Gardez la monnaie|<b>Keep the change.</b><br><i>Here's twenty dollars. Keep the change.</i>|Restaurant_et_courses
+Ça a planté|<b>It crashed.</b><br><i>The game crashed again.</i>|Informatique_et_jeux_vidéo
+Ça ne marche pas|<b>It doesn't work.</b><br><i>My mouse doesn't work anymore.</i>|Informatique_et_jeux_vidéo
+Mettre à jour|<b>to update</b><br><i>You need to update the app.</i>|Informatique_et_jeux_vidéo
+Télécharger|<b>to download</b><br><i>I downloaded the new version last night.</i>|Informatique_et_jeux_vidéo
+Redémarrer|<b>to restart</b><br><i>Try restarting your computer.</i>|Informatique_et_jeux_vidéo
+Corriger un bug|<b>to fix a bug</b><br><i>I finally fixed the bug in the collision code.</i>|Informatique_et_jeux_vidéo
+Sauvegarder (un fichier, une copie)|<b>to save (a file) / to back up (a copy)</b><br><i>Don't forget to back up your project.</i>|Informatique_et_jeux_vidéo
+Le jeu est sorti en...|<b>The game came out in...</b><br><i>The Vectrex came out in 1982.</i>|Informatique_et_jeux_vidéo
+J'écris des jeux en assembleur|<b>I write games in assembly language.</b><br><i>I write games in assembly for old consoles.</i>|Informatique_et_jeux_vidéo
+Une manette|<b>a controller / a joypad</b><br><i>This controller feels great in my hands.</i>|Informatique_et_jeux_vidéo
+Recommencer le niveau|<b>to restart the level</b><br><i>I lost my last life, so I had to restart the level.</i>|Informatique_et_jeux_vidéo
+Tester sur la vraie machine|<b>to test on real hardware</b><br><i>It works in the emulator, but I need to test it on real hardware.</i>|Informatique_et_jeux_vidéo
+Allô, c'est...|<b>Hi, this is...</b><br><i>Hi, this is Alex speaking.</i>|Téléphone_et_visio
+Ne quittez pas|<b>Hold on, please.</b><br><i>Hold on a second, please.</i>|Téléphone_et_visio
+Je vous entends mal|<b>I can't hear you very well.</b><br><i>Sorry, I can't hear you very well.</i>|Téléphone_et_visio
+Ça coupe|<b>You're breaking up.</b><br><i>Sorry, you're breaking up. Can you repeat that?</i>|Téléphone_et_visio
+Vous m'entendez ?|<b>Can you hear me?</b><br><i>Can you hear me now?</i>|Téléphone_et_visio
+Vous avez coupé votre micro|<b>You're on mute.</b><br><i>I think you're on mute.</i>|Téléphone_et_visio
+Je vous rappelle|<b>I'll call you back.</b><br><i>I'm driving, I'll call you back later.</i>|Téléphone_et_visio
+Raccrocher|<b>to hang up</b><br><i>Don't hang up, I'm still here!</i>|Téléphone_et_visio
+Laisser un message|<b>to leave a message</b><br><i>Can I leave a message?</i>|Téléphone_et_visio
+Partager son écran|<b>to share your screen</b><br><i>Can you share your screen, please?</i>|Téléphone_et_visio
+Je n'ai pas de réseau|<b>I have no signal.</b><br><i>Sorry, I have no signal here.</i>|Téléphone_et_visio
+Désolé, je suis en retard pour la réunion|<b>Sorry I'm late for the meeting.</b><br><i>Sorry I'm late for the meeting, my train was delayed.</i>|Téléphone_et_visio
+C'est génial !|<b>That's awesome!</b><br><i>You finished your game? That's awesome!</i>|Émotions_et_réactions
+Je n'en reviens pas !|<b>I can't believe it!</b><br><i>I can't believe it, we won!</i>|Émotions_et_réactions
+Quel dommage !|<b>What a shame!</b><br><i>What a shame you can't come.</i>|Émotions_et_réactions
+Ça me rend fou / ça m'énerve|<b>It drives me crazy.</b><br><i>This noise drives me crazy.</i>|Émotions_et_réactions
+J'en ai marre de...|<b>I'm fed up with...</b><br><i>I'm fed up with this weather.</i>|Émotions_et_réactions
+Je suis épuisé|<b>I'm exhausted.</b><br><i>I'm exhausted after that trip.</i>|Émotions_et_réactions
+Je suis content que...|<b>I'm glad (that)...</b><br><i>I'm glad you like it.</i>|Émotions_et_réactions
+Je m'inquiète pour...|<b>I'm worried about...</b><br><i>I'm worried about the exam.</i>|Émotions_et_réactions
+Sans blague !|<b>No way!</b><br><i>"I won the lottery!" "No way!"</i>|Émotions_et_réactions
+Bravo pour toi !|<b>Good for you!</b><br><i>You got the job? Good for you!</i>|Émotions_et_réactions
+Tant pis|<b>Never mind. / Oh well.</b><br><i>The shop is closed? Never mind, we'll come back tomorrow.</i>|Émotions_et_réactions
+Félicitations !|<b>Congratulations!</b><br><i>Congratulations on your new job!</i>|Émotions_et_réactions

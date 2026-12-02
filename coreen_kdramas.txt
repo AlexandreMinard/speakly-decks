@@ -1,0 +1,38 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – K-dramas
+#legacy:Coréen dramas
+#summary:30 répliques cultes des séries coréennes (langage familier)
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Je t'aime|사랑해|saranghae|사랑해. 정말 사랑해.|saranghae. jeongmal saranghae. — Je t'aime. Je t'aime vraiment.|Amour_et_relations
+Tu me plais, je t'aime bien|좋아해|joahae|처음 본 순간부터 좋아했어.|cheoeum bon sunganbuteo joahaesseo. — Tu m'as plu dès le premier regard.|Amour_et_relations
+Tu me manques|보고 싶어|bogo sipeo|너무 보고 싶어. 빨리 와.|neomu bogo sipeo. ppalli wa. — Tu me manques tellement. Viens vite.|Amour_et_relations
+Sortons ensemble|나랑 사귀자|narang sagwija|나 너 좋아해. 나랑 사귀자.|na neo joahae. narang sagwija. — Tu me plais. Sortons ensemble.|Amour_et_relations
+Tu veux m'épouser ?|나랑 결혼해 줄래?|narang gyeolhonhae jullae?|평생 행복하게 해 줄게. 나랑 결혼해 줄래?|pyeongsaeng haengbokage hae julge. narang gyeolhonhae jullae? — Je te rendrai heureux(se) toute ta vie. Tu veux m'épouser ?|Amour_et_relations
+Ne pars pas|가지 마|gaji ma|가지 마. 제발 가지 마.|gaji ma. jebal gaji ma. — Ne pars pas. Je t'en prie, ne pars pas.|Amour_et_relations
+Reste à côté de moi|내 옆에 있어 줘|nae yeope isseo jwo|오늘 밤만 내 옆에 있어 줘.|oneul bamman nae yeope isseo jwo. — Reste près de moi, juste cette nuit.|Amour_et_relations
+Je suis là, tu sais (pour toi)|내가 있잖아|naega itjana|울지 마. 내가 있잖아.|ulji ma. naega itjana. — Ne pleure pas. Je suis là.|Amour_et_relations
+C'est le destin|운명이야|unmyeongiya|우리가 다시 만난 건 운명이야.|uriga dasi mannan geon unmyeongiya. — Qu'on se soit retrouvés, c'est le destin.|Amour_et_relations
+Promets-le-moi|약속해|yaksokae|다시는 떠나지 않겠다고 약속해.|dasineun tteonaji anketdago yaksokae. — Promets-moi de ne plus jamais partir.|Amour_et_relations
+Qu'est-ce que tu fabriques ?|뭐 하는 거야?|mwo haneun geoya?|지금 뭐 하는 거야?|jigeum mwo haneun geoya? — Qu'est-ce que tu es en train de faire ?|Disputes_et_émotions
+Tu es fou ?|미쳤어?|michyeosseo?|미쳤어? 여기서 뭐 해?|michyeosseo? yeogiseo mwo hae? — Tu es fou ? Qu'est-ce que tu fais ici ?|Disputes_et_émotions
+Lâche-moi !|놔!|nwa!|놔! 이거 놔!|nwa! igeo nwa! — Lâche-moi ! Lâche ça !|Disputes_et_émotions
+Ne me touche pas|건드리지 마|geondeuriji ma|내 물건 건드리지 마.|nae mulgeon geondeuriji ma. — Ne touche pas à mes affaires.|Disputes_et_émotions
+Ça suffit, arrête !|그만해!|geumanhae!|그만해! 이제 지겨워.|geumanhae! ije jigyeowo. — Arrête ! J'en ai assez.|Disputes_et_émotions
+Tu te moques de moi ?|장난해?|jangnanhae?|장난해? 지금 몇 시야?|jangnanhae? jigeum myeot siya? — Tu te moques de moi ? Tu as vu l'heure ?|Disputes_et_émotions
+Pardon (familier)|미안해|mianhae|미안해. 내가 잘못했어.|mianhae. naega jalmotaesseo. — Pardon. C'est ma faute.|Disputes_et_émotions
+Pourquoi tu fais ça ?|왜 이래?|wae irae?|갑자기 왜 이래?|gapjagi wae irae? — Qu'est-ce qui te prend tout à coup ?|Disputes_et_émotions
+C'est impossible, n'importe quoi !|말도 안 돼|maldo an dwae|말도 안 돼! 네가 어떻게 여기 있어?|maldo an dwae! nega eotteoke yeogi isseo? — Impossible ! Comment tu peux être ici ?|Disputes_et_émotions
+Ressaisis-toi !|정신 차려!|jeongsin charyeo!|정신 차려! 그 사람은 너를 이용하는 거야.|jeongsin charyeo! geu sarameun neoreul iyonghaneun geoya. — Ressaisis-toi ! Cette personne se sert de toi.|Disputes_et_émotions
+Grand frère, chéri (dit par une femme)|오빠|oppa|오빠, 나 왔어!|oppa, na wasseo! — Oppa, je suis là !|Famille_et_respect
+Grand frère (dit par un homme)|형|hyeong|형, 같이 가!|hyeong, gachi ga! — Hyeong, attends-moi !|Famille_et_respect
+Grande sœur (dit par une femme)|언니|eonni|언니, 이 옷 어때?|eonni, i ot eottae? — Eonni, elle te plaît, cette tenue ?|Famille_et_respect
+Grande sœur (dit par un homme)|누나|nuna|누나, 밥 먹었어?|nuna, bap meogeosseo? — Nuna, tu as mangé ?|Famille_et_respect
+Maman|엄마|eomma|엄마, 다녀왔습니다!|eomma, danyeowatseumnida! — Maman, je suis rentré !|Famille_et_respect
+Papa|아빠|appa|아빠, 사랑해요.|appa, saranghaeyo. — Papa, je t'aime.|Famille_et_respect
+Monsieur le directeur, patron|사장님|sajangnim|사장님, 회의 준비됐습니다.|sajangnim, hoeui junbidwaetseumnida. — Monsieur le directeur, la réunion est prête.|Famille_et_respect
+Tu as mangé ? (= tu vas bien ?)|밥 먹었어?|bap meogeosseo?|밥 먹었어? 같이 먹자.|bap meogeosseo? gachi meokja. — Tu as mangé ? Mangeons ensemble.|Expressions_cultes
+Oh là là… (soupir)|아이고|aigo|아이고, 허리야.|aigo, heoriya. — Aïe aïe aïe, mon dos.|Expressions_cultes
+Tu es mort ! (menace pour rire)|너 죽었어!|neo jugeosseo!|너 또 늦었어? 너 죽었어!|neo tto neujeosseo? neo jugeosseo! — Encore en retard ? Tu es mort !|Expressions_cultes

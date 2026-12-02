@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "decks": [
+    {
+      "file": "anglais_oral_expressions.txt",
+      "sha256": "0362e5feec68d301aff101db7ae271dbf6d21bf003d07312bd8e41af6c7ad684",
+      "deck": "Anglais oral",
+      "language": "en",
+      "summary": "110 expressions de conversation en 11 catégories",
+      "cards": 110
+    },
+    {
+      "file": "coreen_expressions.txt",
+      "sha256": "345122455384d45c72df14215f72f67d478cc2505b20edb9899853935903d0ab",
+      "deck": "Coréen – premiers pas",
+      "language": "ko",
+      "summary": "70 expressions essentielles, avec prononciation et exemples",
+      "cards": 70
+    },
+    {
+      "file": "coreen_kdramas.txt",
+      "sha256": "57f0dc84a057705a90375a8f0a7b2f9130642aef91dd36a23d8f9695618f14d4",
+      "deck": "Coréen – K-dramas",
+      "language": "ko",
+      "summary": "30 répliques cultes des séries coréennes (langage familier)",
+      "cards": 30
+    }
+  ]
+}

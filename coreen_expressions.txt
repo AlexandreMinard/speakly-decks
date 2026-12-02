@@ -1,0 +1,77 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – premiers pas
+#summary:70 expressions essentielles, avec prononciation et exemples
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Bonjour|안녕하세요|annyeonghaseyo|이름이 뭐예요? 저는 폴이에요.|ireumi mwoyeyo? jeoneun porieyo. — Comment vous appelez-vous ? Moi, c'est Paul.|Salutations_et_politesse
+Au revoir (à quelqu'un qui part)|안녕히 가세요|annyeonghi gaseyo|안녕히 가세요, 내일 봐요.|annyeonghi gaseyo, naeil bwayo. — Au revoir, à demain.|Salutations_et_politesse
+Au revoir (quand c'est vous qui partez)|안녕히 계세요|annyeonghi gyeseyo|저 먼저 갈게요. 안녕히 계세요.|jeo meonjeo galgeyo. annyeonghi gyeseyo. — J'y vais. Au revoir.|Salutations_et_politesse
+Merci|감사합니다|gamsahamnida|도와주셔서 감사합니다.|dowajusyeoseo gamsahamnida. — Merci de m'avoir aidé.|Salutations_et_politesse
+Merci (moins formel)|고마워요|gomawoyo|선물 고마워요!|seonmul gomawoyo! — Merci pour le cadeau !|Salutations_et_politesse
+Je suis désolé (formel)|죄송합니다|joesonghamnida|늦어서 죄송합니다.|neujeoseo joesonghamnida. — Désolé d'être en retard.|Salutations_et_politesse
+Pardon, désolé (moins formel)|미안해요|mianhaeyo|기다리게 해서 미안해요.|gidarige haeseo mianhaeyo. — Désolé de vous avoir fait attendre.|Salutations_et_politesse
+Excusez-moi ! (pour appeler quelqu'un)|저기요!|jeogiyo!|저기요, 여기 물 좀 주세요.|jeogiyo, yeogi mul jom juseyo. — Excusez-moi, de l'eau ici, s'il vous plaît.|Salutations_et_politesse
+Enchanté|만나서 반가워요|mannaseo bangawoyo|처음 뵙겠습니다. 만나서 반가워요.|cheoeum boepgetseumnida. mannaseo bangawoyo. — Ravi de faire votre connaissance. Enchanté.|Salutations_et_politesse
+Oui|네|ne|네, 알겠습니다.|ne, algetseumnida. — Oui, entendu.|Salutations_et_politesse
+Non|아니요|aniyo|아니요, 괜찮아요.|aniyo, gwaenchanayo. — Non, ça ira (merci).|Salutations_et_politesse
+De rien|천만에요|cheonmaneyo|"감사합니다." "천만에요."|"gamsahamnida." "cheonmaneyo." — « Merci. » « De rien. »|Salutations_et_politesse
+Bon appétit (avant de manger)|잘 먹겠습니다|jal meokgetseumnida|와, 맛있겠다! 잘 먹겠습니다.|wa, masitgetda! jal meokgetseumnida. — Oh, ça a l'air bon ! Bon appétit.|Salutations_et_politesse
+Merci pour le repas (après avoir mangé)|잘 먹었습니다|jal meogeotseumnida|정말 잘 먹었습니다.|jeongmal jal meogeotseumnida. — Merci beaucoup pour ce repas.|Salutations_et_politesse
+Je m'appelle Paul|제 이름은 폴이에요|je ireumeun porieyo|안녕하세요, 제 이름은 폴이에요.|annyeonghaseyo, je ireumeun porieyo. — Bonjour, je m'appelle Paul.|Se_présenter
+Je suis français|저는 프랑스 사람이에요|jeoneun peurangseu saramieyo|저는 프랑스 사람이에요. 파리에서 왔어요.|jeoneun peurangseu saramieyo. parieseo wasseoyo. — Je suis français. Je viens de Paris.|Se_présenter
+J'habite en France|프랑스에 살아요|peurangseue sarayo|지금은 프랑스에 살아요.|jigeumeun peurangseue sarayo. — En ce moment, j'habite en France.|Se_présenter
+J'apprends le coréen|한국어를 배우고 있어요|hangugeoreul baeugo isseoyo|드라마 때문에 한국어를 배우고 있어요.|deurama ttaemune hangugeoreul baeugo isseoyo. — J'apprends le coréen grâce aux dramas.|Se_présenter
+Je parle un peu coréen|한국어를 조금 해요|hangugeoreul jogeum haeyo|한국어를 조금 해요. 천천히 말해 주세요.|hangugeoreul jogeum haeyo. cheoncheonhi malhae juseyo. — Je parle un peu coréen. Parlez lentement, s'il vous plaît.|Se_présenter
+J'aime les jeux vidéo|게임을 좋아해요|geimeul joahaeyo|저는 옛날 게임을 좋아해요.|jeoneun yennal geimeul joahaeyo. — J'aime les vieux jeux vidéo.|Se_présenter
+Je suis développeur|저는 개발자예요|jeoneun gaebaljayeyo|저는 게임 개발자예요.|jeoneun geim gaebaljayeyo. — Je suis développeur de jeux vidéo.|Se_présenter
+Je compte sur vous (formule de présentation)|잘 부탁드립니다|jal butakdeurimnida|처음 뵙겠습니다. 잘 부탁드립니다.|cheoeum boepgetseumnida. jal butakdeurimnida. — Enchanté. Je compte sur vous.|Se_présenter
+Je suis venu en vacances|휴가로 왔어요|hyugaro wasseoyo|일주일 동안 휴가로 왔어요.|iljuil dongan hyugaro wasseoyo. — Je suis venu en vacances pour une semaine.|Se_présenter
+C'est ma première fois en Corée|한국은 처음이에요|hangugeun cheoeumieyo|한국은 처음이에요. 너무 좋아요!|hangugeun cheoeumieyo. neomu joayo! — C'est ma première fois en Corée. J'adore !|Se_présenter
+Je ne comprends pas|이해가 안 돼요|ihaega an dwaeyo|죄송해요, 이해가 안 돼요.|joesonghaeyo, ihaega an dwaeyo. — Désolé, je ne comprends pas.|Comprendre_et_se_faire_comprendre
+Je ne sais pas|몰라요|mollayo|잘 몰라요. 미안해요.|jal mollayo. mianhaeyo. — Je ne sais pas trop. Désolé.|Comprendre_et_se_faire_comprendre
+D'accord, compris|알겠어요|algesseoyo|네, 알겠어요. 내일 봐요.|ne, algesseoyo. naeil bwayo. — Oui, d'accord. À demain.|Comprendre_et_se_faire_comprendre
+Pouvez-vous répéter, s'il vous plaît ?|다시 한 번 말해 주세요|dasi han beon malhae juseyo|죄송한데, 다시 한 번 말해 주세요.|joesonghande, dasi han beon malhae juseyo. — Pardon, pouvez-vous répéter ?|Comprendre_et_se_faire_comprendre
+Parlez plus lentement, s'il vous plaît|천천히 말해 주세요|cheoncheonhi malhae juseyo|너무 빨라요. 천천히 말해 주세요.|neomu ppallayo. cheoncheonhi malhae juseyo. — C'est trop rapide. Parlez lentement, s'il vous plaît.|Comprendre_et_se_faire_comprendre
+Vous parlez anglais ?|영어 할 줄 아세요?|yeongeo hal jul aseyo?|혹시 영어 할 줄 아세요?|hoksi yeongeo hal jul aseyo? — Par hasard, vous parlez anglais ?|Comprendre_et_se_faire_comprendre
+Comment dit-on ça en coréen ?|이거 한국어로 뭐라고 해요?|igeo hangugeoro mworago haeyo?|이거 한국어로 뭐라고 해요? 아, 볼펜!|igeo hangugeoro mworago haeyo? a, bolpen! — Comment dit-on ça en coréen ? Ah, « stylo » !|Comprendre_et_se_faire_comprendre
+Qu'est-ce que c'est ?|이게 뭐예요?|ige mwoyeyo?|이게 뭐예요? 맛있어 보여요.|ige mwoyeyo? masisseo boyeoyo. — Qu'est-ce que c'est ? Ça a l'air bon.|Comprendre_et_se_faire_comprendre
+Je ne parle pas bien coréen|한국어를 잘 못해요|hangugeoreul jal motaeyo|아직 한국어를 잘 못해요.|ajik hangugeoreul jal motaeyo. — Je ne parle pas encore bien coréen.|Comprendre_et_se_faire_comprendre
+Écrivez-le, s'il vous plaît|써 주세요|sseo juseyo|여기에 써 주세요.|yeogie sseo juseyo. — Écrivez-le ici, s'il vous plaît.|Comprendre_et_se_faire_comprendre
+Combien ça coûte ?|얼마예요?|eolmayeyo?|이 가방 얼마예요?|i gabang eolmayeyo? — Combien coûte ce sac ?|Restaurant_et_courses
+Ceci, s'il vous plaît|이거 주세요|igeo juseyo|이거 하나 주세요.|igeo hana juseyo. — Un de ceux-ci, s'il vous plaît.|Restaurant_et_courses
+La carte, s'il vous plaît|메뉴판 주세요|menyupan juseyo|저기요, 메뉴판 주세요.|jeogiyo, menyupan juseyo. — Excusez-moi, la carte, s'il vous plaît.|Restaurant_et_courses
+De l'eau, s'il vous plaît|물 좀 주세요|mul jom juseyo|차가운 물 좀 주세요.|chagaun mul jom juseyo. — De l'eau fraîche, s'il vous plaît.|Restaurant_et_courses
+C'est délicieux|맛있어요|masisseoyo|이 김치찌개 정말 맛있어요!|i gimchijjigae jeongmal masisseoyo! — Ce ragoût au kimchi est vraiment délicieux !|Restaurant_et_courses
+Moins épicé, s'il vous plaît|덜 맵게 해 주세요|deol maepge hae juseyo|매운 거 잘 못 먹어요. 덜 맵게 해 주세요.|maeun geo jal mot meogeoyo. deol maepge hae juseyo. — Je supporte mal le piquant. Moins épicé, s'il vous plaît.|Restaurant_et_courses
+L'addition, s'il vous plaît|계산해 주세요|gyesanhae juseyo|다 먹었어요. 계산해 주세요.|da meogeosseoyo. gyesanhae juseyo. — On a fini. L'addition, s'il vous plaît.|Restaurant_et_courses
+Je peux payer par carte ?|카드 돼요?|kadeu dwaeyo?|현금이 없어요. 카드 돼요?|hyeongeumi eopseoyo. kadeu dwaeyo? — Je n'ai pas de liquide. La carte, c'est possible ?|Restaurant_et_courses
+C'est trop cher|너무 비싸요|neomu bissayo|너무 비싸요. 좀 깎아 주세요.|neomu bissayo. jom kkakka juseyo. — C'est trop cher. Faites-moi un petit prix.|Restaurant_et_courses
+Un de plus, s'il vous plaît|하나 더 주세요|hana deo juseyo|맥주 하나 더 주세요.|maekju hana deo juseyo. — Une bière de plus, s'il vous plaît.|Restaurant_et_courses
+À emporter, s'il vous plaît|포장해 주세요|pojanghae juseyo|남은 거 포장해 주세요.|nameun geo pojanghae juseyo. — Emballez-moi les restes, s'il vous plaît.|Restaurant_et_courses
+Je vais manger sur place|여기서 먹을게요|yeogiseo meogeulgeyo|비빔밥 하나요. 여기서 먹을게요.|bibimbap hanayo. yeogiseo meogeulgeyo. — Un bibimbap. Je mange sur place.|Restaurant_et_courses
+Où sont les toilettes ?|화장실이 어디예요?|hwajangsiri eodiyeyo?|실례지만, 화장실이 어디예요?|sillyejiman, hwajangsiri eodiyeyo? — Excusez-moi, où sont les toilettes ?|Voyage
+Où est la station de métro ?|지하철역이 어디예요?|jihacheollyeogi eodiyeyo?|가장 가까운 지하철역이 어디예요?|gajang gakkaun jihacheollyeogi eodiyeyo? — Où est la station de métro la plus proche ?|Voyage
+À cette adresse, s'il vous plaît (taxi)|이 주소로 가 주세요|i jusoro ga juseyo|기사님, 이 주소로 가 주세요.|gisanim, i jusoro ga juseyo. — Monsieur, à cette adresse, s'il vous plaît.|Voyage
+C'est loin ?|멀어요?|meoreoyo?|여기서 경복궁까지 멀어요?|yeogiseo gyeongbokgungkkaji meoreoyo? — C'est loin d'ici, le palais Gyeongbokgung ?|Voyage
+Je suis perdu|길을 잃었어요|gireul ireosseoyo|길을 잃었어요. 좀 도와주세요.|gireul ireosseoyo. jom dowajuseyo. — Je suis perdu. Aidez-moi, s'il vous plaît.|Voyage
+Aidez-moi, s'il vous plaît|도와주세요|dowajuseyo|가방이 너무 무거워요. 도와주세요.|gabangi neomu mugeowoyo. dowajuseyo. — Ma valise est trop lourde. Aidez-moi, s'il vous plaît.|Voyage
+À droite|오른쪽|oreunjjok|오른쪽으로 가세요.|oreunjjogeuro gaseyo. — Allez à droite.|Voyage
+À gauche|왼쪽|oenjjok|은행은 왼쪽에 있어요.|eunhaengeun oenjjoge isseoyo. — La banque est à gauche.|Voyage
+Allez tout droit|쭉 가세요|jjuk gaseyo|이 길로 쭉 가세요.|i gillo jjuk gaseyo. — Continuez tout droit par cette rue.|Voyage
+J'ai une réservation|예약했어요|yeyakaesseoyo|폴 이름으로 예약했어요.|pol ireumeuro yeyakaesseoyo. — J'ai réservé au nom de Paul.|Voyage
+Arrêtez-vous ici, s'il vous plaît|여기서 세워 주세요|yeogiseo sewo juseyo|아, 여기서 세워 주세요. 감사합니다.|a, yeogiseo sewo juseyo. gamsahamnida. — Ah, arrêtez-vous ici, s'il vous plaît. Merci.|Voyage
+Pourriez-vous me prendre en photo ?|사진 좀 찍어 주시겠어요?|sajin jom jjigeo jusigesseoyo?|저기요, 사진 좀 찍어 주시겠어요?|jeogiyo, sajin jom jjigeo jusigesseoyo? — Excusez-moi, pourriez-vous me prendre en photo ?|Voyage
+C'est vrai ? Vraiment ?|진짜요?|jinjjayo?|진짜요? 몰랐어요!|jinjjayo? mollasseoyo! — Vraiment ? Je ne savais pas !|Réactions_et_émotions
+Génial ! Incroyable !|대박!|daebak!|대박! 콘서트 표를 샀어요!|daebak! konseoteu pyoreul sasseoyo! — Génial ! J'ai eu des billets pour le concert !|Réactions_et_émotions
+D'accord, c'est bien|좋아요|joayo|"같이 갈래요?" "좋아요!"|"gachi gallaeyo?" "joayo!" — « On y va ensemble ? » « D'accord ! »|Réactions_et_émotions
+Ça va ? / Ça va, pas de souci|괜찮아요?|gwaenchanayo?|괜찮아요? 얼굴이 안 좋아요.|gwaenchanayo? eolguri an joayo. — Ça va ? Vous avez mauvaise mine.|Réactions_et_émotions
+Je suis fatigué|피곤해요|pigonhaeyo|오늘 많이 걸어서 피곤해요.|oneul mani georeoseo pigonhaeyo. — J'ai beaucoup marché aujourd'hui, je suis fatigué.|Réactions_et_émotions
+J'ai faim|배고파요|baegopayo|배고파요. 밥 먹으러 가요!|baegopayo. bap meogeureo gayo! — J'ai faim. Allons manger !|Réactions_et_émotions
+C'est amusant, c'est intéressant|재미있어요|jaemiisseoyo|이 드라마 정말 재미있어요.|i deurama jeongmal jaemiisseoyo. — Ce drama est vraiment bien.|Réactions_et_émotions
+Je suis content|기뻐요|gippeoyo|다시 만나서 정말 기뻐요.|dasi mannaseo jeongmal gippeoyo. — Je suis vraiment content de vous revoir.|Réactions_et_émotions
+Courage ! Allez !|화이팅!|hwaiting!|내일 시험이죠? 화이팅!|naeil siheomijyo? hwaiting! — C'est demain, ton examen ? Courage !|Réactions_et_émotions
+Félicitations !|축하해요!|chukahaeyo!|생일 축하해요!|saengil chukahaeyo! — Joyeux anniversaire !|Réactions_et_émotions
+Oh là là ! (surprise)|어머!|eomeo!|어머! 깜짝이야!|eomeo! kkamjjagiya! — Oh là là ! Tu m'as fait peur !|Réactions_et_émotions
+Dommage|아쉬워요|aswiwoyo|벌써 가요? 아쉬워요.|beolsseo gayo? aswiwoyo. — Vous partez déjà ? Dommage.|Réactions_et_émotions

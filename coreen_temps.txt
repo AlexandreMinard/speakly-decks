@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Jours et moments
+#summary:28 mots pour les jours de la semaine, hier, demain, les moments de la journée et la fréquence
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Aujourd'hui|오늘|oneul|오늘 뭐 해요?|oneul mwo haeyo? — Qu'est-ce que tu fais aujourd'hui ?|Jours
+Demain|내일|naeil|내일 만나요!|naeil mannayo! — À demain !|Jours
+Hier|어제|eoje|어제 뭐 했어요?|eoje mwo haesseoyo? — Qu'est-ce que tu as fait hier ?|Jours
+Après-demain|모레|more|모레 서울에 가요.|more seoure gayo. — Après-demain, je vais à Séoul.|Jours
+Avant-hier|그저께|geujeokke|그저께 한국에 도착했어요.|geujeokke hanguge dochakaesseoyo. — Je suis arrivé en Corée avant-hier.|Jours
+Lundi|월요일|woryoil|월요일은 항상 바빠요.|woryoireun hangsang bappayo. — Le lundi, je suis toujours occupé.|Semaine
+Mardi|화요일|hwayoil|화요일에 수업이 있어요.|hwayoire sueobi isseoyo. — J'ai cours le mardi.|Semaine
+Mercredi|수요일|suyoil|수요일에 영화 볼까요?|suyoire yeonghwa bolkkayo? — On regarde un film mercredi ?|Semaine
+Jeudi|목요일|mogyoil|목요일에 회의가 있어요.|mogyoire hoeuiga isseoyo. — J'ai une réunion jeudi.|Semaine
+Vendredi|금요일|geumyoil|금요일 저녁에 뭐 해요?|geumyoil jeonyeoge mwo haeyo? — Tu fais quoi vendredi soir ?|Semaine
+Samedi|토요일|toyoil|토요일에 친구를 만나요.|toyoire chingureul mannayo. — Samedi, je vois un ami.|Semaine
+Dimanche|일요일|iryoil|일요일에는 늦잠을 자요.|iryoireneun neutjjameul jayo. — Le dimanche, je fais la grasse matinée.|Semaine
+On est quel jour ?|오늘 무슨 요일이에요?|oneul museun yoirieyo?|오늘 무슨 요일이에요? 금요일이에요?|oneul museun yoirieyo? geumyoirieyo? — On est quel jour ? Vendredi ?|Semaine
+Cette semaine|이번 주|ibeon ju|이번 주에 시간 있어요?|ibeon jue sigan isseoyo? — Tu as du temps cette semaine ?|Périodes
+La semaine prochaine|다음 주|daeum ju|다음 주에 시험이 있어요.|daeum jue siheomi isseoyo. — J'ai un examen la semaine prochaine.|Périodes
+La semaine dernière|지난주|jinanju|지난주에 부산에 갔어요.|jinanjue busane gasseoyo. — La semaine dernière, je suis allé à Busan.|Périodes
+Le mois prochain|다음 달|daeum dal|다음 달에 이사해요.|daeum dare isahaeyo. — Je déménage le mois prochain.|Périodes
+L'année dernière|작년|jangnyeon|작년에 한국에 처음 왔어요.|jangnyeone hanguge cheoeum wasseoyo. — L'année dernière, je suis venu en Corée pour la première fois.|Périodes
+L'année prochaine|내년|naenyeon|내년에 졸업해요.|naenyeone joreopaeyo. — Je finis mes études l'année prochaine.|Périodes
+Le matin|아침|achim|아침에 커피를 마셔요.|achime keopireul masyeoyo. — Le matin, je bois un café.|Moments
+L'après-midi|오후|ohu|오후에 회의가 있어요.|ohue hoeuiga isseoyo. — J'ai une réunion cet après-midi.|Moments
+Le soir|저녁|jeonyeok|저녁에 같이 밥 먹어요.|jeonyeoge gachi bap meogeoyo. — Mangeons ensemble ce soir.|Moments
+La nuit|밤|bam|밤에 잠이 안 와요.|bame jami an wayo. — La nuit, je n'arrive pas à dormir.|Moments
+Maintenant|지금|jigeum|지금 어디예요?|jigeum eodiyeyo? — Tu es où maintenant ?|Moments
+Tout à l'heure (plus tard)|이따가|ittaga|이따가 전화할게요.|ittaga jeonhwahalgeyo. — Je t'appelle tout à l'heure.|Moments
+Bientôt|곧|got|곧 도착해요.|got dochakaeyo. — J'arrive bientôt.|Moments
+Toujours|항상|hangsang|그 친구는 항상 늦어요.|geu chinguneun hangsang neujeoyo. — Cet ami est toujours en retard.|Fréquence
+Parfois|가끔|gakkeum|가끔 한국 음식을 만들어요.|gakkeum hanguk eumsigeul mandeureoyo. — Parfois, je cuisine coréen.|Fréquence

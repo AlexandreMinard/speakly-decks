@@ -1,0 +1,33 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Téléphone et messages
+#summary:26 phrases pour appeler, laisser un message, envoyer des SMS et des e-mails
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Allô, c'est Paul|Hello, this is Paul.|Hello, this is Paul from the hotel.|Allô, c'est Paul de l'hôtel.|Appeler
+Qui est à l'appareil ?|Who's calling, please?|Sorry, who's calling, please?|Pardon, qui est à l'appareil ?|Appeler
+Je pourrais parler à Anna ?|Could I speak to Anna?|Hi, could I speak to Anna, please?|Bonjour, je pourrais parler à Anna, s'il vous plaît ?|Appeler
+Ne quittez pas|Hold on, please.|Hold on, please, I'll put you through.|Ne quittez pas, je vous la passe.|Appeler
+Elle n'est pas là|She's not available.|I'm sorry, she's not available right now.|Je suis désolé, elle n'est pas disponible pour le moment.|Appeler
+Vous voulez laisser un message ?|Would you like to leave a message?|She's in a meeting. Would you like to leave a message?|Elle est en réunion. Voulez-vous laisser un message ?|Appeler
+Je rappellerai plus tard|I'll call back later.|No problem, I'll call back later.|Pas de souci, je rappellerai plus tard.|Appeler
+Pouvez-vous répéter ?|Could you repeat that?|Sorry, could you repeat that, please?|Pardon, pourriez-vous répéter, s'il vous plaît ?|Problèmes
+Pouvez-vous parler plus lentement ?|Could you speak more slowly?|Could you speak more slowly, please?|Pourriez-vous parler plus lentement, s'il vous plaît ?|Problèmes
+Je vous entends mal|I can't hear you very well.|I can't hear you very well, the line is bad.|Je vous entends mal, la ligne est mauvaise.|Problèmes
+Ça a coupé|We got cut off.|Sorry, we got cut off.|Désolé, ça a coupé.|Problèmes
+Je n'ai plus de batterie|My battery is dying.|I have to be quick, my battery is dying.|Je dois faire vite, je n'ai presque plus de batterie.|Problèmes
+Je n'ai pas de réseau|I have no signal.|I have no signal in the metro.|Je n'ai pas de réseau dans le métro.|Problèmes
+Vous pouvez épeler ?|Could you spell that?|Could you spell your last name, please?|Vous pouvez épeler votre nom, s'il vous plaît ?|Problèmes
+Rappelle-moi|Call me back.|Call me back when you get this.|Rappelle-moi quand tu as ce message.|Messages
+Je t'envoie un texto|I'll text you.|I'll text you the address.|Je t'envoie l'adresse par texto.|Messages
+Désolé, j'ai raté ton appel|Sorry I missed your call.|Sorry I missed your call, I was driving.|Désolé, j'ai raté ton appel, je conduisais.|Messages
+Tu as eu mon message ?|Did you get my message?|Did you get my message about tomorrow?|Tu as eu mon message pour demain ?|Messages
+Je suis en route|I'm on my way.|I'm on my way, see you in ten minutes.|Je suis en route, à dans dix minutes.|Messages
+Pas de nouvelles|I haven't heard from him.|I haven't heard from him since Monday.|Je n'ai pas de nouvelles de lui depuis lundi.|Messages
+Je vous écris au sujet de…|I'm writing about…|I'm writing about my order from last week.|Je vous écris au sujet de ma commande de la semaine dernière.|E-mails
+Vous trouverez ci-joint…|Please find attached…|Please find attached my CV.|Vous trouverez ci-joint mon CV.|E-mails
+Dans l'attente de votre réponse|I look forward to hearing from you.|I look forward to hearing from you soon.|Dans l'attente de votre réponse.|E-mails
+Je vous mets en copie|I'm copying you in.|I'm copying you in on this email.|Je vous mets en copie de cet e-mail.|E-mails
+Cordialement|Best regards|Best regards, Marie Dupont|Cordialement, Marie Dupont|E-mails
+Je reviens vers vous|I'll get back to you.|I'll check and get back to you tomorrow.|Je vérifie et je reviens vers vous demain.|E-mails

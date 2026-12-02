@@ -2,6 +2,22 @@
   "format": 1,
   "decks": [
     {
+      "file": "anglais_entretien.txt",
+      "sha256": "0d330da3d9c8a481a3b6f861c67594c9f5269734bfb80f7c5bd7c71648916314",
+      "deck": "Anglais – Entretien d'embauche",
+      "language": "en",
+      "summary": "26 questions et réponses pour réussir un entretien en anglais",
+      "cards": 26
+    },
+    {
+      "file": "anglais_familier.txt",
+      "sha256": "e853c1d22fc061a5a24df61a701f1bb27f0cf51019a983a4b88d59337bc8f645",
+      "deck": "Anglais – Anglais familier",
+      "language": "en",
+      "summary": "28 mots et tournures familières qu'on entend dans les séries et entre amis",
+      "cards": 28
+    },
+    {
       "file": "anglais_faux_amis.txt",
       "sha256": "ada6f23a2182b1442c096cf3dbf1e0b7b2a4a67c7c411c39efc20ae890b2a4f3",
       "deck": "Anglais – Faux amis",
@@ -32,6 +48,14 @@
       "language": "en",
       "summary": "48 cartes : compter, grands nombres, heure, dates, prix et calculs",
       "cards": 48
+    },
+    {
+      "file": "anglais_opinions.txt",
+      "sha256": "30bbf1b3fe5f8fc5ad232e481225b5b8b0c8c2723d258791c1adde5131b71254",
+      "deck": "Anglais – Donner son avis",
+      "language": "en",
+      "summary": "28 phrases pour donner son opinion, approuver, nuancer et débattre poliment",
+      "cards": 28
     },
     {
       "file": "anglais_oral_expressions.txt",
@@ -82,6 +106,22 @@
       "cards": 30
     },
     {
+      "file": "anglais_sorties.txt",
+      "sha256": "f0cc45f23448aff114420a4846323173df95e29bb7dc2dd4bd950c4b8da44e30",
+      "deck": "Anglais – Sorties et loisirs",
+      "language": "en",
+      "summary": "28 phrases pour proposer une sortie, aller au cinéma, au concert ou au sport",
+      "cards": 28
+    },
+    {
+      "file": "anglais_telephone.txt",
+      "sha256": "02d3b4825f20fef5752c93f82475356dbca565c7b84b9bf0dee9855b1ae5db2f",
+      "deck": "Anglais – Téléphone et messages",
+      "language": "en",
+      "summary": "26 phrases pour appeler, laisser un message, envoyer des SMS et des e-mails",
+      "cards": 26
+    },
+    {
       "file": "anglais_travail.txt",
       "sha256": "8915a382a310fe474e935f736406aa069db08c32d5c903f58f7b8e4d8ac42e59",
       "deck": "Anglais – Travail et réunions",
@@ -96,6 +136,14 @@
       "language": "en",
       "summary": "32 phrases pour l'aéroport, l'hôtel, les transports et les directions",
       "cards": 32
+    },
+    {
+      "file": "coreen_adjectifs.txt",
+      "sha256": "d60c014b6e1dd846a05366ba15a7163747d218e956e1aa3bb9e290c82756bf15",
+      "deck": "Coréen – Adjectifs essentiels",
+      "language": "ko",
+      "summary": "27 adjectifs du quotidien à la forme polie, pour décrire les choses et les gens",
+      "cards": 27
     },
     {
       "file": "coreen_emotions.txt",
@@ -122,12 +170,28 @@
       "cards": 28
     },
     {
+      "file": "coreen_jeunes.txt",
+      "sha256": "5609758a89043bf24c5b661b48d6dad295602201ab3596f9ca72cf150e94a44a",
+      "deck": "Coréen – Langage des jeunes",
+      "language": "ko",
+      "summary": "25 mots à la mode et phrases familières entre amis, comme dans les dramas",
+      "cards": 25
+    },
+    {
       "file": "coreen_kdramas.txt",
       "sha256": "57f0dc84a057705a90375a8f0a7b2f9130642aef91dd36a23d8f9695618f14d4",
       "deck": "Coréen – K-dramas",
       "language": "ko",
       "summary": "30 répliques cultes des séries coréennes (langage familier)",
       "cards": 30
+    },
+    {
+      "file": "coreen_loisirs.txt",
+      "sha256": "3d8d0fccb79d4a9355fb3682d9e7c236ba3c69e04eb0a6e217c7714a94c028a5",
+      "deck": "Coréen – Loisirs et passions",
+      "language": "ko",
+      "summary": "25 phrases pour parler de ses passe-temps, du sport, de la K-pop et des sorties",
+      "cards": 25
     },
     {
       "file": "coreen_meteo.txt",
@@ -176,6 +240,22 @@
       "language": "ko",
       "summary": "26 phrases pour essayer, choisir, payer, échanger et faire détaxer",
       "cards": 26
+    },
+    {
+      "file": "coreen_temps.txt",
+      "sha256": "659cd853740f05624062e1ffc01b5aa0d546b6b3c137b152fb3e27e8d413c9c2",
+      "deck": "Coréen – Jours et moments",
+      "language": "ko",
+      "summary": "28 mots pour les jours de la semaine, hier, demain, les moments de la journée et la fréquence",
+      "cards": 28
+    },
+    {
+      "file": "coreen_travail.txt",
+      "sha256": "f7d0c03c2405a63fb0a843d6244df61afb6f5deae8272968dcfb7e2af6f6571b",
+      "deck": "Coréen – Travail et études",
+      "language": "ko",
+      "summary": "25 phrases pour l'école, la fac, le bureau et les formules de politesse au travail",
+      "cards": 25
     },
     {
       "file": "coreen_verbes.txt",

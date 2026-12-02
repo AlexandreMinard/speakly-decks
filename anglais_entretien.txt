@@ -1,0 +1,33 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Entretien d'embauche
+#summary:26 questions et réponses pour réussir un entretien en anglais
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Parlez-moi de vous|Tell me about yourself.|So, tell me about yourself.|Alors, parlez-moi de vous.|Questions
+Pourquoi voulez-vous ce poste ?|Why do you want this job?|Why do you want this job at our company?|Pourquoi voulez-vous ce poste dans notre entreprise ?|Questions
+Quels sont vos points forts ?|What are your strengths?|What are your main strengths?|Quels sont vos principaux points forts ?|Questions
+Quels sont vos points faibles ?|What are your weaknesses?|And what are your weaknesses?|Et quels sont vos points faibles ?|Questions
+Où vous voyez-vous dans cinq ans ?|Where do you see yourself in five years?|Where do you see yourself in five years?|Où vous voyez-vous dans cinq ans ?|Questions
+Pourquoi avez-vous quitté votre dernier emploi ?|Why did you leave your last job?|Why did you leave your last job?|Pourquoi avez-vous quitté votre dernier emploi ?|Questions
+Quand pouvez-vous commencer ?|When can you start?|If we offer you the job, when can you start?|Si on vous propose le poste, quand pouvez-vous commencer ?|Questions
+Avez-vous des questions ?|Do you have any questions?|Do you have any questions for us?|Avez-vous des questions à nous poser ?|Questions
+J'ai cinq ans d'expérience|I have five years of experience.|I have five years of experience in marketing.|J'ai cinq ans d'expérience dans le marketing.|Se_présenter
+Je suis diplômé en…|I have a degree in…|I have a degree in computer science.|Je suis diplômé en informatique.|Se_présenter
+Je suis responsable de…|I'm in charge of…|I'm in charge of a team of six people.|Je suis responsable d'une équipe de six personnes.|Se_présenter
+Je travaille bien en équipe|I'm a good team player.|I'm a good team player and I like sharing ideas.|Je travaille bien en équipe et j'aime partager des idées.|Se_présenter
+Je suis très organisé|I'm very organised.|I'm very organised and I never miss a deadline.|Je suis très organisé et je ne rate jamais une échéance.|Se_présenter
+J'apprends vite|I'm a fast learner.|I don't know this software yet, but I'm a fast learner.|Je ne connais pas encore ce logiciel, mais j'apprends vite.|Se_présenter
+Je cherche un nouveau défi|I'm looking for a new challenge.|I liked my job, but I'm looking for a new challenge.|J'aimais mon travail, mais je cherche un nouveau défi.|Motivation
+Votre entreprise m'intéresse beaucoup|I'm very interested in your company.|I'm very interested in your company's projects.|Les projets de votre entreprise m'intéressent beaucoup.|Motivation
+J'ai géré un projet important|I managed a big project.|Last year, I managed a big project for a client in Japan.|L'année dernière, j'ai géré un gros projet pour un client au Japon.|Motivation
+Je parle couramment français|I'm fluent in French.|I'm fluent in French and Spanish.|Je parle couramment français et espagnol.|Motivation
+Le salaire|The salary|What is the salary for this position?|Quel est le salaire pour ce poste ?|Conditions
+Un CDI|A permanent contract|Is it a permanent contract?|Est-ce un CDI ?|Conditions
+Un CDD|A fixed-term contract|It's a six-month fixed-term contract.|C'est un CDD de six mois.|Conditions
+Le télétravail est-il possible ?|Is remote work possible?|Is remote work possible two days a week?|Le télétravail est-il possible deux jours par semaine ?|Conditions
+La période d'essai|The probation period|The probation period is three months.|La période d'essai est de trois mois.|Conditions
+Merci de m'avoir reçu|Thank you for your time.|Thank you for your time, it was a pleasure.|Merci de m'avoir reçu, ce fut un plaisir.|Conclure
+Quelle est la prochaine étape ?|What are the next steps?|What are the next steps in the process?|Quelles sont les prochaines étapes du recrutement ?|Conclure
+Nous vous recontacterons|We'll get back to you.|We'll get back to you by the end of the week.|Nous vous recontacterons d'ici la fin de la semaine.|Conclure

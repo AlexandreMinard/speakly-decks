@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Donner son avis
+#summary:28 phrases pour donner son opinion, approuver, nuancer et débattre poliment
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+À mon avis|In my opinion|In my opinion, the first film was better.|À mon avis, le premier film était meilleur.|Donner_son_avis
+Je pense que|I think that|I think that we should leave early.|Je pense qu'on devrait partir tôt.|Donner_son_avis
+Il me semble que|It seems to me that|It seems to me that he's not very happy.|Il me semble qu'il n'est pas très content.|Donner_son_avis
+Personnellement|Personally|Personally, I prefer the countryside.|Personnellement, je préfère la campagne.|Donner_son_avis
+Pour être honnête|To be honest|To be honest, I didn't like the food.|Pour être honnête, je n'ai pas aimé la nourriture.|Donner_son_avis
+Qu'est-ce que tu en penses ?|What do you think?|I want to paint the kitchen blue. What do you think?|Je veux peindre la cuisine en bleu. Qu'est-ce que tu en penses ?|Demander
+Tu es d'accord ?|Do you agree?|It's too expensive, do you agree?|C'est trop cher, tu es d'accord ?|Demander
+Quel est ton avis là-dessus ?|How do you feel about it?|How do you feel about working from home?|Qu'est-ce que tu penses du télétravail ?|Demander
+Je suis tout à fait d'accord|I totally agree.|I totally agree with you.|Je suis tout à fait d'accord avec toi.|Approuver
+Exactement !|Exactly!|Exactly! That's what I've been saying.|Exactement ! C'est ce que je dis depuis le début.|Approuver
+Tu as raison|You're right.|You're right, I should call her.|Tu as raison, je devrais l'appeler.|Approuver
+C'est vrai|That's true.|That's true, I hadn't thought of that.|C'est vrai, je n'y avais pas pensé.|Approuver
+Bonne idée !|Good idea!|Let's take the train? Good idea!|On prend le train ? Bonne idée !|Approuver
+Je ne suis pas d'accord|I disagree.|Sorry, but I disagree.|Désolé, mais je ne suis pas d'accord.|Désapprouver
+Je ne suis pas sûr|I'm not so sure.|It will be easy? I'm not so sure.|Ce sera facile ? Je n'en suis pas si sûr.|Désapprouver
+Je vois les choses autrement|I see it differently.|I understand your point, but I see it differently.|Je comprends ton point de vue, mais je vois les choses autrement.|Désapprouver
+Ce n'est pas faux, mais…|That's a fair point, but…|That's a fair point, but it's still too risky.|Ce n'est pas faux, mais c'est quand même trop risqué.|Nuancer
+Ça dépend|It depends.|Will I come? It depends on the weather.|Est-ce que je viendrai ? Ça dépend du temps.|Nuancer
+D'un côté… de l'autre…|On the one hand… on the other hand…|On the one hand it's cheap, on the other hand it's far.|D'un côté c'est pas cher, de l'autre c'est loin.|Nuancer
+En quelque sorte|Sort of|I sort of understand what you mean.|Je comprends en quelque sorte ce que tu veux dire.|Nuancer
+Plus ou moins|More or less|The project is more or less finished.|Le projet est plus ou moins terminé.|Nuancer
+Ça m'est égal|I don't mind.|Pizza or sushi? I don't mind.|Pizza ou sushi ? Ça m'est égal.|Nuancer
+Je n'ai pas d'avis|I have no opinion.|About politics? I have no opinion.|Sur la politique ? Je n'ai pas d'avis.|Nuancer
+Je préfère|I'd rather|I'd rather stay home tonight.|Je préfère rester à la maison ce soir.|Préférences
+J'adore ça|I love it.|Korean food? I love it!|La cuisine coréenne ? J'adore ça !|Préférences
+Je ne supporte pas ça|I can't stand it.|Loud music in the morning? I can't stand it.|La musique forte le matin ? Je ne supporte pas ça.|Préférences
+Ça vaut le coup|It's worth it.|The museum is expensive, but it's worth it.|Le musée est cher, mais ça vaut le coup.|Préférences
+Ça ne vaut pas le coup|It's not worth it.|Don't buy the cheap one, it's not worth it.|N'achète pas le moins cher, ça ne vaut pas le coup.|Préférences

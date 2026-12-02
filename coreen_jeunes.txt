@@ -1,0 +1,32 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Langage des jeunes
+#summary:25 mots à la mode et phrases familières entre amis, comme dans les dramas
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Génial ! (énorme)|대박!|daebak!|대박! 콘서트 표 구했어!|daebak! konseoteu pyo guhaesseo! — Énorme ! J'ai eu des billets pour le concert !|Réactions
+Quoi ?! (choc)|헐|heol|헐, 진짜? 말도 안 돼.|heol, jinjja? maldo an dwae. — Quoi, sérieux ? C'est pas possible.|Réactions
+Pas possible !|말도 안 돼!|maldo an dwae!|이게 만 원이라고? 말도 안 돼!|ige man woniarago? maldo an dwae! — Ça coûte dix mille wons ? Pas possible !|Réactions
+Sérieux ?|진짜?|jinjja?|진짜? 거짓말 아니지?|jinjja? geojinmal aniji? — Sérieux ? Tu mens pas ?|Réactions
+C'est trop bien|짱이야|jjangiya|이 노래 진짜 짱이야!|i norae jinjja jjangiya! — Cette chanson est trop bien !|Réactions
+C'est dingue|미쳤다|michyeotda|이 영상 미쳤다!|i yeongsang michyeotda! — Cette vidéo est dingue !|Réactions
+C'est gênant (malaise)|어색해|eosaekae|처음 만나서 좀 어색해.|cheoeum mannaseo jom eosaekae. — C'est la première fois qu'on se voit, c'est un peu gênant.|Réactions
+J'avoue (respect)|인정|injeong|인정! 네 말이 맞아.|injeong! ne mari maja. — J'avoue ! Tu as raison.|Réactions
+Un americano glacé (abrégé)|아아|aa|나는 아아 한 잔!|naneun aa han jan! — Pour moi, un americano glacé !|Mots_à_la_mode
+Un selfie|셀카|selka|같이 셀카 찍자!|gachi selka jjikjja! — Prenons un selfie ensemble !|Mots_à_la_mode
+Meilleur ami (BFF)|베프|bepeu|얘는 내 베프야.|yaeneun nae bepeuya. — C'est mon meilleur ami.|Mots_à_la_mode
+Un encas de minuit|야식|yasik|야식으로 치킨 먹을래?|yasigeuro chikin meogeullae? — On mange du poulet frit en encas de minuit ?|Mots_à_la_mode
+Poulet frit et bière|치맥|chimaek|금요일엔 치맥이지!|geumyoiren chimaegiji! — Le vendredi, c'est poulet-bière !|Mots_à_la_mode
+Un rendez-vous arrangé|소개팅|sogaeting|주말에 소개팅 있어.|jumare sogaeting isseo. — J'ai un rendez-vous arrangé ce week-end.|Mots_à_la_mode
+Bûcher à fond|열공|yeolgong|시험 기간이라 열공 중이야.|siheom giganira yeolgong jungiya. — C'est la période d'examens, je bûche à fond.|Mots_à_la_mode
+Insta|인스타|inseuta|너 인스타 해?|neo inseuta hae? — T'es sur Insta ?|Mots_à_la_mode
+T'es où ?|어디야?|eodiya?|나 도착했어. 어디야?|na dochakaesseo. eodiya? — Je suis arrivé. T'es où ?|Entre_amis
+J'arrive tout de suite|금방 갈게|geumbang galge|미안, 금방 갈게!|mian, geumbang galge! — Désolé, j'arrive tout de suite !|Entre_amis
+Tu fais quoi ?|뭐 해?|mwo hae?|심심해. 뭐 해?|simsimhae. mwo hae? — Je m'ennuie. Tu fais quoi ?|Entre_amis
+On y va !|가자!|gaja!|다 왔어? 가자!|da wasseo? gaja! — Tout le monde est là ? On y va !|Entre_amis
+Désolé (familier)|미안|mian|미안, 늦었어.|mian, neujeosseo. — Désolé, je suis en retard.|Entre_amis
+Merci (familier)|고마워|gomawo|도와줘서 고마워!|dowajwoseo gomawo! — Merci de m'avoir aidé !|Entre_amis
+Tu vas bien ? (familier)|잘 지냈어?|jal jinaesseo?|오랜만이야! 잘 지냈어?|oraenmaniya! jal jinaesseo? — Ça fait longtemps ! Tu vas bien ?|Entre_amis
+Laisse tomber|됐어|dwaesseo|됐어, 신경 쓰지 마.|dwaesseo, singyeong sseuji ma. — Laisse tomber, t'en fais pas.|Entre_amis
+Courage ! (fighting)|파이팅!|paiting!|내일 시험이지? 파이팅!|naeil siheomiji? paiting! — Ton examen, c'est demain ? Courage !|Entre_amis

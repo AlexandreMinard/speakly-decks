@@ -1,0 +1,34 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Adjectifs essentiels
+#summary:27 adjectifs du quotidien à la forme polie, pour décrire les choses et les gens
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+C'est grand|커요|keoyo|이 방은 정말 커요.|i bangeun jeongmal keoyo. — Cette pièce est vraiment grande.|Taille_et_distance
+C'est petit|작아요|jagayo|제 방은 좀 작아요.|je bangeun jom jagayo. — Ma chambre est un peu petite.|Taille_et_distance
+C'est long|길어요|gireoyo|제 동생은 머리가 길어요.|je dongsaengeun meoriga gireoyo. — Ma petite sœur a les cheveux longs.|Taille_et_distance
+C'est court|짧아요|jjalbayo|이 치마는 너무 짧아요.|i chimaneun neomu jjalbayo. — Cette jupe est trop courte.|Taille_et_distance
+C'est loin|멀어요|meoreoyo|집에서 회사까지 멀어요.|jibeseo hoesakkaji meoreoyo. — C'est loin, de chez moi au bureau.|Taille_et_distance
+C'est proche|가까워요|gakkawoyo|우리 집은 역에서 가까워요.|uri jibeun yeogeseo gakkawoyo. — Ma maison est proche de la gare.|Taille_et_distance
+C'est cher|비싸요|bissayo|서울은 집값이 비싸요.|seoureun jipkkapsi bissayo. — À Séoul, les logements sont chers.|Qualités
+Ce n'est pas cher|싸요|ssayo|시장은 과일이 싸요.|sijangeun gwairi ssayo. — Au marché, les fruits ne sont pas chers.|Qualités
+C'est délicieux|맛있어요|masisseoyo|이 떡볶이 진짜 맛있어요.|i tteokppokki jinjja masisseoyo. — Ces tteokbokki sont vraiment délicieux.|Qualités
+Ce n'est pas bon|맛없어요|madeopseoyo|이 빵은 맛없어요.|i ppangeun madeopseoyo. — Ce pain n'est pas bon.|Qualités
+C'est difficile|어려워요|eoryeowoyo|한국어 발음이 어려워요.|hangugeo bareumi eoryeowoyo. — La prononciation coréenne est difficile.|Qualités
+C'est facile|쉬워요|swiwoyo|이 문제는 쉬워요.|i munjeneun swiwoyo. — Ce problème est facile.|Qualités
+C'est intéressant|재미있어요|jaemiisseoyo|이 드라마 정말 재미있어요.|i deurama jeongmal jaemiisseoyo. — Ce drama est vraiment captivant.|Qualités
+C'est ennuyeux|재미없어요|jaemieopseoyo|그 수업은 재미없어요.|geu sueobeun jaemieopseoyo. — Ce cours est ennuyeux.|Qualités
+C'est joli|예뻐요|yeppeoyo|이 꽃 정말 예뻐요.|i kkot jeongmal yeppeoyo. — Cette fleur est vraiment jolie.|Personnes
+Il est beau (homme)|잘생겼어요|jalsaenggyeosseoyo|그 배우 정말 잘생겼어요.|geu baeu jeongmal jalsaenggyeosseoyo. — Cet acteur est vraiment beau.|Personnes
+Il est gentil|친절해요|chinjeolhaeyo|선생님이 아주 친절해요.|seonsaengnimi aju chinjeolhaeyo. — Le professeur est très gentil.|Personnes
+C'est mignon|귀여워요|gwiyeowoyo|강아지가 너무 귀여워요!|gangajiga neomu gwiyeowoyo! — Le chiot est trop mignon !|Personnes
+Il est drôle|웃겨요|utkkyeoyo|제 친구는 정말 웃겨요.|je chinguneun jeongmal utkkyeoyo. — Mon ami est vraiment drôle.|Personnes
+Je suis occupé|바빠요|bappayo|요즘 일 때문에 바빠요.|yojeum il ttaemune bappayo. — Ces temps-ci, je suis occupé par le travail.|Personnes
+C'est propre|깨끗해요|kkaekkeutaeyo|호텔 방이 깨끗해요.|hotel bangi kkaekkeutaeyo. — La chambre d'hôtel est propre.|Choses
+C'est sale|더러워요|deoreowoyo|신발이 더러워요.|sinbari deoreowoyo. — Les chaussures sont sales.|Choses
+C'est calme|조용해요|joyonghaeyo|이 카페는 조용해요.|i kapeneun joyonghaeyo. — Ce café est calme.|Choses
+C'est bruyant|시끄러워요|sikkeureowoyo|옆집이 너무 시끄러워요.|yeopjjibi neomu sikkeureowoyo. — Les voisins sont trop bruyants.|Choses
+C'est neuf|새 거예요|sae geoyeyo|이 핸드폰은 새 거예요.|i haendeuponeun sae geoyeyo. — Ce téléphone est neuf.|Choses
+C'est lourd|무거워요|mugeowoyo|가방이 너무 무거워요.|gabangi neomu mugeowoyo. — Le sac est trop lourd.|Choses
+C'est léger|가벼워요|gabyeowoyo|이 노트북은 가벼워요.|i noteubugeun gabyeowoyo. — Cet ordinateur portable est léger.|Choses

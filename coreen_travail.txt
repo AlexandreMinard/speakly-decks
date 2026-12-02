@@ -1,0 +1,32 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Travail et études
+#summary:25 phrases pour l'école, la fac, le bureau et les formules de politesse au travail
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Je suis étudiant|학생이에요|haksaengieyo|저는 대학생이에요.|jeoneun daehaksaengieyo. — Je suis étudiant à l'université.|Études
+Qu'est-ce que tu étudies ?|뭘 전공해요?|mwol jeongonghaeyo?|대학교에서 뭘 전공해요?|daehakkyoeseo mwol jeongonghaeyo? — Qu'est-ce que tu étudies à la fac ?|Études
+Un examen|시험|siheom|내일 시험이 있어요.|naeil siheomi isseoyo. — J'ai un examen demain.|Études
+Les devoirs|숙제|sukjje|숙제 다 했어요?|sukjje da haesseoyo? — Tu as fini tes devoirs ?|Études
+La bibliothèque|도서관|doseogwan|도서관에서 공부해요.|doseogwaneseo gongbuhaeyo. — J'étudie à la bibliothèque.|Études
+J'ai réussi l'examen|시험에 붙었어요|siheome buteosseoyo|드디어 시험에 붙었어요!|deudieo siheome buteosseoyo! — J'ai enfin réussi l'examen !|Études
+J'ai raté l'examen|시험에 떨어졌어요|siheome tteoreojyeosseoyo|아쉽게도 시험에 떨어졌어요.|aswipkkedo siheome tteoreojyeosseoyo. — Malheureusement, j'ai raté l'examen.|Études
+Je fais un stage|인턴을 해요|inteoneul haeyo|여름에 회사에서 인턴을 해요.|yeoreume hoesaeseo inteoneul haeyo. — Cet été, je fais un stage en entreprise.|Études
+Que faites-vous dans la vie ?|무슨 일 하세요?|museun il haseyo?|실례지만, 무슨 일 하세요?|sillyejiman, museun il haseyo? — Excusez-moi, que faites-vous dans la vie ?|Au_bureau
+Je suis employé de bureau|회사원이에요|hoesawonieyo|저는 평범한 회사원이에요.|jeoneun pyeongbeomhan hoesawonieyo. — Je suis un simple employé de bureau.|Au_bureau
+Une réunion|회의|hoeui|세 시에 회의가 있어요.|se sie hoeuiga isseoyo. — J'ai une réunion à trois heures.|Au_bureau
+Faire des heures sup'|야근해요|yageunhaeyo|오늘도 야근해요.|oneuldo yageunhaeyo. — Ce soir encore, je fais des heures sup'.|Au_bureau
+Chef (d'équipe)|팀장님|timjangnim|팀장님, 보고서 다 했어요.|timjangnim, bogoseo da haesseoyo. — Chef, j'ai fini le rapport.|Au_bureau
+Des congés|휴가|hyuga|다음 주에 휴가 가요.|daeum jue hyuga gayo. — Je pars en congé la semaine prochaine.|Au_bureau
+Le salaire|월급|wolgeup|월급날이 언제예요?|wolgeumnari eonjeyeyo? — C'est quand, le jour de paie ?|Au_bureau
+Le dîner d'équipe|회식|hoesik|오늘 저녁에 회식이 있어요.|oneul jeonyeoge hoesigi isseoyo. — Ce soir, il y a un dîner d'équipe.|Au_bureau
+Le télétravail|재택근무|jaetaekkeunmu|오늘은 재택근무해요.|oneureun jaetaekkeunmuhaeyo. — Aujourd'hui, je télétravaille.|Au_bureau
+Je cherche du travail|일자리를 찾고 있어요|iljjarireul chakko isseoyo|요즘 일자리를 찾고 있어요.|yojeum iljjarireul chakko isseoyo. — En ce moment, je cherche du travail.|Emploi
+Un entretien d'embauche|면접|myeonjeop|내일 면접이 있어요.|naeil myeonjeobi isseoyo. — J'ai un entretien demain.|Emploi
+J'ai démissionné|회사를 그만뒀어요|hoesareul geumandwosseoyo|작년에 회사를 그만뒀어요.|jangnyeone hoesareul geumandwosseoyo. — J'ai quitté mon entreprise l'an dernier.|Emploi
+Je suis nouveau ici|신입이에요|sinibieyo|안녕하세요, 이번에 들어온 신입이에요.|annyeonghaseyo, ibeone deureoon sinibieyo. — Bonjour, je suis le nouveau.|Formules
+Je vais faire de mon mieux|열심히 하겠습니다|yeolsimhi hagetseumnida|처음이지만 열심히 하겠습니다!|cheoeumijiman yeolsimhi hagetseumnida! — C'est ma première fois, mais je vais faire de mon mieux !|Formules
+Bon courage (au travail)|수고하세요|sugohaseyo|그럼 수고하세요!|geureom sugohaseyo! — Bon, bon courage !|Formules
+Merci pour votre travail|수고하셨습니다|sugohasyeotseumnida|오늘 하루 수고하셨습니다.|oneul haru sugohasyeotseumnida. — Merci pour votre travail aujourd'hui.|Formules
+Je m'en vais avant vous|먼저 가 보겠습니다|meonjeo ga bogetseumnida|죄송하지만 먼저 가 보겠습니다.|joesonghajiman meonjeo ga bogetseumnida. — Excusez-moi, je m'en vais avant vous.|Formules

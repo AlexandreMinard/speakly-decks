@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Anglais familier
+#summary:28 mots et tournures familières qu'on entend dans les séries et entre amis
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Quoi de neuf ?|What's up?|Hey, what's up? Long time no see!|Salut, quoi de neuf ? Ça fait longtemps !|Saluer
+Ça fait une paye !|Long time no see!|Long time no see! How have you been?|Ça fait une paye ! Comment tu vas ?|Saluer
+Mec, mon pote|Dude|Dude, you have to see this video!|Mec, faut que tu voies cette vidéo !|Saluer
+Ça roule, tranquille|All good.|Don't worry about it, all good.|T'inquiète, ça roule.|Saluer
+À plus !|See ya!|I gotta go, see ya!|Faut que j'y aille, à plus !|Saluer
+Faut que j'y aille|I gotta go.|Sorry, I gotta go, my bus is here.|Désolé, faut que j'y aille, mon bus est là.|Raccourcis
+Je vais (faire)|I'm gonna|I'm gonna grab a coffee, want one?|Je vais prendre un café, t'en veux un ?|Raccourcis
+J'ai envie de|I wanna|I wanna go to the beach this weekend.|J'ai envie d'aller à la plage ce week-end.|Raccourcis
+Tu sais quoi ?|Guess what?|Guess what? I got the job!|Tu sais quoi ? J'ai eu le poste !|Raccourcis
+C'est génial|It's awesome.|The concert was awesome!|Le concert était génial !|Réagir
+C'est nul|It sucks.|My phone is broken, it sucks.|Mon téléphone est cassé, c'est nul.|Réagir
+Sans blague ?|No way!|No way! You met Taylor Swift?|Sans blague ! Tu as rencontré Taylor Swift ?|Réagir
+Sérieux ?|Seriously?|Seriously? You've never seen Star Wars?|Sérieux ? T'as jamais vu Star Wars ?|Réagir
+Trop bien !|Sweet!|You got tickets? Sweet!|T'as eu des billets ? Trop bien !|Réagir
+C'est chaud, c'est dur|That's rough.|You lost your wallet? That's rough.|T'as perdu ton portefeuille ? C'est chaud.|Réagir
+Ça m'est égal|Whatever.|Pizza or burgers? Whatever, I'm starving.|Pizza ou burgers ? Peu importe, je meurs de faim.|Réagir
+Je suis crevé|I'm beat.|I worked twelve hours today, I'm beat.|J'ai bossé douze heures aujourd'hui, je suis crevé.|État
+Je meurs de faim|I'm starving.|Let's eat, I'm starving!|On mange, je meurs de faim !|État
+Je suis fauché|I'm broke.|I can't come, I'm broke until payday.|Je peux pas venir, je suis fauché jusqu'à la paie.|État
+J'ai la flemme|I can't be bothered.|I can't be bothered to cook tonight.|J'ai la flemme de cuisiner ce soir.|État
+Je suis à fond dedans|I'm really into it.|I started yoga and I'm really into it.|J'ai commencé le yoga et je suis à fond dedans.|État
+Traîner, glander|To hang out|We just hung out at the park all afternoon.|On a juste traîné au parc tout l'après-midi.|Sortir
+Faire la fête|To party|We partied until three in the morning.|On a fait la fête jusqu'à trois heures du matin.|Sortir
+Je t'invite|It's on me.|Put your wallet away, it's on me.|Range ton portefeuille, je t'invite.|Sortir
+Un truc|A thing|What's that thing on the table?|C'est quoi ce truc sur la table ?|Mots_utiles
+Genre…|Like…|And he was, like, totally shocked.|Et lui, genre, il était complètement choqué.|Mots_utiles
+Carrément|Totally|Are you coming? Totally!|Tu viens ? Carrément !|Mots_utiles
+Pas de souci|No worries.|Thanks for the help! — No worries.|Merci pour l'aide ! — Pas de souci.|Mots_utiles

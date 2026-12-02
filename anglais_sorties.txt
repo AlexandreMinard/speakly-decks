@@ -1,0 +1,35 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Sorties et loisirs
+#summary:28 phrases pour proposer une sortie, aller au cinéma, au concert ou au sport
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Tu es libre ce soir ?|Are you free tonight?|Are you free tonight? Let's go out.|Tu es libre ce soir ? On sort.|Proposer
+Ça te dit de… ?|Do you fancy…?|Do you fancy going to the cinema?|Ça te dit d'aller au cinéma ?|Proposer
+Et si on allait… ?|How about going…?|How about going to the beach on Sunday?|Et si on allait à la plage dimanche ?|Proposer
+On se retrouve où ?|Where shall we meet?|Where shall we meet? At the station?|On se retrouve où ? À la gare ?|Proposer
+Rendez-vous à huit heures|Let's meet at eight.|Let's meet at eight in front of the theatre.|Rendez-vous à huit heures devant le théâtre.|Proposer
+Avec plaisir !|I'd love to!|A picnic? I'd love to!|Un pique-nique ? Avec plaisir !|Répondre
+Je ne peux pas, désolé|Sorry, I can't make it.|Sorry, I can't make it on Friday.|Désolé, je ne peux pas vendredi.|Répondre
+Une autre fois ?|Maybe another time?|I'm busy tonight. Maybe another time?|Je suis pris ce soir. Une autre fois ?|Répondre
+Je serai un peu en retard|I'll be a bit late.|Start without me, I'll be a bit late.|Commencez sans moi, je serai un peu en retard.|Répondre
+Deux places pour le film de neuf heures|Two tickets for the nine o'clock showing.|Two tickets for the nine o'clock showing, please.|Deux places pour la séance de neuf heures, s'il vous plaît.|Cinéma_et_spectacles
+Il passe en version originale ?|Is it in the original version?|Is the film in the original version with subtitles?|Le film passe en version originale sous-titrée ?|Cinéma_et_spectacles
+C'est complet|It's sold out.|Sorry, tonight's show is sold out.|Désolé, le spectacle de ce soir est complet.|Cinéma_et_spectacles
+Le film était génial|The film was brilliant.|The film was brilliant, especially the ending.|Le film était génial, surtout la fin.|Cinéma_et_spectacles
+Qui joue dedans ?|Who's in it?|A new spy film? Who's in it?|Un nouveau film d'espionnage ? Qui joue dedans ?|Cinéma_et_spectacles
+Le groupe joue ce soir|The band is playing tonight.|My favourite band is playing tonight!|Mon groupe préféré joue ce soir !|Cinéma_et_spectacles
+Je fais du sport deux fois par semaine|I work out twice a week.|I work out twice a week at the gym.|Je fais du sport deux fois par semaine à la salle.|Sport
+Je cours le matin|I go running in the morning.|I go running in the morning before work.|Je cours le matin avant le travail.|Sport
+Tu fais quel sport ?|What sports do you play?|What sports do you play?|Tu fais quel sport ?|Sport
+Qui a gagné ?|Who won?|Did you watch the match? Who won?|Tu as vu le match ? Qui a gagné ?|Sport
+C'était match nul|It was a draw.|It was a draw, two all.|C'était match nul, deux partout.|Sport
+Je suis fan de|I'm a big fan of|I'm a big fan of tennis.|Je suis un grand fan de tennis.|Loisirs
+Pendant mon temps libre|In my free time|In my free time, I like reading and painting.|Pendant mon temps libre, j'aime lire et peindre.|Loisirs
+Je joue de la guitare|I play the guitar.|I play the guitar in a small band.|Je joue de la guitare dans un petit groupe.|Loisirs
+J'aime faire de la randonnée|I like hiking.|I like hiking in the mountains.|J'aime faire de la randonnée en montagne.|Loisirs
+Je collectionne les vinyles|I collect vinyl records.|I collect vinyl records from the seventies.|Je collectionne les vinyles des années soixante-dix.|Loisirs
+On s'est bien amusés|We had a great time.|Thanks for inviting me, we had a great time!|Merci de m'avoir invité, on s'est bien amusés !|Après
+On remet ça bientôt ?|Let's do it again soon?|That was fun! Let's do it again soon?|C'était sympa ! On remet ça bientôt ?|Après
+Je te raccompagne ?|Shall I walk you home?|It's late. Shall I walk you home?|Il est tard. Je te raccompagne ?|Après

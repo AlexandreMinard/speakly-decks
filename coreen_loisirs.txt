@@ -1,0 +1,32 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Loisirs et passions
+#summary:25 phrases pour parler de ses passe-temps, du sport, de la K-pop et des sorties
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Quel est ton passe-temps ?|취미가 뭐예요?|chwimiga mwoyeyo?|취미가 뭐예요? 저는 요리예요.|chwimiga mwoyeyo? jeoneun yoriyeyo. — Quel est ton passe-temps ? Moi, c'est la cuisine.|Passe-temps
+J'aime lire|책 읽는 걸 좋아해요|chaek ingneun geol joahaeyo|주말에는 카페에서 책 읽는 걸 좋아해요.|jumareneun kapeeseo chaek ingneun geol joahaeyo. — Le week-end, j'aime lire dans un café.|Passe-temps
+Je dessine|그림을 그려요|geurimeul geuryeoyo|시간 있을 때 그림을 그려요.|sigan isseul ttae geurimeul geuryeoyo. — Quand j'ai le temps, je dessine.|Passe-temps
+Je prends des photos|사진을 찍어요|sajineul jjigeoyo|여행할 때 사진을 많이 찍어요.|yeohaenghal ttae sajineul mani jjigeoyo. — En voyage, je prends beaucoup de photos.|Passe-temps
+Je joue de la guitare|기타를 쳐요|gitareul chyeoyo|매일 저녁 기타를 쳐요.|maeil jeonyeok gitareul chyeoyo. — Je joue de la guitare tous les soirs.|Passe-temps
+Je joue du piano|피아노를 쳐요|pianoreul chyeoyo|어릴 때부터 피아노를 쳐요.|eoril ttaebuteo pianoreul chyeoyo. — Je joue du piano depuis que je suis petit.|Passe-temps
+J'apprends à danser|춤을 배워요|chumeul baewoyo|요즘 케이팝 춤을 배워요.|yojeum keipap chumeul baewoyo. — En ce moment, j'apprends des chorégraphies K-pop.|Passe-temps
+Je vais au karaoké|노래방에 가요|noraebange gayo|친구들이랑 노래방에 가요.|chingudeurirang noraebange gayo. — Je vais au karaoké avec mes amis.|Sorties
+On va au cinéma ?|영화 보러 갈래요?|yeonghwa boreo gallaeyo?|토요일에 영화 보러 갈래요?|toyoire yeonghwa boreo gallaeyo? — On va au cinéma samedi ?|Sorties
+Je vais à un concert|콘서트에 가요|konseoteue gayo|다음 달에 콘서트에 가요.|daeum dare konseoteue gayo. — Je vais à un concert le mois prochain.|Sorties
+Allons au café|카페 가요|kape gayo|날씨 좋은데 카페 가요.|nalssi joeunde kape gayo. — Il fait beau, allons au café.|Sorties
+Tu veux venir avec nous ?|같이 갈래요?|gachi gallaeyo?|우리 등산 가는데 같이 갈래요?|uri deungsan ganeunde gachi gallaeyo? — On va faire une randonnée, tu veux venir ?|Sorties
+C'était super amusant !|정말 재미있었어요!|jeongmal jaemiisseosseoyo!|어제 축제 정말 재미있었어요!|eoje chukjje jeongmal jaemiisseosseoyo! — Le festival d'hier était super amusant !|Sorties
+Je fais de la randonnée|등산해요|deungsanhaeyo|주말마다 북한산에서 등산해요.|jumalmada bukansaneseo deungsanhaeyo. — Tous les week-ends, je randonne au mont Bukhansan.|Sport
+Je nage|수영해요|suyeonghaeyo|여름에는 매일 수영해요.|yeoreumeneun maeil suyeonghaeyo. — En été, je nage tous les jours.|Sport
+Je fais du yoga|요가해요|yogahaeyo|아침마다 요가해요.|achimmada yogahaeyo. — Je fais du yoga tous les matins.|Sport
+Je joue au foot|축구해요|chukkuhaeyo|친구들이랑 축구해요.|chingudeurirang chukkuhaeyo. — Je joue au foot avec mes amis.|Sport
+Tu aimes quel sport ?|무슨 운동 좋아해요?|museun undong joahaeyo?|무슨 운동 좋아해요? 저는 테니스요.|museun undong joahaeyo? jeoneun teniseuyo. — Tu aimes quel sport ? Moi, le tennis.|Sport
+Je regarde le baseball|야구 봐요|yagu bwayo|야구장에서 야구 봐요.|yagujangeseo yagu bwayo. — Je regarde le baseball au stade.|Sport
+J'adore la K-pop|케이팝을 좋아해요|keipabeul joahaeyo|저는 케이팝을 정말 좋아해요.|jeoneun keipabeul jeongmal joahaeyo. — J'adore vraiment la K-pop.|Culture
+Ton chanteur préféré ?|제일 좋아하는 가수가 누구예요?|jeil joahaneun gasuga nuguyeyo?|요즘 제일 좋아하는 가수가 누구예요?|yojeum jeil joahaneun gasuga nuguyeyo? — En ce moment, c'est qui ton chanteur préféré ?|Culture
+Regarder une série d'une traite|정주행해요|jeongjuhaenghaeyo|주말에 드라마를 정주행해요.|jumare deuramareul jeongjuhaenghaeyo. — Ce week-end, je regarde la série d'une traite.|Culture
+Je vais à une exposition|전시회에 가요|jeonsihoee gayo|미술관 전시회에 가요.|misulgwan jeonsihoee gayo. — Je vais voir une expo au musée d'art.|Culture
+Je pars en voyage|여행 가요|yeohaeng gayo|방학에 제주도로 여행 가요.|banghage jejudoro yeohaeng gayo. — Pendant les vacances, je pars en voyage à Jeju.|Culture
+Je fais du camping|캠핑 가요|kaemping gayo|이번 주말에 캠핑 가요.|ibeon jumare kaemping gayo. — Ce week-end, je vais faire du camping.|Culture

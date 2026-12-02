@@ -1,0 +1,55 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Nombres
+#summary:48 cartes : compter, grands nombres, heure, dates, prix et calculs
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+13 (treize)|thirteen|My daughter is thirteen.|Ma fille a treize ans.|Compter
+30 (trente)|thirty|It takes thirty minutes by bus.|Il faut trente minutes en bus.|Compter
+13 ou 30 ? Insister sur la bonne syllabe|thirTEEN / THIRty|Did you say thirteen or thirty?|Tu as dit treize ou trente ?|Compter
+15 (quinze)|fifteen|The shop opens in fifteen minutes.|Le magasin ouvre dans quinze minutes.|Compter
+40 (quarante)|forty|He's in his forties.|Il a la quarantaine.|Compter
+50 (cinquante)|fifty|Fifty people came to the party.|Cinquante personnes sont venues à la fête.|Compter
+88 (quatre-vingt-huit)|eighty-eight|The piano has eighty-eight keys.|Le piano a quatre-vingt-huit touches.|Compter
+99 (quatre-vingt-dix-neuf)|ninety-nine|It costs ninety-nine cents.|Ça coûte quatre-vingt-dix-neuf cents.|Compter
+Zéro (dans un numéro de téléphone)|oh|My number is oh-seven, two-five…|Mon numéro, c'est zéro-sept, deux-cinq…|Compter
+Un nombre pair / impair|an even number / an odd number|Seven is an odd number.|Sept est un nombre impair.|Compter
+100 (cent)|one hundred / a hundred|I've told you a hundred times!|Je te l'ai dit cent fois !|Grands_nombres
+105 (cent cinq)|one hundred and five / one hundred five|The museum is at one hundred and five Main Street.|Le musée est au cent cinq, Main Street.|Grands_nombres
+250 (deux cent cinquante)|two hundred and fifty / two hundred fifty|The room holds two hundred and fifty people.|La salle peut accueillir deux cent cinquante personnes.|Grands_nombres
+1 000 (mille)|one thousand / a thousand|A thousand thanks!|Mille mercis !|Grands_nombres
+2 500 (deux mille cinq cents)|two thousand five hundred|The flight is two thousand five hundred kilometres.|Le vol fait deux mille cinq cents kilomètres.|Grands_nombres
+Un million|one million / a million|The town has about a million people.|La ville compte environ un million d'habitants.|Grands_nombres
+Un milliard|one billion / a billion|The company is worth a billion dollars.|L'entreprise vaut un milliard de dollars.|Grands_nombres
+Des centaines de…|hundreds of|There were hundreds of people at the concert.|Il y avait des centaines de personnes au concert.|Grands_nombres
+Des milliers de…|thousands of|Thousands of tourists visit every summer.|Des milliers de touristes viennent chaque été.|Grands_nombres
+Premier / deuxième / troisième|first / second / third|This is my first time in London.|C'est ma première fois à Londres.|Ordinaux
+Vingt et unième|twenty-first|The twenty-first century.|Le vingt et unième siècle.|Ordinaux
+Le troisième étage|the third floor|My office is on the third floor.|Mon bureau est au troisième étage.|Ordinaux
+Pour la dernière fois|for the last time|I'm telling you for the last time.|Je te le dis pour la dernière fois.|Ordinaux
+Quelle heure est-il ?|What time is it?|Excuse me, what time is it?|Excusez-moi, quelle heure est-il ?|Heure
+Il est trois heures pile|It's three o'clock.|It's three o'clock, let's go.|Il est trois heures pile, on y va.|Heure
+Sept heures et demie|half past seven / seven thirty|Dinner is at half past seven.|Le dîner est à sept heures et demie.|Heure
+Dix heures et quart|a quarter past ten|The train leaves at a quarter past ten.|Le train part à dix heures et quart.|Heure
+Midi moins le quart|a quarter to twelve|Let's meet at a quarter to twelve.|Retrouvons-nous à midi moins le quart.|Heure
+Huit heures du soir|eight p.m. / eight in the evening|The show starts at eight p.m.|Le spectacle commence à huit heures du soir.|Heure
+Dans une demi-heure|in half an hour|I'll be there in half an hour.|Je serai là dans une demi-heure.|Heure
+Le 14 juillet|the fourteenth of July / July fourteenth|My birthday is on the fourteenth of July.|Mon anniversaire est le 14 juillet.|Dates
+En 1984 (l'année)|in nineteen eighty-four|I was born in nineteen eighty-four.|Je suis né en 1984.|Dates
+En 2005 (l'année)|in two thousand and five / in two thousand five|We moved here in two thousand and five.|Nous avons emménagé ici en 2005.|Dates
+Les années 80|the eighties|I love music from the eighties.|J'adore la musique des années 80.|Dates
+Il y a deux semaines|two weeks ago|I saw her two weeks ago.|Je l'ai vue il y a deux semaines.|Dates
+Ça coûte combien ?|How much is it?|How much is it for two tickets?|Combien ça coûte pour deux billets ?|Argent
+9,99 £|nine pounds ninety-nine|That's nine pounds ninety-nine, please.|Ça fera 9,99 livres, s'il vous plaît.|Argent
+20 dollars|twenty dollars / twenty bucks|Can you lend me twenty bucks?|Tu peux me prêter vingt dollars ?|Argent
+La moitié du prix|half price|Everything is half price today.|Tout est à moitié prix aujourd'hui.|Argent
+Gardez la monnaie|Keep the change.|Here's twenty, keep the change.|Voilà vingt, gardez la monnaie.|Argent
+La moitié|half|I only ate half of it.|Je n'en ai mangé que la moitié.|Quantités_et_calculs
+Un quart / trois quarts|a quarter / three quarters|Three quarters of the class passed.|Les trois quarts de la classe ont réussi.|Quantités_et_calculs
+Cinquante pour cent|fifty percent|There's a fifty percent chance of rain.|Il y a cinquante pour cent de risque de pluie.|Quantités_et_calculs
+Un virgule cinq (1,5)|one point five|It's one point five kilometres from here.|C'est à un kilomètre et demi d'ici.|Quantités_et_calculs
+Deux fois plus|twice as much|It costs twice as much in London.|Ça coûte deux fois plus cher à Londres.|Quantités_et_calculs
+Deux plus deux font quatre|Two plus two is four.|Two plus two is four, easy!|Deux plus deux font quatre, facile !|Quantités_et_calculs
+Une douzaine|a dozen|A dozen eggs, please.|Une douzaine d'œufs, s'il vous plaît.|Quantités_et_calculs
+Environ / à peu près|about / around|There were about twenty people.|Il y avait environ vingt personnes.|Quantités_et_calculs

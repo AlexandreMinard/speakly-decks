@@ -1,0 +1,39 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Phrasal verbs
+#summary:32 verbes à particule indispensables à l'oral, avec exemples
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Se lever (du lit)|to get up|I get up at seven every morning.|Je me lève à sept heures tous les matins.|Vie_quotidienne
+Se réveiller|to wake up|I woke up in the middle of the night.|Je me suis réveillé au milieu de la nuit.|Vie_quotidienne
+Allumer / éteindre|to turn on / to turn off|Can you turn off the lights?|Tu peux éteindre la lumière ?|Vie_quotidienne
+Monter / baisser le son|to turn up / to turn down|Turn the music down, please.|Baisse la musique, s'il te plaît.|Vie_quotidienne
+Ranger|to tidy up|I need to tidy up my room.|Il faut que je range ma chambre.|Vie_quotidienne
+Jeter|to throw away|Don't throw that away!|Ne jette pas ça !|Vie_quotidienne
+Essayer (un vêtement)|to try on|Can I try these shoes on?|Je peux essayer ces chaussures ?|Vie_quotidienne
+Remplir (un formulaire)|to fill in / to fill out|Please fill in this form.|Veuillez remplir ce formulaire.|Vie_quotidienne
+Chercher (un mot, une info)|to look up|I looked it up in the dictionary.|Je l'ai cherché dans le dictionnaire.|Vie_quotidienne
+S'occuper de|to look after|Can you look after my cat this weekend?|Tu peux t'occuper de mon chat ce week-end ?|Vie_quotidienne
+Attendre avec impatience|to look forward to|I'm looking forward to seeing you.|J'ai hâte de te voir.|Relations
+S'entendre avec|to get on with|I get on well with my neighbours.|Je m'entends bien avec mes voisins.|Relations
+Rompre (une relation)|to break up|They broke up last year.|Ils ont rompu l'année dernière.|Relations
+Se réconcilier|to make up|They had a fight, but they made up.|Ils se sont disputés, mais ils se sont réconciliés.|Relations
+Passer voir quelqu'un|to drop by|Drop by whenever you want.|Passe quand tu veux.|Relations
+Laisser tomber quelqu'un|to let down|I won't let you down.|Je ne te laisserai pas tomber.|Relations
+Ressembler à (un parent)|to take after|She takes after her mother.|Elle ressemble à sa mère.|Relations
+Venir chercher quelqu'un|to pick up|I'll pick you up at the station.|Je viendrai te chercher à la gare.|Déplacements
+Partir en voyage|to set off|We set off early in the morning.|Nous sommes partis tôt le matin.|Déplacements
+Monter / descendre (bus, train)|to get on / to get off|Get off at the next stop.|Descends au prochain arrêt.|Déplacements
+Décoller (avion)|to take off|The plane took off on time.|L'avion a décollé à l'heure.|Déplacements
+Tomber en panne|to break down|The car broke down on the motorway.|La voiture est tombée en panne sur l'autoroute.|Déplacements
+Abandonner|to give up|Don't give up, you're nearly there!|N'abandonne pas, tu y es presque !|Agir
+Continuer|to carry on / to keep on|Carry on, I'm listening.|Continue, je t'écoute.|Agir
+Découvrir|to find out|I found out the truth yesterday.|J'ai découvert la vérité hier.|Agir
+Trouver (une idée, une solution)|to come up with|She came up with a great idea.|Elle a eu une super idée.|Agir
+Reporter|to put off|Stop putting it off!|Arrête de remettre ça à plus tard !|Agir
+Annuler|to call off|The match was called off because of the rain.|Le match a été annulé à cause de la pluie.|Agir
+Se débrouiller (avec peu)|to get by|I get by in English.|Je me débrouille en anglais.|Agir
+Comprendre (un problème)|to figure out|I can't figure out how it works.|Je n'arrive pas à comprendre comment ça marche.|Agir
+Se calmer|to calm down|Calm down, it's not a big deal.|Calme-toi, ce n'est pas grave.|Émotions
+Remonter le moral|to cheer up|Cheer up, tomorrow is another day!|Courage, demain est un autre jour !|Émotions

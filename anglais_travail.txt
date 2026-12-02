@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Travail et réunions
+#summary:30 phrases pour les réunions, les appels, les e-mails et le quotidien au bureau
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Commençons|Let's get started.|OK everyone, let's get started.|Bon, tout le monde, commençons.|Réunions
+Je vous écoute / à vous|Go ahead.|Go ahead, we're listening.|Allez-y, on vous écoute.|Réunions
+Puis-je ajouter quelque chose ?|Can I add something?|Sorry, can I add something here?|Pardon, puis-je ajouter quelque chose ici ?|Réunions
+Je suis d'accord avec vous|I agree with you.|I totally agree with you on that.|Je suis tout à fait d'accord avec vous là-dessus.|Réunions
+Je ne suis pas sûr d'être d'accord|I'm not sure I agree.|I'm not sure I agree with that approach.|Je ne suis pas sûr d'être d'accord avec cette approche.|Réunions
+Revenons au sujet|Let's get back to the point.|Let's get back to the point, we're short on time.|Revenons au sujet, on manque de temps.|Réunions
+Pour résumer|To sum up|To sum up, we need more time and more people.|Pour résumer, il nous faut plus de temps et plus de monde.|Réunions
+Faisons le point la semaine prochaine|Let's touch base next week.|Let's touch base next week about the project.|Faisons le point sur le projet la semaine prochaine.|Réunions
+Quelle est la date limite ?|What's the deadline?|What's the deadline for the report?|Quelle est la date limite pour le rapport ?|Projets
+Nous sommes dans les temps|We're on schedule.|Good news: we're on schedule.|Bonne nouvelle : nous sommes dans les temps.|Projets
+Nous avons pris du retard|We're behind schedule.|We're two weeks behind schedule.|Nous avons deux semaines de retard.|Projets
+Je m'en occupe|I'll take care of it.|Don't worry, I'll take care of it.|Ne t'inquiète pas, je m'en occupe.|Projets
+Je vous tiens au courant|I'll keep you posted.|I'll keep you posted on any changes.|Je vous tiens au courant de tout changement.|Projets
+C'est une priorité|It's a priority.|Fixing this bug is a priority.|Corriger ce bug est une priorité.|Projets
+Je suis débordé|I'm swamped.|Sorry, I'm swamped this week.|Désolé, je suis débordé cette semaine.|Projets
+Qui est à l'appareil ?|Who's calling, please?|Good morning, who's calling, please?|Bonjour, qui est à l'appareil ?|Téléphone_et_visio
+Ne quittez pas|Hold on, please.|Hold on, please, I'll put you through.|Ne quittez pas, je vous le passe.|Téléphone_et_visio
+Vous m'entendez ?|Can you hear me?|Can you hear me? You're breaking up.|Vous m'entendez ? Ça coupe.|Téléphone_et_visio
+Vous êtes en sourdine|You're on mute.|I think you're on mute.|Je crois que vous êtes en sourdine.|Téléphone_et_visio
+Je vais partager mon écran|I'll share my screen.|Let me share my screen.|Je vais partager mon écran.|Téléphone_et_visio
+Je peux vous rappeler ?|Can I call you back?|I'm driving. Can I call you back?|Je conduis. Je peux vous rappeler ?|Téléphone_et_visio
+Je vous écris au sujet de…|I'm writing about…|I'm writing about the invoice from March.|Je vous écris au sujet de la facture de mars.|E-mails
+Vous trouverez ci-joint…|Please find attached…|Please find attached the new version.|Vous trouverez ci-joint la nouvelle version.|E-mails
+Dans l'attente de votre réponse|I look forward to hearing from you.|I look forward to hearing from you soon.|Dans l'attente de votre réponse.|E-mails
+Désolé pour le retard de ma réponse|Sorry for the late reply.|Sorry for the late reply, I was on holiday.|Désolé pour le retard de ma réponse, j'étais en vacances.|E-mails
+Je suis en télétravail aujourd'hui|I'm working from home today.|I'm working from home today, call me if needed.|Je suis en télétravail aujourd'hui, appelle-moi si besoin.|Au_bureau
+J'ai un rendez-vous|I have an appointment.|I have an appointment at three.|J'ai un rendez-vous à quinze heures.|Au_bureau
+Je prends ma journée|I'm taking the day off.|I'm taking the day off on Friday.|Je prends ma journée vendredi.|Au_bureau
+Bon travail !|Good job! / Well done!|Well done on the presentation!|Bravo pour la présentation !|Au_bureau
+Je dois y aller, à demain|I have to go, see you tomorrow.|It's late, I have to go. See you tomorrow!|Il est tard, je dois y aller. À demain !|Au_bureau

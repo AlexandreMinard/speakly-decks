@@ -2,12 +2,68 @@
   "format": 1,
   "decks": [
     {
+      "file": "anglais_nombres.txt",
+      "sha256": "a73fc2dc7642aa027ab0080f5237e072e464662793da1b42fedbff4d572ca08f",
+      "deck": "Anglais – Nombres",
+      "language": "en",
+      "summary": "48 cartes : compter, grands nombres, heure, dates, prix et calculs",
+      "cards": 48
+    },
+    {
       "file": "anglais_oral_expressions.txt",
       "sha256": "0362e5feec68d301aff101db7ae271dbf6d21bf003d07312bd8e41af6c7ad684",
       "deck": "Anglais oral",
       "language": "en",
       "summary": "110 expressions de conversation en 11 catégories",
       "cards": 110
+    },
+    {
+      "file": "anglais_phrasal_verbs.txt",
+      "sha256": "5b338e1aed727c3dbeca5c78b90988d9094c9a9118e8a4c023d3faeb062ca88f",
+      "deck": "Anglais – Phrasal verbs",
+      "language": "en",
+      "summary": "32 verbes à particule indispensables à l'oral, avec exemples",
+      "cards": 32
+    },
+    {
+      "file": "anglais_restaurant.txt",
+      "sha256": "ed946b7fc4fb96356f33c40c369e2f45f08e2994fe659a3b1147e81a0dcd58f2",
+      "deck": "Anglais – Au restaurant",
+      "language": "en",
+      "summary": "30 phrases pour réserver, commander, parler allergies et payer",
+      "cards": 30
+    },
+    {
+      "file": "anglais_small_talk.txt",
+      "sha256": "22a5b1ee5f53b8c899175ca103b980c802dad5ee928f08e4dfb42eb07abf286a",
+      "deck": "Anglais – Small talk",
+      "language": "en",
+      "summary": "30 phrases pour engager et entretenir une conversation légère",
+      "cards": 30
+    },
+    {
+      "file": "anglais_travail.txt",
+      "sha256": "8915a382a310fe474e935f736406aa069db08c32d5c903f58f7b8e4d8ac42e59",
+      "deck": "Anglais – Travail et réunions",
+      "language": "en",
+      "summary": "30 phrases pour les réunions, les appels, les e-mails et le quotidien au bureau",
+      "cards": 30
+    },
+    {
+      "file": "anglais_voyage.txt",
+      "sha256": "09806a82fdc31075f2ca908061ce3edf9936031356d08c8943b7703bddbd6dd2",
+      "deck": "Anglais – Voyage",
+      "language": "en",
+      "summary": "32 phrases pour l'aéroport, l'hôtel, les transports et les directions",
+      "cards": 32
+    },
+    {
+      "file": "coreen_emotions.txt",
+      "sha256": "008080a1301e400159674b167878ff623095307b459db9c86deb9898cded123b",
+      "deck": "Coréen – Émotions et réactions",
+      "language": "ko",
+      "summary": "25 façons de dire ce qu'on ressent et de réagir dans la conversation",
+      "cards": 25
     },
     {
       "file": "coreen_expressions.txt",
@@ -23,6 +79,38 @@
       "deck": "Coréen – K-dramas",
       "language": "ko",
       "summary": "30 répliques cultes des séries coréennes (langage familier)",
+      "cards": 30
+    },
+    {
+      "file": "coreen_nombres.txt",
+      "sha256": "56232c81ac8a892c11389ea89cd3d866ed9621488af4441e09fff4be93e52655",
+      "deck": "Coréen – Nombres",
+      "language": "ko",
+      "summary": "51 cartes : nombres sino-coréens et natifs, compteurs, âge, heure, dates et prix",
+      "cards": 51
+    },
+    {
+      "file": "coreen_restaurant.txt",
+      "sha256": "944ba2e6ec33376db5f84a370c9020fffe6f6ffe4eee3aee69325411da15396a",
+      "deck": "Coréen – Restaurant et café",
+      "language": "ko",
+      "summary": "30 phrases pour commander, manger épicé (ou pas), trinquer et payer",
+      "cards": 30
+    },
+    {
+      "file": "coreen_shopping.txt",
+      "sha256": "35e1ac7a386f655eb5daf293102a79c92c50505816b7e92868c034bd7157a61d",
+      "deck": "Coréen – Shopping",
+      "language": "ko",
+      "summary": "26 phrases pour essayer, choisir, payer, échanger et faire détaxer",
+      "cards": 26
+    },
+    {
+      "file": "coreen_voyage.txt",
+      "sha256": "3126a9e2202d08c9619892a44d3cdb358d6bb833e2c98d0b05ab555df2dc54b3",
+      "deck": "Coréen – Voyage et transports",
+      "language": "ko",
+      "summary": "30 phrases pour le métro, le bus, le train, le taxi, l'hôtel et les visites",
       "cards": 30
     }
   ]

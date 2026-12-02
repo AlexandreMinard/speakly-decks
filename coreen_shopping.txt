@@ -1,0 +1,33 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Shopping
+#summary:26 phrases pour essayer, choisir, payer, échanger et faire détaxer
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Je regarde juste|그냥 구경하는 거예요|geunyang gugyeonghaneun geoyeyo|괜찮아요, 그냥 구경하는 거예요.|gwaenchanayo, geunyang gugyeonghaneun geoyeyo. — Ça va, merci, je regarde juste.|Choisir
+Vous vendez des piles ?|건전지 팔아요?|geonjeonji parayo?|혹시 건전지 팔아요?|hoksi geonjeonji parayo? — Vous vendez des piles, par hasard ?|Choisir
+Montrez-moi le moins cher|제일 싼 거 보여 주세요|jeil ssan geo boyeo juseyo|이 중에서 제일 싼 거 보여 주세요.|i jungeseo jeil ssan geo boyeo juseyo. — Montrez-moi le moins cher de ceux-là.|Choisir
+Un souvenir|기념품|ginyeompum|친구들한테 줄 기념품을 사고 싶어요.|chingudeulhante jul ginyeompumeul sago sipeoyo. — Je voudrais acheter des souvenirs pour mes amis.|Choisir
+Vous l'avez dans une autre couleur ?|다른 색깔도 있어요?|dareun saekkaldo isseoyo?|이 가방 다른 색깔도 있어요?|i gabang dareun saekkaldo isseoyo? — Vous avez ce sac dans une autre couleur ?|Choisir
+C'est épuisé|다 팔렸어요|da pallyeosseoyo|죄송합니다, 그 상품은 다 팔렸어요.|joesonghamnida, geu sangpumeun da pallyeosseoyo. — Désolé, cet article est épuisé.|Choisir
+Je peux l'essayer ?|입어 봐도 돼요?|ibeo bwado dwaeyo?|이 옷 입어 봐도 돼요?|i ot ibeo bwado dwaeyo? — Je peux essayer ce vêtement ?|Essayer
+Où est la cabine d'essayage ?|탈의실이 어디예요?|tarisiri eodiyeyo?|실례지만, 탈의실이 어디예요?|sillyejiman, tarisiri eodiyeyo? — Excusez-moi, où est la cabine d'essayage ?|Essayer
+Une taille au-dessus|한 사이즈 큰 거|han saijeu keun geo|한 사이즈 큰 거 있어요?|han saijeu keun geo isseoyo? — Vous l'avez une taille au-dessus ?|Essayer
+C'est trop petit|너무 작아요|neomu jagayo|이 신발은 너무 작아요.|i sinbareun neomu jagayo. — Ces chaussures sont trop petites.|Essayer
+C'est trop grand|너무 커요|neomu keoyo|바지가 좀 커요.|bajiga jom keoyo. — Le pantalon est un peu grand.|Essayer
+Ça me va bien ?|잘 어울려요?|jal eoullyeoyo?|이 모자 저한테 잘 어울려요?|i moja jeohante jal eoullyeoyo? — Ce chapeau me va bien ?|Essayer
+Ça vous va très bien|정말 잘 어울려요|jeongmal jal eoullyeoyo|그 색깔이 정말 잘 어울려요.|geu saekkari jeongmal jal eoullyeoyo. — Cette couleur vous va très bien.|Essayer
+Je le prends|이걸로 주세요|igeollo juseyo|좋아요, 이걸로 주세요.|joayo, igeollo juseyo. — Bon, je prends celui-ci.|Acheter
+Je vais réfléchir|좀 생각해 볼게요|jom saenggakae bolgeyo|고마워요. 좀 생각해 볼게요.|gomawoyo. jom saenggakae bolgeyo. — Merci. Je vais réfléchir.|Acheter
+C'est en solde ?|세일해요?|seilhaeyo?|이 가방도 세일해요?|i gabangdo seilhaeyo? — Ce sac aussi est en solde ?|Acheter
+Un acheté, un offert|원 플러스 원|won peulleoseu won|이거 원 플러스 원이에요.|igeo won peulleoseu wonieyo. — Celui-ci, c'est un acheté, un offert.|Acheter
+Où est la caisse ?|계산대가 어디예요?|gyesandaega eodiyeyo?|계산대가 어디예요? 못 찾겠어요.|gyesandaega eodiyeyo? mot chatgesseoyo. — Où est la caisse ? Je ne la trouve pas.|Acheter
+Je paie en espèces|현금으로 계산할게요|hyeongeumeuro gyesanhalgeyo|카드 말고 현금으로 계산할게요.|kadeu malgo hyeongeumeuro gyesanhalgeyo. — Pas par carte, je paie en espèces.|Acheter
+Un sac, s'il vous plaît|봉투 주세요|bongtu juseyo|봉투 하나 주세요.|bongtu hana juseyo. — Un sac, s'il vous plaît.|Acheter
+Un paquet cadeau|선물 포장|seonmul pojang|선물 포장해 주실 수 있어요?|seonmul pojanghae jusil su isseoyo? — Vous pouvez faire un paquet cadeau ?|Acheter
+C'est possible en détaxe ?|면세 돼요?|myeonse dwaeyo?|여권 있어요. 면세 돼요?|yeokkwon isseoyo. myeonse dwaeyo? — J'ai mon passeport. C'est possible en détaxe ?|Acheter
+Vous livrez ?|배달돼요?|baedaldwaeyo?|이 소파 집까지 배달돼요?|i sopa jipkkaji baedaldwaeyo? — Vous pouvez livrer ce canapé chez moi ?|Après_l'achat
+Le reçu|영수증|yeongsujeung|영수증 주세요.|yeongsujeung juseyo. — Le reçu, s'il vous plaît.|Après_l'achat
+Je voudrais l'échanger|교환하고 싶어요|gyohwanhago sipeoyo|사이즈가 안 맞아서 교환하고 싶어요.|saijeuga an majaseo gyohwanhago sipeoyo. — La taille ne va pas, je voudrais l'échanger.|Après_l'achat
+Remboursez-moi, s'il vous plaît|환불해 주세요|hwanbulhae juseyo|영수증 여기 있어요. 환불해 주세요.|yeongsujeung yeogi isseoyo. hwanbulhae juseyo. — Voici le reçu. Remboursez-moi, s'il vous plaît.|Après_l'achat

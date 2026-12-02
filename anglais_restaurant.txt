@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Au restaurant
+#summary:30 phrases pour réserver, commander, parler allergies et payer
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Une table pour deux, s'il vous plaît|A table for two, please.|Hi, a table for two, please.|Bonjour, une table pour deux, s'il vous plaît.|Réserver
+Je voudrais réserver une table|I'd like to book a table.|I'd like to book a table for four at eight.|Je voudrais réserver une table pour quatre à vingt heures.|Réserver
+On peut s'asseoir dehors ?|Can we sit outside?|It's so nice today. Can we sit outside?|Il fait si beau. On peut s'asseoir dehors ?|Réserver
+Il y a de l'attente ?|Is there a wait?|Is there a wait for a table?|Il y a de l'attente pour une table ?|Réserver
+On peut avoir la carte ?|Could we see the menu?|Could we see the menu, please?|On peut avoir la carte, s'il vous plaît ?|Commander
+Vous êtes prêts à commander ?|Are you ready to order?|Are you ready to order, or do you need a minute?|Vous êtes prêts à commander, ou il vous faut une minute ?|Commander
+Qu'est-ce que vous me conseillez ?|What do you recommend?|What do you recommend today?|Qu'est-ce que vous me conseillez aujourd'hui ?|Commander
+Je vais prendre…|I'll have…|I'll have the fish, please.|Je vais prendre le poisson, s'il vous plaît.|Commander
+La même chose pour moi|The same for me.|The same for me, please.|La même chose pour moi, s'il vous plaît.|Commander
+En entrée / en plat principal|as a starter / as a main course|As a starter, I'll have the soup.|En entrée, je prendrai la soupe.|Commander
+Saignant / à point / bien cuit|rare / medium / well done|I'd like my steak medium, please.|Je voudrais mon steak à point, s'il vous plaît.|Commander
+Une carafe d'eau|a jug of tap water|Could we have a jug of tap water?|Pourrions-nous avoir une carafe d'eau ?|Commander
+Un verre de vin rouge|a glass of red wine|I'll have a glass of red wine.|Je prendrai un verre de vin rouge.|Commander
+Sans glaçons|no ice|A coke with no ice, please.|Un coca sans glaçons, s'il vous plaît.|Commander
+C'est épicé ?|Is it spicy?|Is the curry very spicy?|Le curry est très épicé ?|Allergies_et_régimes
+Je suis allergique aux noix|I'm allergic to nuts.|I'm allergic to nuts. Is there any in this dish?|Je suis allergique aux noix. Y en a-t-il dans ce plat ?|Allergies_et_régimes
+Je suis végétarien|I'm vegetarian.|I'm vegetarian. What would you suggest?|Je suis végétarien. Que me proposez-vous ?|Allergies_et_régimes
+Sans gluten|gluten-free|Do you have any gluten-free options?|Avez-vous des plats sans gluten ?|Allergies_et_régimes
+Sans oignons, s'il vous plaît|Without onions, please.|Could I have it without onions, please?|Je pourrais l'avoir sans oignons ?|Allergies_et_régimes
+C'est délicieux|It's delicious.|This is absolutely delicious!|C'est absolument délicieux !|Pendant_le_repas
+Ce n'est pas ce que j'ai commandé|This isn't what I ordered.|Sorry, this isn't what I ordered.|Pardon, ce n'est pas ce que j'ai commandé.|Pendant_le_repas
+Ce n'est pas assez cuit|It's undercooked.|I think the chicken is undercooked.|Je crois que le poulet n'est pas assez cuit.|Pendant_le_repas
+Encore un peu de pain ?|Could we have some more bread?|Could we have some more bread, please?|Pourrions-nous avoir encore un peu de pain ?|Pendant_le_repas
+J'ai trop mangé|I'm stuffed.|No dessert for me, I'm stuffed!|Pas de dessert pour moi, j'ai trop mangé !|Pendant_le_repas
+L'addition, s'il vous plaît|Could we have the bill, please?|Excuse me, could we have the bill, please?|Excusez-moi, l'addition, s'il vous plaît.|Payer
+On paie séparément|We'll pay separately.|We'll pay separately, if that's OK.|On paie séparément, si ça ne vous dérange pas.|Payer
+C'est pour moi (je t'invite)|It's on me.|Put your wallet away, it's on me.|Range ton portefeuille, c'est pour moi.|Payer
+Le service est compris ?|Is service included?|Is service included in the bill?|Le service est-il compris dans l'addition ?|Payer
+Je peux payer par carte ?|Can I pay by card?|Can I pay by card, or is it cash only?|Je peux payer par carte, ou c'est seulement en espèces ?|Payer
+À emporter|to take away / to go|Two coffees to take away, please.|Deux cafés à emporter, s'il vous plaît.|Payer

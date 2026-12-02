@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Restaurant et café
+#summary:30 phrases pour commander, manger épicé (ou pas), trinquer et payer
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+Bienvenue (accueil)|어서 오세요|eoseo oseyo|어서 오세요. 몇 분이세요?|eoseo oseyo. myeot ppuniseyo? — Bienvenue. Vous êtes combien ?|Arriver
+Deux personnes (pour une table)|두 명이요|du myeongiyo|두 명이요. 창가 자리 있어요?|du myeongiyo. changkka jari isseoyo? — Deux personnes. Vous avez une table près de la fenêtre ?|Arriver
+Il faut attendre combien de temps ?|얼마나 기다려야 돼요?|eolmana gidaryeoya dwaeyo?|자리 있어요? 얼마나 기다려야 돼요?|jari isseoyo? eolmana gidaryeoya dwaeyo? — Il y a de la place ? Combien de temps faut-il attendre ?|Arriver
+Vous avez une carte en anglais ?|영어 메뉴 있어요?|yeongeo menyu isseoyo?|혹시 영어 메뉴 있어요?|hoksi yeongeo menyu isseoyo? — Vous auriez une carte en anglais ?|Arriver
+On commande où ?|어디서 주문해요?|eodiseo jumunhaeyo?|여기서 주문해요, 키오스크에서 해요?|yeogiseo jumunhaeyo, kioseukeueseo haeyo? — On commande ici, ou à la borne ?|Commander
+Qu'est-ce qui est bon ici ?|여기 뭐가 맛있어요?|yeogi mwoga masisseoyo?|처음 왔는데, 여기 뭐가 맛있어요?|cheoeum wanneunde, yeogi mwoga masisseoyo? — C'est ma première fois, qu'est-ce qui est bon ici ?|Commander
+Recommandez-moi quelque chose|추천해 주세요|chucheonhae juseyo|메뉴 좀 추천해 주세요.|menyu jom chucheonhae juseyo. — Recommandez-moi un plat, s'il vous plaît.|Commander
+Je prends ça|이걸로 할게요|igeollo halgeyo|저는 비빔밥으로 할게요.|jeoneun bibimbabeuro halgeyo. — Moi, je prends le bibimbap.|Commander
+Pas épicé, s'il vous plaît|안 맵게 해 주세요|an maepge hae juseyo|아이가 먹을 거라서 안 맵게 해 주세요.|aiga meogeul georaseo an maepge hae juseyo. — C'est pour un enfant, pas épicé s'il vous plaît.|Commander
+Je ne mange pas de viande|고기를 안 먹어요|gogireul an meogeoyo|저는 고기를 안 먹어요. 채식 메뉴 있어요?|jeoneun gogireul an meogeoyo. chaesik menyu isseoyo? — Je ne mange pas de viande. Vous avez un plat végétarien ?|Commander
+Je suis allergique aux cacahuètes|땅콩 알레르기가 있어요|ttangkong allereugiga isseoyo|땅콩 알레르기가 있어요. 땅콩 들어가요?|ttangkong allereugiga isseoyo. ttangkong deureogayo? — Je suis allergique aux cacahuètes. Il y en a dedans ?|Commander
+Ça a l'air délicieux !|맛있겠다!|masitgetda!|와, 진짜 맛있겠다!|wa, jinjja masitgetda! — Waouh, ça a l'air vraiment bon !|À_table
+Encore un peu de kimchi, s'il vous plaît|김치 좀 더 주세요|gimchi jom deo juseyo|저기요, 김치 좀 더 주세요.|jeogiyo, gimchi jom deo juseyo. — Excusez-moi, encore un peu de kimchi, s'il vous plaît.|À_table
+Cuillère / baguettes|숟가락 / 젓가락|sutkkarak / jeotkkarak|젓가락 하나 더 주세요.|jeotkkarak hana deo juseyo. — Une paire de baguettes en plus, s'il vous plaît.|À_table
+Une serviette en papier|휴지|hyuji|휴지 좀 주시겠어요?|hyuji jom jusigesseoyo? — Pourriez-vous me donner une serviette ?|À_table
+C'est trop épicé !|너무 매워요!|neomu maewoyo!|와, 너무 매워요! 물 주세요!|wa, neomu maewoyo! mul juseyo! — Waouh, c'est trop épicé ! De l'eau !|À_table
+C'est salé|짜요|jjayo|국이 좀 짜요.|gugi jom jjayo. — La soupe est un peu salée.|À_table
+Je n'en peux plus (je suis plein)|배불러요|baebulleoyo|너무 많이 먹어서 배불러요.|neomu mani meogeoseo baebulleoyo. — J'ai trop mangé, je n'en peux plus.|À_table
+Santé ! (trinquer)|건배!|geonbae!|우리의 우정을 위하여, 건배!|urie ujeongeul wihayeo, geonbae! — À notre amitié, santé !|Boire_un_verre
+Une bouteille de soju|소주 한 병|soju han byeong|소주 한 병하고 맥주 두 병 주세요.|soju han byeonghago maekju du byeong juseyo. — Une bouteille de soju et deux bières, s'il vous plaît.|Boire_un_verre
+Je ne bois pas d'alcool|술 못 마셔요|sul mon masyeoyo|죄송해요, 저는 술 못 마셔요.|joesonghaeyo, jeoneun sul mon masyeoyo. — Désolé, je ne bois pas d'alcool.|Boire_un_verre
+Un americano glacé|아이스 아메리카노|aiseu amerikano|아이스 아메리카노 한 잔 주세요.|aiseu amerikano han jan juseyo. — Un americano glacé, s'il vous plaît.|Au_café
+Chaud ou glacé ?|따뜻한 거, 차가운 거?|ttatteutan geo, chagaun geo?|따뜻한 걸로 드릴까요, 차가운 걸로 드릴까요?|ttatteutan geollo deurilkkayo, chagaun geollo deurilkkayo? — Je vous le sers chaud ou glacé ?|Au_café
+En grande taille|큰 사이즈로|keun saijeuro|큰 사이즈로 주세요.|keun saijeuro juseyo. — En grande taille, s'il vous plaît.|Au_café
+Moins sucré, s'il vous plaît|덜 달게 해 주세요|deol dalge hae juseyo|라떼는 덜 달게 해 주세요.|latteneun deol dalge hae juseyo. — Le latte moins sucré, s'il vous plaît.|Au_café
+Sur place ou à emporter ?|드시고 가세요, 가져가세요?|deusigo gaseyo, gajyeogaseyo?|"드시고 가세요, 가져가세요?" "가져갈게요."|"deusigo gaseyo, gajyeogaseyo?" "gajyeogalgeyo." — « Sur place ou à emporter ? » « À emporter. »|Au_café
+Le mot de passe du wifi|와이파이 비밀번호|waipai bimilbeonho|와이파이 비밀번호가 뭐예요?|waipai bimilbeonhoga mwoyeyo? — Quel est le mot de passe du wifi ?|Au_café
+On paie séparément|따로 계산할게요|ttaro gyesanhalgeyo|우리 따로 계산할게요.|uri ttaro gyesanhalgeyo. — Nous allons payer séparément.|Payer
+C'est moi qui invite|제가 살게요|jega salgeyo|오늘은 제가 살게요!|oneureun jega salgeyo! — Aujourd'hui, c'est moi qui invite !|Payer
+Je reviendrai !|또 올게요!|tto olgeyo!|정말 맛있었어요. 또 올게요!|jeongmal masisseosseoyo. tto olgeyo! — C'était vraiment bon. Je reviendrai !|Payer

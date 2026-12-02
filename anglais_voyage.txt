@@ -1,0 +1,39 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Voyage
+#summary:32 phrases pour l'aéroport, l'hôtel, les transports et les directions
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Où est l'enregistrement ?|Where is the check-in desk?|Excuse me, where is the check-in desk for Air France?|Excusez-moi, où est l'enregistrement pour Air France ?|Aéroport
+Côté hublot ou côté couloir ?|Window or aisle?|Could I have a window seat, please?|Pourrais-je avoir une place côté hublot ?|Aéroport
+Je n'ai qu'un bagage à main|I only have hand luggage.|No bags to check, I only have hand luggage.|Pas de bagage en soute, je n'ai qu'un bagage à main.|Aéroport
+Mon vol est retardé|My flight is delayed.|My flight is delayed by two hours.|Mon vol a deux heures de retard.|Aéroport
+J'ai raté ma correspondance|I missed my connection.|I missed my connection, what should I do?|J'ai raté ma correspondance, que dois-je faire ?|Aéroport
+Ma valise n'est pas arrivée|My suitcase didn't arrive.|My suitcase didn't arrive. Where can I report it?|Ma valise n'est pas arrivée. Où puis-je le signaler ?|Aéroport
+Je suis ici en vacances|I'm here on holiday.|I'm here on holiday for two weeks.|Je suis ici en vacances pour deux semaines.|Aéroport
+Rien à déclarer|Nothing to declare.|No, I have nothing to declare.|Non, je n'ai rien à déclarer.|Aéroport
+J'ai une réservation au nom de…|I have a reservation under the name…|I have a reservation under the name Martin.|J'ai une réservation au nom de Martin.|Hôtel
+À quelle heure faut-il libérer la chambre ?|What time is check-out?|What time is check-out tomorrow?|À quelle heure faut-il libérer la chambre demain ?|Hôtel
+Le petit-déjeuner est compris ?|Is breakfast included?|Is breakfast included in the price?|Le petit-déjeuner est-il compris dans le prix ?|Hôtel
+Quel est le mot de passe du wifi ?|What's the Wi-Fi password?|Sorry, what's the Wi-Fi password?|Pardon, quel est le mot de passe du wifi ?|Hôtel
+La climatisation ne marche pas|The air conditioning isn't working.|The air conditioning isn't working in room 214.|La climatisation ne marche pas dans la chambre 214.|Hôtel
+Pouvez-vous garder mes bagages ?|Could you keep my luggage?|Could you keep my luggage until this afternoon?|Pouvez-vous garder mes bagages jusqu'à cet après-midi ?|Hôtel
+Une chambre calme, si possible|A quiet room, if possible.|I'd like a quiet room, if possible.|J'aimerais une chambre calme, si possible.|Hôtel
+Un aller simple / un aller-retour|a single / a return ticket|A return ticket to Oxford, please.|Un aller-retour pour Oxford, s'il vous plaît.|Transports
+Ce bus va-t-il au centre-ville ?|Does this bus go to the city centre?|Excuse me, does this bus go to the city centre?|Excusez-moi, ce bus va-t-il au centre-ville ?|Transports
+Où dois-je descendre ?|Where should I get off?|Where should I get off for the museum?|Où dois-je descendre pour le musée ?|Transports
+Le prochain train part quand ?|When does the next train leave?|When does the next train to Brighton leave?|Quand part le prochain train pour Brighton ?|Transports
+Je voudrais louer une voiture|I'd like to rent a car.|I'd like to rent a car for three days.|Je voudrais louer une voiture pour trois jours.|Transports
+Pouvez-vous m'appeler un taxi ?|Could you call me a taxi?|Could you call me a taxi to the airport?|Pouvez-vous m'appeler un taxi pour l'aéroport ?|Transports
+C'est quel quai ?|Which platform is it?|Which platform is it for London?|C'est quel quai pour Londres ?|Transports
+Je me suis perdu|I'm lost.|Sorry, I'm lost. Can you help me?|Pardon, je suis perdu. Pouvez-vous m'aider ?|Directions
+Comment je vais à… ?|How do I get to…?|How do I get to the train station?|Comment je vais à la gare ?|Directions
+C'est loin à pied ?|Is it far to walk?|Is it far to walk from here?|C'est loin à pied d'ici ?|Directions
+Tout droit puis à gauche|Go straight on, then turn left.|Go straight on, then turn left at the lights.|Allez tout droit, puis tournez à gauche au feu.|Directions
+C'est juste au coin|It's just around the corner.|The bank? It's just around the corner.|La banque ? C'est juste au coin.|Directions
+Vous pouvez me le montrer sur la carte ?|Can you show me on the map?|Can you show me on the map, please?|Vous pouvez me le montrer sur la carte, s'il vous plaît ?|Directions
+À deux pas d'ici|a stone's throw from here|The beach is a stone's throw from here.|La plage est à deux pas d'ici.|Directions
+Ça vaut le détour|It's worth a visit.|The old town is really worth a visit.|La vieille ville vaut vraiment le détour.|Visites
+Il faut réserver ?|Do I need to book?|Do I need to book in advance?|Faut-il réserver à l'avance ?|Visites
+Une entrée pour deux, s'il vous plaît|Two tickets, please.|Two adult tickets, please.|Deux entrées adulte, s'il vous plaît.|Visites

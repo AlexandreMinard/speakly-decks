@@ -1,0 +1,37 @@
+#separator:Pipe
+#html:true
+#language:en
+#deck:Anglais – Small talk
+#summary:30 phrases pour engager et entretenir une conversation légère
+#columns:Français|Anglais|Exemple|Traduction|Catégorie
+#tags column:5
+Quoi de neuf ?|What's new?|Hey! What's new with you?|Salut ! Quoi de neuf de ton côté ?|Engager_la_conversation
+Ça fait longtemps !|Long time no see!|Long time no see! How have you been?|Ça fait longtemps ! Comment ça va depuis ?|Engager_la_conversation
+Comment s'est passé ton week-end ?|How was your weekend?|How was your weekend? Did you do anything fun?|Comment s'est passé ton week-end ? Tu as fait quelque chose de sympa ?|Engager_la_conversation
+Qu'est-ce qui vous amène ici ?|What brings you here?|So, what brings you here tonight?|Alors, qu'est-ce qui vous amène ici ce soir ?|Engager_la_conversation
+Comment connaissez-vous… ?|How do you know…?|How do you know Sarah?|Comment connaissez-vous Sarah ?|Engager_la_conversation
+Vous êtes d'où ?|Where are you from?|Where are you from originally?|Vous êtes d'où, à l'origine ?|Engager_la_conversation
+Que faites-vous dans la vie ?|What do you do?|So what do you do?|Et sinon, que faites-vous dans la vie ?|Engager_la_conversation
+Quel temps magnifique !|What a beautiful day!|What a beautiful day, isn't it?|Quel temps magnifique, n'est-ce pas ?|Météo
+Il fait un froid de canard|It's freezing!|It's freezing today, isn't it?|Il fait un froid de canard aujourd'hui, non ?|Météo
+Il pleut à verse|It's pouring.|Take an umbrella, it's pouring.|Prends un parapluie, il pleut à verse.|Météo
+On annonce de la pluie|It's supposed to rain.|It's supposed to rain this afternoon.|On annonce de la pluie cet après-midi.|Météo
+Vous avez des projets pour les vacances ?|Any plans for the holidays?|Any plans for the summer holidays?|Vous avez des projets pour les vacances d'été ?|Loisirs
+Qu'est-ce que tu fais pour te détendre ?|What do you do to relax?|What do you do to relax after work?|Qu'est-ce que tu fais pour te détendre après le travail ?|Loisirs
+Tu as vu… ?|Have you seen…?|Have you seen the new Spielberg film?|Tu as vu le nouveau film de Spielberg ?|Loisirs
+Je suis fan de…|I'm a big fan of…|I'm a big fan of old video games.|Je suis un grand fan des vieux jeux vidéo.|Loisirs
+Je n'ai jamais essayé|I've never tried it.|Surfing? I've never tried it.|Le surf ? Je n'ai jamais essayé.|Loisirs
+Ah bon ? / C'est vrai ?|Really?|Really? I had no idea!|Ah bon ? Je n'en avais aucune idée !|Réagir
+Ça a l'air génial|That sounds great.|A trip to Japan? That sounds great!|Un voyage au Japon ? Ça a l'air génial !|Réagir
+Je te comprends|I know what you mean.|I know what you mean, Mondays are hard.|Je te comprends, les lundis sont durs.|Réagir
+Sans blague !|No way!|No way! You met the Queen?|Sans blague ! Tu as rencontré la reine ?|Réagir
+Quelle chance !|Lucky you!|You're going to Hawaii? Lucky you!|Tu pars à Hawaï ? Quelle chance !|Réagir
+C'est dommage|That's a shame.|You can't come? That's a shame.|Tu ne peux pas venir ? C'est dommage.|Réagir
+Au fait…|By the way…|By the way, did you call your mum?|Au fait, tu as appelé ta mère ?|Relancer
+Ça me fait penser à…|That reminds me…|That reminds me, I need to buy milk.|Ça me fait penser, je dois acheter du lait.|Relancer
+Et toi ?|What about you?|I love jazz. What about you?|J'adore le jazz. Et toi ?|Relancer
+Bref…|Anyway…|Anyway, how's your new job?|Bref, comment ça se passe ton nouveau boulot ?|Relancer
+Ravi d'avoir discuté avec vous|Nice talking to you.|It was nice talking to you!|C'était sympa de discuter avec vous !|Conclure
+Je dois filer|I've got to run.|Sorry, I've got to run. See you!|Désolé, je dois filer. À plus !|Conclure
+Restons en contact|Let's keep in touch.|Here's my number. Let's keep in touch!|Voilà mon numéro. Restons en contact !|Conclure
+Passe le bonjour à…|Say hi to… for me.|Say hi to your parents for me.|Passe le bonjour à tes parents de ma part.|Conclure

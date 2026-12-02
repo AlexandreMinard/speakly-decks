@@ -1,0 +1,58 @@
+#separator:Pipe
+#html:true
+#language:ko
+#deck:Coréen – Nombres
+#summary:51 cartes : nombres sino-coréens et natifs, compteurs, âge, heure, dates et prix
+#columns:Français|Coréen|Prononciation|Exemple|Traduction|Catégorie
+#tags column:6
+1 (sino-coréen)|일|il|일 층에 화장실이 있어요.|il cheunge hwajangsiri isseoyo. — Les toilettes sont au rez-de-chaussée (le 1er étage en Corée).|Sino-coréen
+2 (sino-coréen)|이|i|이 번 출구로 나오세요.|i beon chulguro naoseyo. — Sortez par la sortie 2.|Sino-coréen
+3 (sino-coréen)|삼|sam|삼 층으로 올라가세요.|sam cheungeuro ollagaseyo. — Montez au 3e étage.|Sino-coréen
+4 (sino-coréen)|사|sa|사 번 버스를 타세요.|sa beon beoseureul taseyo. — Prenez le bus numéro 4.|Sino-coréen
+5 (sino-coréen)|오|o|오 분만 기다려 주세요.|o bunman gidaryeo juseyo. — Attendez juste cinq minutes.|Sino-coréen
+6 (sino-coréen)|육|yuk|육 층이에요.|yuk cheungieyo. — C'est au 6e étage.|Sino-coréen
+7 (sino-coréen)|칠|chil|칠 번 테이블이에요.|chil beon teibeurieyo. — C'est la table 7.|Sino-coréen
+8 (sino-coréen)|팔|pal|팔월에 한국에 가요.|parwore hanguge gayo. — Je vais en Corée en août.|Sino-coréen
+9 (sino-coréen)|구|gu|구 번 게이트예요.|gu beon geiteuyeyo. — C'est la porte 9.|Sino-coréen
+10 (sino-coréen)|십|sip|십 분 걸려요.|sip bun geollyeoyo. — Ça prend dix minutes.|Sino-coréen
+15 (sino-coréen)|십오|sibo|십오 분 후에 출발해요.|sibo bun hue chulbalhaeyo. — On part dans quinze minutes.|Sino-coréen
+0 (zéro, dans un numéro)|공 / 영|gong / yeong|제 번호는 공일공으로 시작해요.|je beonhoneun gongilgongeuro sijakaeyo. — Mon numéro commence par 010.|Sino-coréen
+100 (cent)|백|baek|백 미터 앞에 있어요.|baeng miteo ape isseoyo. — C'est à cent mètres devant.|Sino-coréen
+1 000 (mille)|천|cheon|천 원이에요.|cheon wonieyo. — Ça fait mille wons.|Sino-coréen
+10 000 (dix mille)|만|man|만 원짜리 있어요?|man wonjjari isseoyo? — Vous avez un billet de dix mille wons ?|Sino-coréen
+1 (coréen natif)|하나|hana|하나, 둘, 셋! 김치!|hana, dul, set! gimchi! — Un, deux, trois… souriez !|Coréen_natif
+2 (coréen natif)|둘|dul|우리 둘이 같이 가요.|uri duri gachi gayo. — On y va tous les deux.|Coréen_natif
+3 (coréen natif)|셋|set|셋까지 셀게요.|setkkaji selgeyo. — Je compte jusqu'à trois.|Coréen_natif
+4 (coréen natif)|넷|net|우리 가족은 넷이에요.|uri gajogeun nesieyo. — Nous sommes quatre dans la famille.|Coréen_natif
+5 (coréen natif)|다섯|daseot|다섯 시에 만나요.|daseot sie mannayo. — Retrouvons-nous à cinq heures.|Coréen_natif
+6 (coréen natif)|여섯|yeoseot|여섯 시에 일어나요.|yeoseot sie ireonayo. — Je me lève à six heures.|Coréen_natif
+7 (coréen natif)|일곱|ilgop|일곱 시에 저녁 먹어요.|ilgop sie jeonyeok meogeoyo. — Je dîne à sept heures.|Coréen_natif
+8 (coréen natif)|여덟|yeodeol|여덟 시간 잤어요.|yeodeol sigan jasseoyo. — J'ai dormi huit heures.|Coréen_natif
+9 (coréen natif)|아홉|ahop|아홉 시에 문을 열어요.|ahop sie muneul yeoreoyo. — Ça ouvre à neuf heures.|Coréen_natif
+10 (coréen natif)|열|yeol|열 시에 자요.|yeol sie jayo. — Je me couche à dix heures.|Coréen_natif
+20 (coréen natif)|스물|seumul|제 동생은 스물셋이에요.|je dongsaengeun seumulsesieyo. — Mon cadet a vingt-trois ans.|Coréen_natif
+30 (coréen natif)|서른|seoreun|서른 살이 넘었어요.|seoreun sari neomeosseoyo. — J'ai passé la trentaine.|Coréen_natif
+50 (coréen natif)|쉰|swin|아버지는 쉰 살이에요.|abeojineun swin sarieyo. — Mon père a cinquante ans.|Coréen_natif
+Un objet (avec compteur)|한 개|han gae|사과 한 개 주세요.|sagwa han gae juseyo. — Une pomme, s'il vous plaît.|Compteurs
+Deux personnes|두 명|du myeong|두 명이에요.|du myeongieyo. — Nous sommes deux (au restaurant).|Compteurs
+Trois cafés|커피 세 잔|keopi se jan|아이스 아메리카노 세 잔 주세요.|aiseu amerikano se jan juseyo. — Trois americanos glacés, s'il vous plaît.|Compteurs
+Une bouteille de bière|맥주 한 병|maekju han byeong|맥주 한 병 더 주세요.|maekju han byeong deo juseyo. — Encore une bouteille de bière, s'il vous plaît.|Compteurs
+Combien (d'objets) ?|몇 개|myeot gae|몇 개 필요해요?|myeot gae piryohaeyo? — Il vous en faut combien ?|Compteurs
+Vous êtes combien ?|몇 명이에요?|myeon myeongieyo?|손님, 몇 명이세요?|sonnim, myeon myeongiseyo? — Vous êtes combien, messieurs-dames ?|Compteurs
+Quel âge avez-vous ?|몇 살이에요?|myeot sarieyo?|실례지만, 몇 살이에요?|sillyejiman, myeot sarieyo? — Excusez-moi, quel âge avez-vous ?|Âge
+J'ai vingt ans|스무 살이에요|seumu sarieyo|저는 올해 스무 살이에요.|jeoneun olhae seumu sarieyo. — J'ai vingt ans cette année.|Âge
+Quelle heure est-il ?|몇 시예요?|myeot siyeyo?|지금 몇 시예요?|jigeum myeot siyeyo? — Quelle heure est-il maintenant ?|Heure
+Une heure (à l'horloge)|한 시|han si|한 시에 점심 먹어요.|han sie jeomsim meogeoyo. — Je déjeune à une heure.|Heure
+Trois heures et demie|세 시 반|se si ban|세 시 반에 만나요.|se si bane mannayo. — On se voit à trois heures et demie.|Heure
+Cinq heures dix|다섯 시 십 분|daseot si sip bun|기차는 다섯 시 십 분에 출발해요.|gichaneun daseot si sip bune chulbalhaeyo. — Le train part à cinq heures dix.|Heure
+Du matin / de l'après-midi|오전 / 오후|ojeon / ohu|오후 두 시에 회의가 있어요.|ohu du sie hoeuiga isseoyo. — J'ai une réunion à deux heures de l'après-midi.|Heure
+Une heure (durée)|한 시간|han sigan|한 시간 걸려요.|han sigan geollyeoyo. — Ça prend une heure.|Heure
+On est le combien ?|몇 월 며칠이에요?|myeodwol myeochirieyo?|오늘이 몇 월 며칠이에요?|oneuri myeodwol myeochirieyo? — On est le combien aujourd'hui ?|Dates
+Janvier|일월|irwol|일월은 너무 추워요.|irworeun neomu chuwoyo. — Il fait très froid en janvier.|Dates
+Juin (forme irrégulière)|유월|yuwol|유월에 결혼해요.|yuwore gyeolhonhaeyo. — Je me marie en juin.|Dates
+Octobre (forme irrégulière)|시월|siwol|시월에 단풍이 예뻐요.|siwore danpungi yeppeoyo. — En octobre, les feuilles d'automne sont belles.|Dates
+Le 5 mai|오월 오일|owol oil|오월 오일은 어린이날이에요.|owol oireun eorininarieyo. — Le 5 mai, c'est la fête des enfants.|Dates
+C'est quand ton anniversaire ?|생일이 언제예요?|saengiri eonjeyeyo?|생일이 언제예요? 선물 사 줄게요.|saengiri eonjeyeyo? seonmul sa julgeyo. — C'est quand ton anniversaire ? Je t'offrirai un cadeau.|Dates
+Ça fait combien ?|얼마예요?|eolmayeyo?|이거 전부 얼마예요?|igeo jeonbu eolmayeyo? — Ça fait combien en tout ?|Argent
+3 500 wons|삼천오백 원|samcheonobaek won|커피 한 잔에 삼천오백 원이에요.|keopi han jane samcheonobaek wonieyo. — Un café coûte 3 500 wons.|Argent
+50 000 wons|오만 원|oman won|오만 원짜리밖에 없어요.|oman wonjjaribakke eopseoyo. — Je n'ai qu'un billet de 50 000 wons.|Argent

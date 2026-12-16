@@ -1,0 +1,107 @@
+#separator:Pipe
+#language:ko
+#answer:fr
+#deck:Coréen – Verbes en 10 thèmes : coréen → français
+#summary:100 verbes en 10 thèmes : lisez le verbe coréen, dites-le en français
+#columns:Coréen|Français|Catégorie
+#tags column:3
+가다|aller|Thème_1_·_Le_quotidien
+오다|venir|Thème_1_·_Le_quotidien
+먹다|manger|Thème_1_·_Le_quotidien
+마시다|boire|Thème_1_·_Le_quotidien
+자다|dormir|Thème_1_·_Le_quotidien
+일어나다|se lever|Thème_1_·_Le_quotidien
+씻다|se laver|Thème_1_·_Le_quotidien
+입다|porter / mettre (un vêtement)|Thème_1_·_Le_quotidien
+살다^{ㄹ}|habiter / vivre|Thème_1_·_Le_quotidien
+쉬다|se reposer|Thème_1_·_Le_quotidien
+말하다|parler / dire|Thème_2_·_Parler_et_écouter
+이야기하다|discuter / raconter|Thème_2_·_Parler_et_écouter
+묻다^{ㄷ}|demander / poser une question|Thème_2_·_Parler_et_écouter
+대답하다|répondre|Thème_2_·_Parler_et_écouter
+부르다^{르}|appeler / chanter|Thème_2_·_Parler_et_écouter
+전화하다|téléphoner|Thème_2_·_Parler_et_écouter
+듣다^{ㄷ}|écouter / entendre|Thème_2_·_Parler_et_écouter
+읽다|lire|Thème_2_·_Parler_et_écouter
+쓰다^{으}|écrire|Thème_2_·_Parler_et_écouter
+보내다|envoyer|Thème_2_·_Parler_et_écouter
+공부하다|étudier|Thème_3_·_Apprendre_et_travailler
+배우다|apprendre|Thème_3_·_Apprendre_et_travailler
+가르치다|enseigner|Thème_3_·_Apprendre_et_travailler
+알다^{ㄹ}|savoir / connaître|Thème_3_·_Apprendre_et_travailler
+모르다^{르}|ne pas savoir / ne pas connaître|Thème_3_·_Apprendre_et_travailler
+일하다|travailler|Thème_3_·_Apprendre_et_travailler
+시작하다|commencer|Thème_3_·_Apprendre_et_travailler
+끝나다|se terminer|Thème_3_·_Apprendre_et_travailler
+준비하다|préparer|Thème_3_·_Apprendre_et_travailler
+연습하다|s'entraîner|Thème_3_·_Apprendre_et_travailler
+걷다^{ㄷ}|marcher|Thème_4_·_Se_déplacer
+뛰다|courir|Thème_4_·_Se_déplacer
+타다|monter / prendre (un transport)|Thème_4_·_Se_déplacer
+내리다|descendre (d'un transport)|Thème_4_·_Se_déplacer
+들어가다|entrer|Thème_4_·_Se_déplacer
+나가다|sortir|Thème_4_·_Se_déplacer
+돌아오다|revenir|Thème_4_·_Se_déplacer
+도착하다|arriver|Thème_4_·_Se_déplacer
+출발하다|partir|Thème_4_·_Se_déplacer
+다니다|aller régulièrement (école, travail)|Thème_4_·_Se_déplacer
+사다|acheter|Thème_5_·_Faire_les_courses_et_cuisiner
+팔다^{ㄹ}|vendre|Thème_5_·_Faire_les_courses_et_cuisiner
+주다|donner|Thème_5_·_Faire_les_courses_et_cuisiner
+받다|recevoir|Thème_5_·_Faire_les_courses_et_cuisiner
+고르다^{르}|choisir|Thème_5_·_Faire_les_courses_et_cuisiner
+주문하다|commander|Thème_5_·_Faire_les_courses_et_cuisiner
+계산하다|payer (l'addition)|Thème_5_·_Faire_les_courses_et_cuisiner
+요리하다|cuisiner|Thème_5_·_Faire_les_courses_et_cuisiner
+만들다^{ㄹ}|faire / fabriquer|Thème_5_·_Faire_les_courses_et_cuisiner
+굽다^{ㅂ}|griller / cuire|Thème_5_·_Faire_les_courses_et_cuisiner
+보다|regarder / voir|Thème_6_·_Les_loisirs
+놀다^{ㄹ}|jouer / s'amuser|Thème_6_·_Les_loisirs
+운동하다|faire du sport|Thème_6_·_Les_loisirs
+여행하다|voyager|Thème_6_·_Les_loisirs
+노래하다|chanter|Thème_6_·_Les_loisirs
+춤추다|danser|Thème_6_·_Les_loisirs
+찍다|prendre (une photo)|Thème_6_·_Les_loisirs
+그리다|dessiner|Thème_6_·_Les_loisirs
+수영하다|nager|Thème_6_·_Les_loisirs
+산책하다|se promener|Thème_6_·_Les_loisirs
+만나다|rencontrer / retrouver|Thème_7_·_Les_autres
+기다리다|attendre|Thème_7_·_Les_autres
+돕다^{ㅂ}|aider|Thème_7_·_Les_autres
+사랑하다|aimer (d'amour)|Thème_7_·_Les_autres
+좋아하다|aimer (bien)|Thème_7_·_Les_autres
+싫어하다|ne pas aimer|Thème_7_·_Les_autres
+웃다|rire / sourire|Thème_7_·_Les_autres
+울다^{ㄹ}|pleurer|Thème_7_·_Les_autres
+결혼하다|se marier|Thème_7_·_Les_autres
+초대하다|inviter|Thème_7_·_Les_autres
+열다^{ㄹ}|ouvrir|Thème_8_·_À_la_maison
+닫다|fermer|Thème_8_·_À_la_maison
+켜다|allumer|Thème_8_·_À_la_maison
+끄다^{으}|éteindre|Thème_8_·_À_la_maison
+청소하다|faire le ménage|Thème_8_·_À_la_maison
+빨래하다|faire la lessive|Thème_8_·_À_la_maison
+놓다|poser|Thème_8_·_À_la_maison
+넣다|mettre (dedans)|Thème_8_·_À_la_maison
+찾다|chercher / trouver|Thème_8_·_À_la_maison
+빌리다|emprunter|Thème_8_·_À_la_maison
+생각하다|penser|Thème_9_·_Penser_et_ressentir
+느끼다|ressentir|Thème_9_·_Penser_et_ressentir
+기억하다|se souvenir|Thème_9_·_Penser_et_ressentir
+잊다|oublier|Thème_9_·_Penser_et_ressentir
+믿다|croire / faire confiance|Thème_9_·_Penser_et_ressentir
+원하다|vouloir|Thème_9_·_Penser_et_ressentir
+걱정하다|s'inquiéter|Thème_9_·_Penser_et_ressentir
+결정하다|décider|Thème_9_·_Penser_et_ressentir
+이해하다|comprendre|Thème_9_·_Penser_et_ressentir
+바꾸다|changer / échanger|Thème_9_·_Penser_et_ressentir
+하다|faire|Thème_10_·_Les_indispensables
+있다|avoir / être (quelque part)|Thème_10_·_Les_indispensables
+없다|ne pas avoir / ne pas y avoir|Thème_10_·_Les_indispensables
+되다|devenir|Thème_10_·_Les_indispensables
+앉다|s'asseoir|Thème_10_·_Les_indispensables
+서다|se mettre debout / s'arrêter|Thème_10_·_Les_indispensables
+잃어버리다|perdre (un objet)|Thème_10_·_Les_indispensables
+사용하다|utiliser|Thème_10_·_Les_indispensables
+가지다|avoir / posséder|Thème_10_·_Les_indispensables
+지내다|aller (bien) / passer (du temps)|Thème_10_·_Les_indispensables

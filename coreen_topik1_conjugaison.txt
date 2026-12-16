@@ -1,0 +1,106 @@
+#separator:Pipe
+#language:ko
+#deck:Coréen – Verbes TOPIK I : conjugaison
+#summary:100 verbes et adjectifs du TOPIK I : dites le présent, le passé et le futur polis
+#columns:Verbe|Conjugaison|Catégorie
+#tags column:3
+하다 (faire) — présent, passé, futur|해요, 했어요, 할 거예요|Verbes_·_Quotidien
+가다 (aller) — présent, passé, futur|가요, 갔어요, 갈 거예요|Verbes_·_Quotidien
+오다 (venir) — présent, passé, futur|와요, 왔어요, 올 거예요|Verbes_·_Quotidien
+먹다 (manger) — présent, passé, futur|먹어요, 먹었어요, 먹을 거예요|Verbes_·_Quotidien
+마시다 (boire) — présent, passé, futur|마셔요, 마셨어요, 마실 거예요|Verbes_·_Quotidien
+자다 (dormir) — présent, passé, futur|자요, 잤어요, 잘 거예요|Verbes_·_Quotidien
+일어나다 (se lever) — présent, passé, futur|일어나요, 일어났어요, 일어날 거예요|Verbes_·_Quotidien
+씻다 (se laver) — présent, passé, futur|씻어요, 씻었어요, 씻을 거예요|Verbes_·_Quotidien
+입다 (mettre (un vêtement)) — présent, passé, futur|입어요, 입었어요, 입을 거예요|Verbes_·_Quotidien
+벗다 (enlever (un vêtement)) — présent, passé, futur|벗어요, 벗었어요, 벗을 거예요|Verbes_·_Quotidien
+쉬다 (se reposer) — présent, passé, futur|쉬어요, 쉬었어요, 쉴 거예요|Verbes_·_Quotidien
+살다^{ㄹ} (habiter, vivre) — présent, passé, futur|살아요, 살았어요, 살 거예요|Verbes_·_Quotidien
+요리하다 (cuisiner) — présent, passé, futur|요리해요, 요리했어요, 요리할 거예요|Verbes_·_Quotidien
+청소하다 (faire le ménage) — présent, passé, futur|청소해요, 청소했어요, 청소할 거예요|Verbes_·_Quotidien
+켜다 (allumer) — présent, passé, futur|켜요, 켰어요, 켤 거예요|Verbes_·_Quotidien
+끄다^{으} (éteindre) — présent, passé, futur|꺼요, 껐어요, 끌 거예요|Verbes_·_Quotidien
+앉다 (s'asseoir) — présent, passé, futur|앉아요, 앉았어요, 앉을 거예요|Verbes_·_Quotidien
+열다^{ㄹ} (ouvrir) — présent, passé, futur|열어요, 열었어요, 열 거예요|Verbes_·_Quotidien
+타다 (prendre (un transport)) — présent, passé, futur|타요, 탔어요, 탈 거예요|Verbes_·_Déplacements
+내리다 (descendre) — présent, passé, futur|내려요, 내렸어요, 내릴 거예요|Verbes_·_Déplacements
+걷다^{ㄷ} (marcher) — présent, passé, futur|걸어요, 걸었어요, 걸을 거예요|Verbes_·_Déplacements
+나가다 (sortir) — présent, passé, futur|나가요, 나갔어요, 나갈 거예요|Verbes_·_Déplacements
+들어가다 (entrer) — présent, passé, futur|들어가요, 들어갔어요, 들어갈 거예요|Verbes_·_Déplacements
+돌아가다 (rentrer) — présent, passé, futur|돌아가요, 돌아갔어요, 돌아갈 거예요|Verbes_·_Déplacements
+다니다 (fréquenter (école, travail)) — présent, passé, futur|다녀요, 다녔어요, 다닐 거예요|Verbes_·_Déplacements
+여행하다 (voyager) — présent, passé, futur|여행해요, 여행했어요, 여행할 거예요|Verbes_·_Déplacements
+걸리다 (prendre (du temps)) — présent, passé, futur|걸려요, 걸렸어요, 걸릴 거예요|Verbes_·_Déplacements
+공부하다 (étudier) — présent, passé, futur|공부해요, 공부했어요, 공부할 거예요|Verbes_·_École_et_travail
+배우다 (apprendre) — présent, passé, futur|배워요, 배웠어요, 배울 거예요|Verbes_·_École_et_travail
+가르치다 (enseigner) — présent, passé, futur|가르쳐요, 가르쳤어요, 가르칠 거예요|Verbes_·_École_et_travail
+읽다 (lire) — présent, passé, futur|읽어요, 읽었어요, 읽을 거예요|Verbes_·_École_et_travail
+쓰다^{으} (écrire) — présent, passé, futur|써요, 썼어요, 쓸 거예요|Verbes_·_École_et_travail
+듣다^{ㄷ} (écouter) — présent, passé, futur|들어요, 들었어요, 들을 거예요|Verbes_·_École_et_travail
+말하다 (parler) — présent, passé, futur|말해요, 말했어요, 말할 거예요|Verbes_·_École_et_travail
+묻다^{ㄷ} (demander) — présent, passé, futur|물어요, 물었어요, 물을 거예요|Verbes_·_École_et_travail
+일하다 (travailler) — présent, passé, futur|일해요, 일했어요, 일할 거예요|Verbes_·_École_et_travail
+시작하다 (commencer) — présent, passé, futur|시작해요, 시작했어요, 시작할 거예요|Verbes_·_École_et_travail
+끝나다 (se terminer) — présent, passé, futur|끝나요, 끝났어요, 끝날 거예요|Verbes_·_École_et_travail
+준비하다 (préparer) — présent, passé, futur|준비해요, 준비했어요, 준비할 거예요|Verbes_·_École_et_travail
+알다^{ㄹ} (savoir, connaître) — présent, passé, futur|알아요, 알았어요, 알 거예요|Verbes_·_École_et_travail
+모르다^{르} (ne pas savoir) — présent, passé, futur|몰라요, 몰랐어요, 모를 거예요|Verbes_·_École_et_travail
+생각하다 (penser) — présent, passé, futur|생각해요, 생각했어요, 생각할 거예요|Verbes_·_École_et_travail
+사다 (acheter) — présent, passé, futur|사요, 샀어요, 살 거예요|Verbes_·_Achats_et_échanges
+팔다^{ㄹ} (vendre) — présent, passé, futur|팔아요, 팔았어요, 팔 거예요|Verbes_·_Achats_et_échanges
+주다 (donner) — présent, passé, futur|줘요, 줬어요, 줄 거예요|Verbes_·_Achats_et_échanges
+받다 (recevoir) — présent, passé, futur|받아요, 받았어요, 받을 거예요|Verbes_·_Achats_et_échanges
+보내다 (envoyer) — présent, passé, futur|보내요, 보냈어요, 보낼 거예요|Verbes_·_Achats_et_échanges
+빌리다 (emprunter) — présent, passé, futur|빌려요, 빌렸어요, 빌릴 거예요|Verbes_·_Achats_et_échanges
+바꾸다 (changer, échanger) — présent, passé, futur|바꿔요, 바꿨어요, 바꿀 거예요|Verbes_·_Achats_et_échanges
+찾다 (chercher, trouver) — présent, passé, futur|찾아요, 찾았어요, 찾을 거예요|Verbes_·_Achats_et_échanges
+고르다^{르} (choisir) — présent, passé, futur|골라요, 골랐어요, 고를 거예요|Verbes_·_Achats_et_échanges
+만나다 (rencontrer, voir quelqu'un) — présent, passé, futur|만나요, 만났어요, 만날 거예요|Verbes_·_Relations_et_loisirs
+기다리다 (attendre) — présent, passé, futur|기다려요, 기다렸어요, 기다릴 거예요|Verbes_·_Relations_et_loisirs
+전화하다 (téléphoner) — présent, passé, futur|전화해요, 전화했어요, 전화할 거예요|Verbes_·_Relations_et_loisirs
+돕다^{ㅂ} (aider) — présent, passé, futur|도와요, 도왔어요, 도울 거예요|Verbes_·_Relations_et_loisirs
+좋아하다 (aimer (bien)) — présent, passé, futur|좋아해요, 좋아했어요, 좋아할 거예요|Verbes_·_Relations_et_loisirs
+사랑하다 (aimer (d'amour)) — présent, passé, futur|사랑해요, 사랑했어요, 사랑할 거예요|Verbes_·_Relations_et_loisirs
+놀다^{ㄹ} (s'amuser, jouer) — présent, passé, futur|놀아요, 놀았어요, 놀 거예요|Verbes_·_Relations_et_loisirs
+보다 (regarder, voir) — présent, passé, futur|봐요, 봤어요, 볼 거예요|Verbes_·_Relations_et_loisirs
+만들다^{ㄹ} (fabriquer, faire) — présent, passé, futur|만들어요, 만들었어요, 만들 거예요|Verbes_·_Relations_et_loisirs
+부르다^{르} (chanter, appeler) — présent, passé, futur|불러요, 불렀어요, 부를 거예요|Verbes_·_Relations_et_loisirs
+찍다 (prendre (une photo)) — présent, passé, futur|찍어요, 찍었어요, 찍을 거예요|Verbes_·_Relations_et_loisirs
+운동하다 (faire du sport) — présent, passé, futur|운동해요, 운동했어요, 운동할 거예요|Verbes_·_Relations_et_loisirs
+웃다 (rire, sourire) — présent, passé, futur|웃어요, 웃었어요, 웃을 거예요|Verbes_·_Relations_et_loisirs
+울다^{ㄹ} (pleurer) — présent, passé, futur|울어요, 울었어요, 울 거예요|Verbes_·_Relations_et_loisirs
+좋다 (bon, bien) — présent, passé, futur|좋아요, 좋았어요, 좋을 거예요|Adjectifs_·_Comment_on_se_sent
+나쁘다^{으} (mauvais) — présent, passé, futur|나빠요, 나빴어요, 나쁠 거예요|Adjectifs_·_Comment_on_se_sent
+바쁘다^{으} (occupé) — présent, passé, futur|바빠요, 바빴어요, 바쁠 거예요|Adjectifs_·_Comment_on_se_sent
+아프다^{으} (malade, avoir mal) — présent, passé, futur|아파요, 아팠어요, 아플 거예요|Adjectifs_·_Comment_on_se_sent
+피곤하다 (fatigué) — présent, passé, futur|피곤해요, 피곤했어요, 피곤할 거예요|Adjectifs_·_Comment_on_se_sent
+배고프다^{으} (avoir faim) — présent, passé, futur|배고파요, 배고팠어요, 배고플 거예요|Adjectifs_·_Comment_on_se_sent
+기쁘다^{으} (content) — présent, passé, futur|기뻐요, 기뻤어요, 기쁠 거예요|Adjectifs_·_Comment_on_se_sent
+슬프다^{으} (triste) — présent, passé, futur|슬퍼요, 슬펐어요, 슬플 거예요|Adjectifs_·_Comment_on_se_sent
+행복하다 (heureux) — présent, passé, futur|행복해요, 행복했어요, 행복할 거예요|Adjectifs_·_Comment_on_se_sent
+괜찮다 (ça va, pas mal) — présent, passé, futur|괜찮아요, 괜찮았어요, 괜찮을 거예요|Adjectifs_·_Comment_on_se_sent
+크다^{으} (grand) — présent, passé, futur|커요, 컸어요, 클 거예요|Adjectifs_·_Décrire
+작다 (petit) — présent, passé, futur|작아요, 작았어요, 작을 거예요|Adjectifs_·_Décrire
+많다 (nombreux, beaucoup) — présent, passé, futur|많아요, 많았어요, 많을 거예요|Adjectifs_·_Décrire
+길다^{ㄹ} (long) — présent, passé, futur|길어요, 길었어요, 길 거예요|Adjectifs_·_Décrire
+짧다 (court) — présent, passé, futur|짧아요, 짧았어요, 짧을 거예요|Adjectifs_·_Décrire
+가깝다^{ㅂ} (proche) — présent, passé, futur|가까워요, 가까웠어요, 가까울 거예요|Adjectifs_·_Décrire
+멀다^{ㄹ} (loin) — présent, passé, futur|멀어요, 멀었어요, 멀 거예요|Adjectifs_·_Décrire
+예쁘다^{으} (joli) — présent, passé, futur|예뻐요, 예뻤어요, 예쁠 거예요|Adjectifs_·_Décrire
+귀엽다^{ㅂ} (mignon) — présent, passé, futur|귀여워요, 귀여웠어요, 귀여울 거예요|Adjectifs_·_Décrire
+깨끗하다 (propre) — présent, passé, futur|깨끗해요, 깨끗했어요, 깨끗할 거예요|Adjectifs_·_Décrire
+조용하다 (calme) — présent, passé, futur|조용해요, 조용했어요, 조용할 거예요|Adjectifs_·_Décrire
+친절하다 (gentil) — présent, passé, futur|친절해요, 친절했어요, 친절할 거예요|Adjectifs_·_Décrire
+빠르다^{르} (rapide) — présent, passé, futur|빨라요, 빨랐어요, 빠를 거예요|Adjectifs_·_Décrire
+다르다^{르} (différent) — présent, passé, futur|달라요, 달랐어요, 다를 거예요|Adjectifs_·_Décrire
+어떻다^{ㅎ} (comment c'est) — présent, passé, futur|어때요, 어땠어요, 어떨 거예요|Adjectifs_·_Décrire
+그렇다^{ㅎ} (être ainsi, c'est ça) — présent, passé, futur|그래요, 그랬어요, 그럴 거예요|Adjectifs_·_Décrire
+비싸다 (cher) — présent, passé, futur|비싸요, 비쌌어요, 비쌀 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+싸다 (pas cher) — présent, passé, futur|싸요, 쌌어요, 쌀 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+맛있다 (délicieux) — présent, passé, futur|맛있어요, 맛있었어요, 맛있을 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+맵다^{ㅂ} (épicé) — présent, passé, futur|매워요, 매웠어요, 매울 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+재미있다 (intéressant, amusant) — présent, passé, futur|재미있어요, 재미있었어요, 재미있을 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+덥다^{ㅂ} (chaud) — présent, passé, futur|더워요, 더웠어요, 더울 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+춥다^{ㅂ} (froid) — présent, passé, futur|추워요, 추웠어요, 추울 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+쉽다^{ㅂ} (facile) — présent, passé, futur|쉬워요, 쉬웠어요, 쉬울 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté
+어렵다^{ㅂ} (difficile) — présent, passé, futur|어려워요, 어려웠어요, 어려울 거예요|Adjectifs_·_Prix,_goût,_météo,_difficulté

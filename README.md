@@ -36,8 +36,14 @@ Ce dépôt ne contient que les fiches ; l'app lit `catalog.json` et télécharge
 | Coréen – Santé et pharmacie | ko | 28 | 28 phrases pour dire où on a mal, voir un médecin et acheter des médicaments | `coreen_sante.txt` |
 | Coréen – Shopping | ko | 26 | 26 phrases pour essayer, choisir, payer, échanger et faire détaxer | `coreen_shopping.txt` |
 | Coréen – Jours et moments | ko | 28 | 28 mots pour les jours de la semaine, hier, demain, les moments de la journée et la fréquence | `coreen_temps.txt` |
+| Coréen – Verbes TOPIK I : conjugaison | ko | 100 | 100 verbes et adjectifs du TOPIK I : dites le présent, le passé et le futur polis | `coreen_topik1_conjugaison.txt` |
+| Coréen – Verbes TOPIK I : français → coréen | ko | 100 | 100 verbes et adjectifs du TOPIK I : dites en coréen, à la forme en 다 | `coreen_topik1_verbes_fr_ko.txt` |
+| Coréen – Verbes TOPIK I : coréen → français | ko | 100 | 100 verbes et adjectifs du TOPIK I : lisez le mot coréen, dites-le en français | `coreen_topik1_verbes_ko_fr.txt` |
 | Coréen – Travail et études | ko | 25 | 25 phrases pour l'école, la fac, le bureau et les formules de politesse au travail | `coreen_travail.txt` |
 | Coréen – Verbes essentiels | ko | 29 | 29 verbes du quotidien à la forme polie, avec une phrase d'exemple | `coreen_verbes.txt` |
+| Coréen – Verbes en 10 thèmes : conjugaison | ko | 100 | 100 verbes en 10 thèmes : dites le présent, le passé et le futur polis | `coreen_verbes_themes_conjugaison.txt` |
+| Coréen – Verbes en 10 thèmes : français → coréen | ko | 100 | 100 verbes en 10 thèmes : dites-les en coréen, à la forme en 다 | `coreen_verbes_themes_fr_ko.txt` |
+| Coréen – Verbes en 10 thèmes : coréen → français | ko | 100 | 100 verbes en 10 thèmes : lisez le verbe coréen, dites-le en français | `coreen_verbes_themes_ko_fr.txt` |
 | Coréen – Voyage et transports | ko | 30 | 30 phrases pour le métro, le bus, le train, le taxi, l'hôtel et les visites | `coreen_voyage.txt` |
 
 ## Format

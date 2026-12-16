@@ -250,6 +250,30 @@
       "cards": 28
     },
     {
+      "file": "coreen_topik1_conjugaison.txt",
+      "sha256": "d231821bd559204aa1920ea4855f37ff3d6a5b295533cc8b63210d4d5e64cbb0",
+      "deck": "Coréen – Verbes TOPIK I : conjugaison",
+      "language": "ko",
+      "summary": "100 verbes et adjectifs du TOPIK I : dites le présent, le passé et le futur polis",
+      "cards": 100
+    },
+    {
+      "file": "coreen_topik1_verbes_fr_ko.txt",
+      "sha256": "565f5d4cb7b11f960e0dbcf468b5dc728b8a8c774ed285698a4d5b6dd766a794",
+      "deck": "Coréen – Verbes TOPIK I : français → coréen",
+      "language": "ko",
+      "summary": "100 verbes et adjectifs du TOPIK I : dites en coréen, à la forme en 다",
+      "cards": 100
+    },
+    {
+      "file": "coreen_topik1_verbes_ko_fr.txt",
+      "sha256": "ec5dca39d435f3ec0fc908ae905f6054dedad8047e41a3698ecb5370810bf543",
+      "deck": "Coréen – Verbes TOPIK I : coréen → français",
+      "language": "ko",
+      "summary": "100 verbes et adjectifs du TOPIK I : lisez le mot coréen, dites-le en français",
+      "cards": 100
+    },
+    {
       "file": "coreen_travail.txt",
       "sha256": "f7d0c03c2405a63fb0a843d6244df61afb6f5deae8272968dcfb7e2af6f6571b",
       "deck": "Coréen – Travail et études",
@@ -264,6 +288,30 @@
       "language": "ko",
       "summary": "29 verbes du quotidien à la forme polie, avec une phrase d'exemple",
       "cards": 29
+    },
+    {
+      "file": "coreen_verbes_themes_conjugaison.txt",
+      "sha256": "3a06d9236be106d59ef18a7426006ab8361a2981bb9f049e60bcbe70267a5d7e",
+      "deck": "Coréen – Verbes en 10 thèmes : conjugaison",
+      "language": "ko",
+      "summary": "100 verbes en 10 thèmes : dites le présent, le passé et le futur polis",
+      "cards": 100
+    },
+    {
+      "file": "coreen_verbes_themes_fr_ko.txt",
+      "sha256": "bcc0cb831f20b0d5d52ea6dd2c4be2c4d24eb03768bb01125e3d5cb3e7424e63",
+      "deck": "Coréen – Verbes en 10 thèmes : français → coréen",
+      "language": "ko",
+      "summary": "100 verbes en 10 thèmes : dites-les en coréen, à la forme en 다",
+      "cards": 100
+    },
+    {
+      "file": "coreen_verbes_themes_ko_fr.txt",
+      "sha256": "e33491fbc2333d389068cbeb00068310e33f0babc3d814d675f4b1c19b777bfa",
+      "deck": "Coréen – Verbes en 10 thèmes : coréen → français",
+      "language": "ko",
+      "summary": "100 verbes en 10 thèmes : lisez le verbe coréen, dites-le en français",
+      "cards": 100
     },
     {
       "file": "coreen_voyage.txt",

@@ -1,0 +1,107 @@
+#separator:Pipe
+#language:ko
+#answer:fr
+#deck:Coréen – Verbes TOPIK I : coréen → français
+#summary:100 verbes et adjectifs du TOPIK I : lisez le mot coréen, dites-le en français
+#columns:Coréen|Français|Catégorie
+#tags column:3
+하다|faire|Verbes_·_Quotidien
+가다|aller|Verbes_·_Quotidien
+오다|venir|Verbes_·_Quotidien
+먹다|manger|Verbes_·_Quotidien
+마시다|boire|Verbes_·_Quotidien
+자다|dormir|Verbes_·_Quotidien
+일어나다|se lever|Verbes_·_Quotidien
+씻다|se laver|Verbes_·_Quotidien
+입다|mettre (un vêtement)|Verbes_·_Quotidien
+벗다|enlever (un vêtement)|Verbes_·_Quotidien
+쉬다|se reposer|Verbes_·_Quotidien
+살다^{ㄹ}|habiter / vivre|Verbes_·_Quotidien
+요리하다|cuisiner|Verbes_·_Quotidien
+청소하다|faire le ménage|Verbes_·_Quotidien
+켜다|allumer|Verbes_·_Quotidien
+끄다^{으}|éteindre|Verbes_·_Quotidien
+앉다|s'asseoir|Verbes_·_Quotidien
+열다^{ㄹ}|ouvrir|Verbes_·_Quotidien
+타다|prendre (un transport)|Verbes_·_Déplacements
+내리다|descendre|Verbes_·_Déplacements
+걷다^{ㄷ}|marcher|Verbes_·_Déplacements
+나가다|sortir|Verbes_·_Déplacements
+들어가다|entrer|Verbes_·_Déplacements
+돌아가다|rentrer|Verbes_·_Déplacements
+다니다|fréquenter (école, travail)|Verbes_·_Déplacements
+여행하다|voyager|Verbes_·_Déplacements
+걸리다|prendre (du temps)|Verbes_·_Déplacements
+공부하다|étudier|Verbes_·_École_et_travail
+배우다|apprendre|Verbes_·_École_et_travail
+가르치다|enseigner|Verbes_·_École_et_travail
+읽다|lire|Verbes_·_École_et_travail
+쓰다^{으}|écrire|Verbes_·_École_et_travail
+듣다^{ㄷ}|écouter|Verbes_·_École_et_travail
+말하다|parler|Verbes_·_École_et_travail
+묻다^{ㄷ}|demander|Verbes_·_École_et_travail
+일하다|travailler|Verbes_·_École_et_travail
+시작하다|commencer|Verbes_·_École_et_travail
+끝나다|se terminer|Verbes_·_École_et_travail
+준비하다|préparer|Verbes_·_École_et_travail
+알다^{ㄹ}|savoir / connaître|Verbes_·_École_et_travail
+모르다^{르}|ne pas savoir|Verbes_·_École_et_travail
+생각하다|penser|Verbes_·_École_et_travail
+사다|acheter|Verbes_·_Achats_et_échanges
+팔다^{ㄹ}|vendre|Verbes_·_Achats_et_échanges
+주다|donner|Verbes_·_Achats_et_échanges
+받다|recevoir|Verbes_·_Achats_et_échanges
+보내다|envoyer|Verbes_·_Achats_et_échanges
+빌리다|emprunter|Verbes_·_Achats_et_échanges
+바꾸다|changer / échanger|Verbes_·_Achats_et_échanges
+찾다|chercher / trouver|Verbes_·_Achats_et_échanges
+고르다^{르}|choisir|Verbes_·_Achats_et_échanges
+만나다|rencontrer / voir quelqu'un|Verbes_·_Relations_et_loisirs
+기다리다|attendre|Verbes_·_Relations_et_loisirs
+전화하다|téléphoner|Verbes_·_Relations_et_loisirs
+돕다^{ㅂ}|aider|Verbes_·_Relations_et_loisirs
+좋아하다|aimer (bien)|Verbes_·_Relations_et_loisirs
+사랑하다|aimer (d'amour)|Verbes_·_Relations_et_loisirs
+놀다^{ㄹ}|s'amuser / jouer|Verbes_·_Relations_et_loisirs
+보다|regarder / voir|Verbes_·_Relations_et_loisirs
+만들다^{ㄹ}|fabriquer / faire|Verbes_·_Relations_et_loisirs
+부르다^{르}|chanter / appeler|Verbes_·_Relations_et_loisirs
+찍다|prendre (une photo)|Verbes_·_Relations_et_loisirs
+운동하다|faire du sport|Verbes_·_Relations_et_loisirs
+웃다|rire / sourire|Verbes_·_Relations_et_loisirs
+울다^{ㄹ}|pleurer|Verbes_·_Relations_et_loisirs
+좋다|bon / bien|Adjectifs_·_Comment_on_se_sent
+나쁘다^{으}|mauvais|Adjectifs_·_Comment_on_se_sent
+바쁘다^{으}|occupé|Adjectifs_·_Comment_on_se_sent
+아프다^{으}|malade / avoir mal|Adjectifs_·_Comment_on_se_sent
+피곤하다|fatigué|Adjectifs_·_Comment_on_se_sent
+배고프다^{으}|avoir faim|Adjectifs_·_Comment_on_se_sent
+기쁘다^{으}|content|Adjectifs_·_Comment_on_se_sent
+슬프다^{으}|triste|Adjectifs_·_Comment_on_se_sent
+행복하다|heureux|Adjectifs_·_Comment_on_se_sent
+괜찮다|ça va / pas mal|Adjectifs_·_Comment_on_se_sent
+크다^{으}|grand|Adjectifs_·_Décrire
+작다|petit|Adjectifs_·_Décrire
+많다|nombreux / beaucoup|Adjectifs_·_Décrire
+길다^{ㄹ}|long|Adjectifs_·_Décrire
+짧다|court|Adjectifs_·_Décrire
+가깝다^{ㅂ}|proche|Adjectifs_·_Décrire
+멀다^{ㄹ}|loin|Adjectifs_·_Décrire
+예쁘다^{으}|joli|Adjectifs_·_Décrire
+귀엽다^{ㅂ}|mignon|Adjectifs_·_Décrire
+깨끗하다|propre|Adjectifs_·_Décrire
+조용하다|calme|Adjectifs_·_Décrire
+친절하다|gentil|Adjectifs_·_Décrire
+빠르다^{르}|rapide|Adjectifs_·_Décrire
+다르다^{르}|différent|Adjectifs_·_Décrire
+어떻다^{ㅎ}|comment c'est|Adjectifs_·_Décrire
+그렇다^{ㅎ}|être ainsi / c'est ça|Adjectifs_·_Décrire
+비싸다|cher|Adjectifs_·_Prix,_goût,_météo,_difficulté
+싸다|pas cher|Adjectifs_·_Prix,_goût,_météo,_difficulté
+맛있다|délicieux|Adjectifs_·_Prix,_goût,_météo,_difficulté
+맵다^{ㅂ}|épicé|Adjectifs_·_Prix,_goût,_météo,_difficulté
+재미있다|intéressant / amusant|Adjectifs_·_Prix,_goût,_météo,_difficulté
+덥다^{ㅂ}|chaud|Adjectifs_·_Prix,_goût,_météo,_difficulté
+춥다^{ㅂ}|froid|Adjectifs_·_Prix,_goût,_météo,_difficulté
+쉽다^{ㅂ}|facile|Adjectifs_·_Prix,_goût,_météo,_difficulté
+어렵다^{ㅂ}|difficile|Adjectifs_·_Prix,_goût,_météo,_difficulté
